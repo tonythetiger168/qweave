@@ -17,5 +17,6 @@ GPU / version / commit the run used.
 | `pfpjronh2bj0t1_e5b` | E5b: cuStateVec scaling to n=32, batched torch BP+OSD on GPU, CUDA-Q QEC | 1× H100 80GB | 2026-10-30 | `docs/E5_GPU_RESULTS.md` |
 | `psaxrxkubht9ij_e5c` | E5c: batched GPU OSD (2.6 µs/shot at 100k batch) | 1× H100 80GB | 2026-10-30 | `docs/E5_GPU_RESULTS.md` |
 | `2296up3smreihy_ql6` | QL6 stage K: Triton low-rank decode kernels, vLLM references | 1× H100 SXM | 2026-10-30 | `docs/QL6_RUN_PLAN.md` ([#5](https://github.com/tonythetiger168/qweave/pull/5)) |
+| `h2h_lmer5m10omil58` | H2H vs FermiQLLM: MATH-500 / GPQA-Diamond / BBH for Qwen3-0.6B (Base, non-thinking, thinking), Qwen3-1.7B and our GRPO 0.6B; GRPO training log | 1× H100 80GB | 2026-11-03 | `docs/H2H_FERMIQLLM.md` |
 
 Not included: an unfinished QL6 stage L attempt (`rt124qebagr57z_ql6`, no DONE marker) and the QUICK pre-check folders.
