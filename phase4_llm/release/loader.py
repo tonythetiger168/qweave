@@ -49,7 +49,10 @@ def load_diraclm(path: str, device: Optional[str] = None, dtype=None,
         Q.QSA_CFG.update({k: q[k] for k in ("topk", "block", "local", "sink", "min_len") if k in q})
         attn = "qsa"
     device = device or ("cuda" if torch.cuda.is_available() else "cpu")
-    tok = AutoTokenizer.from_pretrained(path)
+    # a runtime-only release (no new weights) names its base checkpoint in
+    # diraclm_config.json["weights_from"]; the weights are loaded from there
+    src = cfg.get("weights_from") or path
+    tok = AutoTokenizer.from_pretrained(src)
     model = AutoModelForCausalLM.from_pretrained(
-        path, torch_dtype=dtype or torch.bfloat16, attn_implementation=attn).to(device).eval()
+        src, torch_dtype=dtype or torch.bfloat16, attn_implementation=attn).to(device).eval()
     return model, tok
