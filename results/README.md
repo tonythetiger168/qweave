@@ -18,5 +18,6 @@ GPU / version / commit the run used.
 | `psaxrxkubht9ij_e5c` | E5c: batched GPU OSD (2.6 µs/shot at 100k batch) | 1× H100 80GB | 2026-10-30 | `docs/E5_GPU_RESULTS.md` |
 | `2296up3smreihy_ql6` | QL6 stage K: Triton low-rank decode kernels, vLLM references | 1× H100 SXM | 2026-10-30 | `docs/QL6_RUN_PLAN.md` ([#5](https://github.com/tonythetiger168/qweave/pull/5)) |
 | `h2h_lmer5m10omil58` | H2H vs FermiQLLM: MATH-500 / GPQA-Diamond / BBH for Qwen3-0.6B (Base, non-thinking, thinking), Qwen3-1.7B and our GRPO 0.6B; GRPO training log | 1× H100 80GB | 2026-11-03 | `docs/H2H_FERMIQLLM.md` |
+| `nj4lu0outmhol3_ql7` | QL7 stage A1: plain GRPO loop vs TRL `GRPOTrainer` (Qwen3-0.6B-Base, GSM8K, 200 steps, one seed each), QUBO ceilings. Summary only; raw JSON in the HF dataset | 1× H100 80GB SXM | 2026-11-03 | `results/nj4lu0outmhol3_ql7/README.md` |
 
 Not included: an unfinished QL6 stage L attempt (`rt124qebagr57z_ql6`, no DONE marker) and the QUICK pre-check folders.

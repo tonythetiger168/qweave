@@ -1,7 +1,7 @@
 # qweave
 
-Quantum simulation suite plus a quantum-inspired LLM track, with every claim
-checked against a named baseline and measured results checked into the repo.
+Quantum simulation suite plus **DiracLM**, qweave's quantum-inspired LLM line, with
+every claim checked against a named baseline and measured results checked into the repo.
 
 - **Quantum simulators:** state-vector (numpy + torch/CUDA + cuStateVec),
   Clifford/stabilizer with Pauli-frame sampling, MPS, trajectory noise,
@@ -9,9 +9,9 @@ checked against a named baseline and measured results checked into the repo.
 - **Error correction:** detector error models, PyMatching, rotated surface code
   and IBM gross code with BP+OSD.
 - **Algorithms:** VQE (sparse), QAOA, QPE / IPEA.
-- **Quantum-inspired LLM work (QL track):** tensor-network / low-rank compression,
-  sparse attention and decode speed on Qwen3, benchmarked against
-  [FermiQLLM 1.0](docs/FERMIQLLM_GLOBAL_INVESTIGATION.md)'s claims.
+- **DiracLM (`phase4_llm/`):** quantum-inspired sparse attention for long prompts,
+  an open GRPO training recipe, tensor-network / low-rank compression experiments and
+  an open benchmark harness, all on Qwen3. See [DiracLM](#diraclm-v01-preview).
 
 **Hardware project:** [quantum-rd-plan](https://github.com/tonythetiger168/quantum-rd-plan) ·
 **License:** [Apache-2.0](LICENSE)
@@ -20,7 +20,41 @@ checked against a named baseline and measured results checked into the repo.
 
 ---
 
-## Status and latest results (2026-11-02)
+## DiracLM v0.1-preview
+
+DiracLM is the LLM line of qweave, built by bitstar Inc (Taiwan) on Qwen3. The v0.1
+preview is about **speed**: faster long-prompt prefill and cheaper RL training, with
+open code and reproducible benchmarks so anyone can check the numbers.
+
+"Quantum-inspired" means classical methods borrowed from quantum physics (tensor
+networks, entanglement diagnostics, annealing-style search) running on ordinary GPUs.
+No quantum hardware is involved, and we make no quantum-advantage claim.
+
+**Weights:** the Hugging Face link will be added here at release.
+
+### Verified results
+
+| Component | What it is | Result | Evidence |
+|---|---|---|---|
+| **QSA sparse attention** (quantum-inspired) | Top-k sparse attention for long-prompt prefill | **1.49× faster than FlashAttention (SDPA) at 16K context** with **+0.96% perplexity** (WikiText-103, Qwen3-0.6B); 3.47× at 32K | [QL results §3](docs/QL_RESULTS.md), run `vbhwminemznaek` in [`results/`](results/README.md) |
+| **Fast GRPO recipe** (engineering, not quantum) | A lean GRPO loop with vLLM rollouts that skips zero-signal groups | Same recipe as TRL `GRPOTrainer`: **0.387 vs 1.178 H100-hours** for 200 steps (about 1/3), final GSM8K **68.8 vs 67.9** | [QL7 stage A1](results/nj4lu0outmhol3_ql7/README.md) |
+| **End-to-end DiracLM-4B speed** | QSA in Qwen3-4B prefill, time to first token | _Pending: GPU check in progress; numbers will be added here_ | — |
+
+Limits, stated up front:
+
+- QSA numbers above are attention-kernel timings on 1× H100. QSA is slower than dense
+  below ~16K tokens (0.62× at 8K), so it is meant for prompts of 16K tokens or more.
+  It speeds up prefill only; decoding stays dense.
+- The GRPO comparison is **one seed** per side on Qwen3-0.6B-Base / GSM8K. More seeds
+  are needed before the 1/3 figure is settled. The saving comes from plain
+  engineering, not from a quantum-inspired method; the annealing-based selection we
+  tried for RL (QL7) did not pay off and is reported below as a negative result.
+- Reasoning scores are not expected to change: QSA leaves short prompts and decoding
+  untouched, and v0.1 ships no compressed weights.
+
+---
+
+## Status and latest results (2026-12-02)
 
 All GPU numbers are from RunPod H100 80GB runs; raw reports are in
 [`results/`](results/README.md). Negative results are kept on purpose.
@@ -37,7 +71,7 @@ Several phases are still in open pull requests, linked in the table.
 | E5 | GPU state vector + GPU decoders | ✅ on `main` ([#8](https://github.com/tonythetiger168/qweave/pull/8)) | Torch SV correct on CUDA, ~129× numpy at n=26. cuStateVec backend: 9.4× torch at n=30, fits n=32. Batched GPU BP+OSD on the gross code (p=4%, 100k batch): **2.6 µs/shot** vs `ldpc` 32.7 and CUDA-Q QEC 6.2; for one syndrome at a time `ldpc` (14 µs) stays fastest |
 | E2 | Pauli propagation engine, IBM 127-qubit kicked Ising | 🔄 [#11](https://github.com/tonythetiger168/qweave/pull/11) | Matches the exact light-cone values within 1e-3 at 5 steps on 127 qubits; at 20 steps converges for θh = π/8 but not yet for θh ≥ 0.2π |
 
-### Quantum-inspired LLM track (Qwen3)
+### DiracLM research phases (Qwen3)
 
 | Phase | What | Status | Headline result |
 |---|---|---|---|
@@ -47,13 +81,15 @@ Several phases are still in open pull requests, linked in the table.
 | QL4 | Open benchmark harness | ✅ delivered | lm-eval + robustness suite; shows PPL hides reasoning collapse (in-domain heal: PPL better than dense, GSM8K 0.0) |
 | QL5 | Knowledge-preserving compression (Qwen3-0.6B-Base) | 🔄 gate **FAIL** ([#4](https://github.com/tonythetiger168/qweave/pull/4)) | At −20% params: MMLU −8.7 pt [−9.5, −7.8], GSM8K −7.9 pt (gate −2 / −5); the dense control trained the same way does not drop |
 | QL6 | Batch-1 decode speed | 🔄 gate **FAIL**, closed as negative ([#5](https://github.com/tonythetiger168/qweave/pull/5)) | Low rank is 0.80–0.95× dense at batch 1 (kernel-bound, not byte-bound); custom Triton low-rank kernels are worse (0.45× on 0.6B, 0.46× on 4B); 4B speculative decoding 0.61–0.81×; 32K prefill end to end 1.52× (needs 2×) |
-| QL7 | QUBO prompt/layer selection for GRPO (≤0.75× GPU-hours) | 🔄 code + CPU tests, no GPU run yet ([#12](https://github.com/tonythetiger168/qweave/pull/12)) | Amdahl bound: a backward-only lever cannot reach 0.75×; on a toy task QUBO prompt selection did worse than uniform |
+| QL7 | RL at ≤0.75× GPU-hours (QUBO prompt / layer selection for GRPO) | ❌ QUBO route negative; fast GRPO loop kept (stage A1, fixes in [#19](https://github.com/tonythetiger168/qweave/pull/19)) | Measured ceilings ≈ 0.87× (prompts) and ≈ 0.97× (layers), so the QUBO levers cannot reach 0.75×. The plain GRPO loop reaches TRL's score at ≈ 0.33× TRL's GPU-hours (one seed): [stage A1](results/nj4lu0outmhol3_ql7/README.md) |
+| H2H | Open GRPO recipe on MATH-500 / GPQA-Diamond / BBH | ✅ on `main` ([#14](https://github.com/tonythetiger168/qweave/pull/14)) | Qwen3-0.6B + 3.2 H100-hours of plain GRPO: MATH-500 55.8 → 64.4, BBH 43.6 → 46.8, GPQA-Diamond unchanged (one seed): [write-up](docs/H2H_FERMIQLLM.md) |
 
 **Bottom line so far.** Tensor-network ideas only work on LLM weights after
 activation-aware whitening, and even then small models lose knowledge and math
 first, and low-rank layers do not speed up batch-1 decode on H100 even with custom
 kernels. Quantum-inspired annealing loses to greedy on separable problems. The one
-clear win is QSA sparse attention at long context. On the QEC side, qweave now
+clear win is QSA sparse attention at long context, which is why it is the first
+component DiracLM ships, next to the (non-quantum) fast GRPO loop. On the QEC side, qweave now
 reproduces published surface-code and gross-code numbers and has a GPU decoder
 faster than CUDA-Q QEC at large batch. Full write-ups:
 [QL results](docs/QL_RESULTS.md), [surpass plan](docs/FERMIQLLM_SURPASS_PLAN.md),
@@ -63,7 +99,7 @@ faster than CUDA-Q QEC at large batch. Full write-ups:
 
 ### Plans
 - [Simulator survey](docs/SURVEY.md) and [2025–2026 quantum research plan](docs/QUANTUM_RESEARCH_PLAN_2026.md) 
-- [Quantum LLM roadmap](docs/QUANTUM_LLM_ROADMAP.md) and [FermiQLLM investigation](docs/FERMIQLLM_GLOBAL_INVESTIGATION.md)
+- [DiracLM / quantum LLM roadmap](docs/QUANTUM_LLM_ROADMAP.md), [QL7 run plan](docs/QL7_RUN_PLAN.md) and [FermiQLLM investigation](docs/FERMIQLLM_GLOBAL_INVESTIGATION.md)
 
 ---
 
@@ -90,7 +126,7 @@ qweave                      # run all simulator milestones
 qweave --phase 1            # or: python __main__.py --phase 1
 ```
 
-Validation suites (CI runs the first three):
+Validation suites (CI runs all of these, see `.github/workflows/ci.yml`):
 
 ```bash
 python phase1_basic/validate_p0.py
@@ -105,7 +141,12 @@ python phase3_scale/validate_p0c.py
 ```
 
 ```bash
-python phase4_llm/validate_ql1.py
+python phase2_noise/validate_e1.py      # QEC: surface code threshold, gross code
+```
+
+```bash
+python phase4_llm/validate_ql1.py       # DiracLM: TN compression engine
+python phase4_llm/validate_ql7.py       # DiracLM: GRPO selection + QUBO solvers (CPU)
 ```
 
 ### Example: Bell state
@@ -166,7 +207,7 @@ qweave/
 ├── phase1_basic/            # SV / Clifford / MPS simulators, circuit IR, backends, GPU backend
 ├── phase2_noise/            # noise channels, trajectories, DEM + PyMatching, surface code
 ├── phase3_scale/            # VQE, QAOA, QPE / IPEA, MPS canonical form, sparse VQE
-├── phase4_llm/              # quantum-inspired LLM track (TN layers, heal, QSA, eval)
+├── phase4_llm/              # DiracLM: QSA attention, GRPO, TN layers, heal, eval
 ├── scripts/                 # RunPod GPU runners
 ├── results/                 # raw reports from the GPU runs (see results/README.md)
 ├── docs/                    # surveys, roadmaps, result write-ups

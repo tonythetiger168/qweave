@@ -737,12 +737,12 @@ pip install qiskit cirq pennylane stim qutip quimb
   <h3 style="margin:32px 0 16px;font-size:18px;font-weight:600;">Run All Milestones</h3>
   <div class="code-block">
 <span class="comment"># Run all three phases</span>
-python -m qpu_sim_suite
+qweave
 
 <span class="comment"># Run specific phase</span>
-python -m qpu_sim_suite --phase <span class="string">1</span>  <span class="comment"># Basic simulators</span>
-python -m qpu_sim_suite --phase <span class="string">2</span>  <span class="comment"># Noise & EC</span>
-python -m qpu_sim_suite --phase <span class="string">3</span>  <span class="comment"># Algorithms</span>
+qweave --phase <span class="string">1</span>  <span class="comment"># Basic simulators</span>
+qweave --phase <span class="string">2</span>  <span class="comment"># Noise & EC</span>
+qweave --phase <span class="string">3</span>  <span class="comment"># Algorithms</span>
   </div>
 
   <h3 style="margin:32px 0 16px;font-size:18px;font-weight:600;">Example: Bell State</h3>
