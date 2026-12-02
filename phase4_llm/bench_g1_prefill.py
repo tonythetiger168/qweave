@@ -62,11 +62,31 @@ def stage_kernel(a):
     return rep
 
 
+YARN = 0.0          # set from --yarn: YaRN factor over Qwen3's native 32K (4 -> 128K)
+
+
+def _yarn_overrides():
+    if not YARN:
+        return {}
+    y = {"rope_type": "yarn", "factor": YARN, "original_max_position_embeddings": 32768}
+    return {"rope_scaling": y, "max_position_embeddings": int(32768 * YARN)}
+
+
 def _load(model_id, impl):
     import torch
-    from transformers import AutoModelForCausalLM
+    from transformers import AutoConfig, AutoModelForCausalLM
+    cfg = AutoConfig.from_pretrained(model_id)
+    if YARN:
+        o = _yarn_overrides()
+        rp = dict(getattr(cfg, 'rope_parameters', None) or {})
+        if rp or hasattr(cfg, 'rope_parameters'):           # transformers >= 5
+            rp.update(o['rope_scaling'])
+            rp.setdefault('rope_theta', getattr(cfg, 'rope_theta', 1e6))
+            cfg.rope_parameters = rp
+        cfg.rope_scaling = dict(rp or o['rope_scaling'])
+        cfg.max_position_embeddings = o['max_position_embeddings']
     return AutoModelForCausalLM.from_pretrained(
-        model_id, dtype=torch.bfloat16, attn_implementation=impl).to('cuda').eval()
+        model_id, config=cfg, dtype=torch.bfloat16, attn_implementation=impl).to('cuda').eval()
 
 
 def stage_hf(a):
@@ -109,7 +129,12 @@ def stage_vllm(a):
     import vllm, torch
     tok = AutoTokenizer.from_pretrained(a.model)
     ids = _text_ids(tok, max(LENS)).tolist()
-    llm = LLM(model=a.model, dtype='bfloat16', max_model_len=max(LENS) + 256,
+    kw = {}
+    if YARN:
+        o = _yarn_overrides()
+        kw['hf_overrides'] = {'rope_scaling': o['rope_scaling'], 'rope_parameters': dict(o['rope_scaling'], rope_theta=1e6),
+                              'max_position_embeddings': o['max_position_embeddings']}
+    llm = LLM(model=a.model, dtype='bfloat16', max_model_len=max(LENS) + 256, **kw,
               enable_prefix_caching=False, gpu_memory_utilization=0.85, seed=0)
     sp = SamplingParams(max_tokens=1, temperature=0.0)
     rep = {'vllm': vllm.__version__, 'model': a.model, 'rows': []}
@@ -134,7 +159,7 @@ def stage_ppl(a):
     from phase4_llm import qsa_attention as Q
     Q.register_hf()
     tok = AutoTokenizer.from_pretrained(a.model)
-    plan = [(16384, a.nwin16), (32768, a.nwin32)]
+    plan = [(N, max(1, a.ppl_tokens // N)) for N in LENS if N >= a.min_len]
     ids = _text_ids(tok, max(w * n for w, n in plan))
     rep = {'model': a.model, 'rows': []}
     arms = [('dense', 'sdpa', None)] + [(f'qsa_top{k}', 'qsa', k) for k in a.topks]
@@ -204,10 +229,10 @@ def stage_report(a):
                     cells.append('-'); continue
                 sp = d / q['median_ms']
                 cells.append(f"{q['median_ms']} ({sp:.2f}x)")
-                win = 16384 if N <= 16384 else 32768
+                win = N
                 rel = ppl_rel.get((x.replace('qsa_', 'qsa_'), win))
                 ok_q = rel is not None and rel <= 1.0
-                if N >= 16384 and sp >= 1.2 and ok_q:
+                if N >= a.min_len and sp >= 1.2 and ok_q:
                     gate['passing'].append({'arm': x, 'N': N, 'speedup': round(sp, 3), 'ppl_rel_pct': round(rel, 3)})
                 if ok_q and (best is None or q['median_ms'] < best[1]):
                     best = (x, q['median_ms'])
@@ -231,10 +256,13 @@ if __name__ == '__main__':
     ap.add_argument('--out', default='/workspace/g1')
     ap.add_argument('--topks', type=int, nargs='+', default=[8, 16])
     ap.add_argument('--min-len', type=int, default=16384)
-    ap.add_argument('--nwin16', type=int, default=8)
-    ap.add_argument('--nwin32', type=int, default=4)
+    ap.add_argument('--lens', type=int, nargs='+', default=[8192, 16384, 32768])
+    ap.add_argument('--ppl-tokens', type=int, default=131072)
+    ap.add_argument('--yarn', type=float, default=0.0)
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
+    LENS[:] = a.lens
+    YARN = a.yarn
     if a.stage == 'kernel':
         _dump(a.out, 'kernel.json', stage_kernel(a))
     else:

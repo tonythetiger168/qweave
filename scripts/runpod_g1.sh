@@ -6,7 +6,7 @@
 # Env: HF_TOKEN (RunPod secret), BRANCH (default main), MODEL (default Qwen/Qwen3-4B)
 set -u
 export PIP_ROOT_USER_ACTION=ignore HF_HOME=/workspace/hf TOKENIZERS_PARALLELISM=false
-OUT=/workspace/g1; mkdir -p $OUT
+OUT=/workspace/g1; mkdir -p $OUT   # G1_ARGS: extra bench args, e.g. "--lens 32768 65536 130048 --yarn 4 --topks 16 32 64"
 exec > >(tee -a $OUT/run.log) 2>&1
 POD=${RUNPOD_POD_ID:-local}; MODEL=${MODEL:-Qwen/Qwen3-4B}
 cd /workspace
@@ -38,7 +38,7 @@ pip install -q transformers datasets accelerate 2>&1 | tail -2
 rm -rf qweave && git clone -q --depth 1 -b "${BRANCH:-main}" https://github.com/tonythetiger168/qweave && cd qweave
 git rev-parse HEAD > $OUT/commit.txt
 pip list 2>/dev/null | grep -Ei "^(torch|vllm|transformers) " | tee $OUT/versions.txt
-B="python phase4_llm/bench_g1_prefill.py --model $MODEL --out $OUT"
+B="python phase4_llm/bench_g1_prefill.py --model $MODEL --out $OUT ${G1_ARGS:-}"
 python -c "from huggingface_hub import snapshot_download as s; s('$MODEL')" > $OUT/download.log 2>&1
 step hf     $B --stage hf
 step ppl    $B --stage ppl
