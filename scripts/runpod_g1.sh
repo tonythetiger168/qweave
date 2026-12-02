@@ -33,13 +33,13 @@ step() {   # step <name> <cmd...>
 }
 echo "=== $(date -u +%H:%M:%S) setup"; push
 nvidia-smi --query-gpu=name,memory.total --format=csv | tee $OUT/gpu.txt
-pip install -q vllm 2>&1 | tail -2
-pip install -q transformers datasets accelerate 2>&1 | tail -2
+timeout 25m pip install --progress-bar off vllm 2>&1 | tail -n +1 | grep -v "already satisfied" | tail -40 || echo "vllm install rc=$?"; push
+timeout 10m pip install --progress-bar off transformers datasets accelerate 2>&1 | tail -5; push
 rm -rf qweave && git clone -q --depth 1 -b "${BRANCH:-main}" https://github.com/tonythetiger168/qweave && cd qweave
 git rev-parse HEAD > $OUT/commit.txt
 pip list 2>/dev/null | grep -Ei "^(torch|vllm|transformers) " | tee $OUT/versions.txt
 B="python phase4_llm/bench_g1_prefill.py --model $MODEL --out $OUT ${G1_ARGS:-}"
-python -c "from huggingface_hub import snapshot_download as s; s('$MODEL')" > $OUT/download.log 2>&1
+echo "=== $(date -u +%H:%M:%S) download"; timeout 15m python -c "from huggingface_hub import snapshot_download as s; s('$MODEL')" > $OUT/download.log 2>&1; echo "download rc=$?"; push
 step hf     $B --stage hf
 step ppl    $B --stage ppl
 step vllm   $B --stage vllm
