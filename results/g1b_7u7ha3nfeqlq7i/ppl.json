@@ -1,0 +1,89 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "rows": [
+    {
+      "arm": "dense",
+      "win": 32768,
+      "windows": 8,
+      "ppl": 10.8917,
+      "wall_s": 10.4
+    },
+    {
+      "arm": "dense",
+      "win": 65536,
+      "windows": 4,
+      "ppl": 10.4706,
+      "wall_s": 14.2
+    },
+    {
+      "arm": "dense",
+      "win": 130048,
+      "windows": 2,
+      "ppl": 10.1513,
+      "wall_s": 23.8
+    },
+    {
+      "arm": "qsa_top16",
+      "win": 32768,
+      "windows": 8,
+      "ppl": 11.294,
+      "wall_s": 18.9
+    },
+    {
+      "arm": "qsa_top16",
+      "win": 65536,
+      "windows": 4,
+      "ppl": 11.0905,
+      "wall_s": 7.8
+    },
+    {
+      "arm": "qsa_top16",
+      "win": 130048,
+      "windows": 2,
+      "ppl": 10.9974,
+      "wall_s": 8.1
+    },
+    {
+      "arm": "qsa_top32",
+      "win": 32768,
+      "windows": 8,
+      "ppl": 11.0457,
+      "wall_s": 8.2
+    },
+    {
+      "arm": "qsa_top32",
+      "win": 65536,
+      "windows": 4,
+      "ppl": 10.7415,
+      "wall_s": 8.4
+    },
+    {
+      "arm": "qsa_top32",
+      "win": 130048,
+      "windows": 2,
+      "ppl": 10.609,
+      "wall_s": 8.7
+    },
+    {
+      "arm": "qsa_top64",
+      "win": 32768,
+      "windows": 8,
+      "ppl": 10.9196,
+      "wall_s": 9.5
+    },
+    {
+      "arm": "qsa_top64",
+      "win": 65536,
+      "windows": 4,
+      "ppl": 10.5425,
+      "wall_s": 9.8
+    },
+    {
+      "arm": "qsa_top64",
+      "win": 130048,
+      "windows": 2,
+      "ppl": 10.3429,
+      "wall_s": 10.1
+    }
+  ]
+}

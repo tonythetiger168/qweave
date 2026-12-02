@@ -1,0 +1,12 @@
+{
+  "rule": ">=1.2x HF end-to-end prefill at 16K or 32K, window PPL <= +1 % (same top-k)",
+  "pass": true,
+  "passing": [
+    {
+      "arm": "qsa_top64",
+      "N": 65536,
+      "speedup": 1.479,
+      "ppl_rel_pct": 0.687
+    }
+  ]
+}
