@@ -1,0 +1,5 @@
+{
+  "rule": ">=1.2x HF end-to-end prefill at 16K or 32K, window PPL <= +1 % (same top-k)",
+  "pass": false,
+  "passing": []
+}
