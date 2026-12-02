@@ -1,7 +1,7 @@
 # E3: Per-platform noise profiles (2026-11-03)
 
 Code:
-- `phase2_noise/noise_profiles.py`: the `NoiseProfile` class and 5 presets.
+- `phase2_noise/noise_profiles.py`: the `NoiseProfile` class and 6 presets (Helios added in E4).
 - `phase2_noise/surface_code.py`: `rotated_memory_z_circuit(d, rounds, p)` now accepts a profile as well as a float.
 - `scripts/e3_platform_lambda.py`: the platform sweep.
 
@@ -36,6 +36,7 @@ These results come from a rotated surface-code memory decoded with PyMatching, w
 | Google Willow | 5.6e-3 | 2.6e-3 | 1.25e-3 | 2.11 |
 | IBM Heron r2 | 3.8e-3 | 1.4e-3 | 5.4e-4 | 2.64 |
 | Quantinuum H2 | 1.3e-4 | 1.2e-5 | 1.1e-6 | 11.3 |
+| Quantinuum Helios (added in E4) | 6.7e-5 | 4.3e-6 | 1.9e-7 | ~19 |
 | IonQ Forte | 1.9e-3 | 7.1e-4 | 2.4e-4 | 2.86 |
 | Neutral atoms | 3.5e-3 | 1.7e-3 | 7.4e-4 | 2.18 |
 

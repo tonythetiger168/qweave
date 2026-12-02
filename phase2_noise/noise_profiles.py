@@ -77,6 +77,12 @@ PROFILES: Dict[str, NoiseProfile] = {
         p1=0.00003, p2=0.001, p_meas=0.0015, p_reset=0.0005,
         source="Quantinuum H2 spec sheet (2025): 1q 3e-5, 2q 1e-3, SPAM ~1.5e-3; "
                "idle dephasing ignored (seconds-scale coherence)"),
+    "quantinuum_helios": NoiseProfile(
+        name="Quantinuum Helios (98q trapped ion)",
+        p1=0.000025, p2=0.00079, p_meas=0.00024, p_reset=0.00024,
+        source="Quantinuum, 'Helios: A 98-qubit trapped-ion quantum computer', "
+               "arXiv:2511.05465 (2025): mean 1q 2.5e-5, 2q 7.9e-4, SPAM 4.8e-4 "
+               "(split evenly between prep and measure); idle dephasing ignored"),
     "ionq_forte": NoiseProfile(
         name="IonQ Forte (36q trapped ion)",
         p1=0.0002, p2=0.004, p_meas=0.005, p_reset=0.001,
