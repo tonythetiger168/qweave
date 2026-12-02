@@ -7,6 +7,8 @@
 ![license](https://img.shields.io/badge/license-Apache--2.0-blue)
 
 A complete quantum computing simulation platform with three development phases, designed to support the Quantum Computing Hardware R&D project.
+The repository also hosts **DiracLM**, qweave's quantum-inspired LLM line (`phase4_llm/`);
+see the [main README](https://github.com/tonythetiger168/qweave#diraclm-v01-preview).
 
 **Version:** 1.0  
 **Date:** September 2026  
@@ -120,13 +122,15 @@ This software suite provides four complementary quantum simulators and a complet
 ## Quick Start
 
 ```bash
-# Run all phases
-python -m qpu_sim_suite
+pip install -e .            # installs the `qweave` command
 
-# Run specific phase
-python -m qpu_sim_suite --phase 1
-python -m qpu_sim_suite --phase 2
-python -m qpu_sim_suite --phase 3
+# Run all phases
+qweave
+
+# Run specific phase (or: python __main__.py --phase 1)
+qweave --phase 1
+qweave --phase 2
+qweave --phase 3
 ```
 
 ### Example: Bell State
