@@ -1,0 +1,47 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "rows": [
+    {
+      "arm": "dense",
+      "win": 16384,
+      "windows": 8,
+      "ppl": 10.6838,
+      "wall_s": 4.3
+    },
+    {
+      "arm": "dense",
+      "win": 32768,
+      "windows": 4,
+      "ppl": 10.3589,
+      "wall_s": 5.0
+    },
+    {
+      "arm": "qsa_top8",
+      "win": 16384,
+      "windows": 8,
+      "ppl": 11.1811,
+      "wall_s": 17.6
+    },
+    {
+      "arm": "qsa_top8",
+      "win": 32768,
+      "windows": 4,
+      "ppl": 11.0435,
+      "wall_s": 3.8
+    },
+    {
+      "arm": "qsa_top16",
+      "win": 16384,
+      "windows": 8,
+      "ppl": 10.8624,
+      "wall_s": 3.9
+    },
+    {
+      "arm": "qsa_top16",
+      "win": 32768,
+      "windows": 4,
+      "ppl": 10.6584,
+      "wall_s": 3.8
+    }
+  ]
+}

@@ -49,7 +49,23 @@ def load_diraclm(path: str, device: Optional[str] = None, dtype=None,
         Q.QSA_CFG.update({k: q[k] for k in ("topk", "block", "local", "sink", "min_len") if k in q})
         attn = "qsa"
     device = device or ("cuda" if torch.cuda.is_available() else "cpu")
-    tok = AutoTokenizer.from_pretrained(path)
+    # a runtime-only release (no new weights) names its base checkpoint in
+    # diraclm_config.json["weights_from"]; the weights are loaded from there
+    src = cfg.get("weights_from") or path
+    tok = AutoTokenizer.from_pretrained(src)
+    kw = {}
+    if cfg.get("rope_scaling"):              # e.g. YaRN for prompts past the native window
+        from transformers import AutoConfig
+        mc = AutoConfig.from_pretrained(src)
+        rs = dict(cfg["rope_scaling"])
+        rp = dict(getattr(mc, "rope_parameters", None) or {})
+        if rp or hasattr(mc, "rope_parameters"):      # transformers >= 5
+            rp.update(rs)
+            rp.setdefault("rope_theta", getattr(mc, "rope_theta", 1e6))
+            mc.rope_parameters = rp
+        mc.rope_scaling = dict(rp or rs)
+        mc.max_position_embeddings = int(rs["original_max_position_embeddings"] * rs["factor"])
+        kw["config"] = mc
     model = AutoModelForCausalLM.from_pretrained(
-        path, torch_dtype=dtype or torch.bfloat16, attn_implementation=attn).to(device).eval()
+        src, dtype=dtype or torch.bfloat16, attn_implementation=attn, **kw).to(device).eval()
     return model, tok
