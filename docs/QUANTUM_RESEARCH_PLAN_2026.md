@@ -145,6 +145,7 @@ qweave 目前有 SV / Clifford / MPS / trajectory 模擬器、重複碼 DEM + Py
 - 輸入：演算法（QPE 化學、Shor）、碼、實體錯誤率、cycle 時間 → 實體 qubit 數、時間、魔術態工廠佔比。
 - 內建 cultivation / 傳統蒸餾成本模型、yoked 表面碼選項。
 - **驗收**：在相同假設下複現 Gidney 2025 RSA-2048 估算的量級（< 100 萬 qubit、< 1 週）。
+- **狀態（2026-12-03）**：Shor 部分完成，見 `docs/QP7_PQC_RESOURCES.md`（RSA-2048 與 ECC-256、各平台、後量子密碼比較）。QPE 化學與 cultivation 工廠成本模型尚未做。
 
 ## 4. 優先順序與時程
 
