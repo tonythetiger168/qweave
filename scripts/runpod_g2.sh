@@ -21,11 +21,14 @@ from huggingface_hub import HfApi
 api = HfApi(token=os.environ["HF_TOKEN"])
 repo = api.whoami()["name"] + "/qweave-runs"
 api.create_repo(repo, repo_type="dataset", private=True, exist_ok=True)
-api.upload_folder(folder_path="/workspace/g2", repo_id=repo, repo_type="dataset",
+api.upload_folder(folder_path=os.environ["PUSH_DIR"], repo_id=repo, repo_type="dataset",
                   path_in_repo="runs/" + os.environ.get("RUNPOD_POD_ID", "local") + "_g2")
 print("pushed ->", repo, flush=True)
 PY
-push() { python /workspace/push.py > /workspace/push.out 2>&1 || true; }
+push() {   # upload a snapshot so files are not changing mid-upload; keep push errors visible
+  local d; d=$(mktemp -d /workspace/push.XXXX) && cp -r $OUT/. $d/ && free -g > $d/mem.txt 2>&1
+  PUSH_DIR=$d python /workspace/push.py > $OUT/push.out 2>&1 || echo "push failed $(date -u +%H:%M:%S)" >> $OUT/push_fail.txt
+  rm -rf $d; }
 ( while true; do sleep 120; push; done ) &
 step() {   # step <name> <timeout> <cmd...>
   local name=$1 to=$2; shift 2; local t=$(date +%s)
@@ -43,8 +46,8 @@ git rev-parse HEAD > $OUT/commit.txt
 pip list 2>/dev/null | grep -Ei "^(torch|vllm|transformers|nvidia-cutlass-dsl) " | tee $OUT/versions.txt
 B="python phase4_llm/bench_g2_longctx.py --model $MODEL --out $OUT ${G2_ARGS:-}"
 echo "=== $(date -u +%H:%M:%S) download"; timeout 15m python -c "from huggingface_hub import snapshot_download as s; s('$MODEL')" > $OUT/download.log 2>&1; echo "download rc=$?"; push
-step run    100m $B --stage run
+step gen    100m $B --stage run
 step report 2m   $B --stage report
 date -u > $OUT/DONE
-for i in 1 2 3 4 5; do python /workspace/push.py && break; sleep $(( i * 20 )); done
+for i in 1 2 3 4 5; do push; grep -q pushed $OUT/push.out && break; sleep $(( i * 20 )); done
 echo "=== $(date -u +%H:%M:%S) G2 finished"; cat $OUT/STAGES

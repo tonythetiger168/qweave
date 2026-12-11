@@ -191,11 +191,18 @@ def stage_run(a):
     for arm in a.arms:
         QV.CFG.update(enabled=(arm != 'dense'), kernel=arm if arm != 'dense' else 'fa4')
         c0, t0 = QV.STATS['qsa_calls'], time.time()
-        outs = llm.generate([{'prompt': it['prompt']} for it in items], sp, use_tqdm=False)
         res = []
-        for it, o in zip(items, outs):
-            txt = o.outputs[0].text
-            res.append({'text': txt[:400], 'score': score(it['task'], txt, it['answers'])})
+        for c in range(0, len(items), 20):
+            chunk = items[c:c + 20]
+            outs = llm.generate([{'prompt': it['prompt']} for it in chunk], sp, use_tqdm=False)
+            for it, o in zip(chunk, outs):
+                txt = o.outputs[0].text
+                res.append({'text': txt[:400], 'score': score(it['task'], txt, it['answers'])})
+            rep['arms'][arm] = {'results': res, 'partial': True}
+            json.dump(rep, open(os.path.join(a.out, 'g2.json'), 'w'), indent=1)
+            print(f"{arm}: {len(res)}/{len(items)} done, {time.time() - t0:.0f} s, "
+                  f"mean score {sum(r['score'] for r in res) / len(res):.3f}, "
+                  f"qsa calls {QV.STATS['qsa_calls'] - c0}", flush=True)
         rep['arms'][arm] = {'results': res, 'qsa_layer_calls': QV.STATS['qsa_calls'] - c0,
                             'wall_s': round(time.time() - t0, 1),
                             'kernel_used': QV.STATS['kernel_used'] if arm != 'dense' else None,
