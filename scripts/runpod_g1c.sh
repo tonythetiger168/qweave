@@ -6,6 +6,8 @@
 set -u
 export PIP_ROOT_USER_ACTION=ignore HF_HOME=/workspace/hf TOKENIZERS_PARALLELISM=false
 export VLLM_ENABLE_V1_MULTIPROCESSING=0
+# flashinfer 0.7.3 JIT-builds its sampler with the venv nvcc (cu13) and fails on header mismatch (run osxee9jjucdpfj): use vLLM's torch sampler
+export VLLM_USE_FLASHINFER_SAMPLER=0
 OUT=/workspace/g1c; mkdir -p $OUT
 exec > >(tee -a $OUT/run.log) 2>&1
 MODEL=${MODEL:-Qwen/Qwen3-4B}
