@@ -296,5 +296,28 @@ else:
     QV.CFG.update(min_len=65536)
     check("12c QSA vLLM: only fresh single-request long prefill takes QSA", e == [1000, 0, 0, 0, 0, 0], str(e))
 
+    # [12d] G2 fix: max-key scoring finds a single needle key; dense tail rows
+    torch.manual_seed(2)
+    N, H, Hkv, D, blk = 64 * 20, 2, 1, 32, 64
+    q = torch.randn(N, H, D) * 0.1; k = torch.randn(N, Hkv, D) * 0.1
+    u = torch.randn(D); u = u / u.norm()
+    q[-blk:] += u * 3                       # last query block "asks" direction u
+    k[5 * blk + 7, 0] = u * 30              # one needle key token in block 5
+    sm = QV.select_blocks(q, k, blk, topk=1, local=1, sink=0, score='mean')
+    sx = QV.select_blocks(q, k, blk, topk=1, local=1, sink=0, score='maxk')
+    st = QV.select_blocks(q, k, blk, topk=1, local=1, sink=0, score='maxk', tail=2 * blk)
+    nb = sx.shape[-1]
+    tri = torch.ones(nb, nb, dtype=torch.bool).tril()
+    v = torch.randn(N, Hkv, D)
+    o = QV.qsa_flex(q, k, v, D ** -0.5, topk=1, block=blk, local=1, sink=0, score='maxk', tail=2 * blk)
+    full = F.scaled_dot_product_attention(q.unsqueeze(0).transpose(1, 2), k.unsqueeze(0).transpose(1, 2),
+                                          v.unsqueeze(0).transpose(1, 2), is_causal=True,
+                                          enable_gqa=True)[0].transpose(0, 1)
+    check("12d QSA G2 fix: maxk finds the needle block, tail rows dense and exact",
+          bool(sx[0, :, -1, 5].all()) and torch.equal(st[0, :, -2:], tri[-2:].expand(H, 2, nb))
+          and torch.allclose(o[-2 * blk:], full[-2 * blk:], atol=1e-5)
+          and bool((sx & ~tri).sum() == 0),
+          f"mean picks block5: {sm[0, :, -1, 5].tolist()}")
+
 print(f"QL8 validation: {sum(PASS)}/{len(PASS)} passed")
 sys.exit(0 if all(PASS) else 1)

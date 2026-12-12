@@ -121,7 +121,7 @@ def stage_e2e(a):
     from phase4_llm import qsa_vllm as QV
     kern = json.load(open(os.path.join(a.out, 'kernel.json'))) if os.path.exists(
         os.path.join(a.out, 'kernel.json')) else {'check': {}}
-    arms = [x for x in a.arms if x == 'dense' or kern['check'].get(x, {}).get('ok', True)]
+    arms = [x for x in a.arms if x == 'dense' or kern['check'].get(x.split(':')[0], {}).get('ok', True)]
     QV.install(enabled=False, topk=a.topk, min_len=a.min_len)
     tok = AutoTokenizer.from_pretrained(a.model)
     ids = G1._text_ids(tok, max(a.lens)).tolist()
@@ -145,10 +145,7 @@ def stage_e2e(a):
     rep = {'vllm': vllm.__version__, 'torch': torch.__version__, 'gpu': torch.cuda.get_device_name(),
            'model': a.model, 'topk': a.topk, 'min_len': a.min_len, 'rows': [], 'gen': []}
     for arm in arms:
-        if arm == 'dense':
-            QV.CFG['enabled'] = False
-        else:
-            QV.CFG.update(enabled=True, kernel=arm)
+        QV.apply_arm(arm)
         for N in a.lens:
             p = {'prompt_token_ids': ids[:N]}
             c0 = QV.STATS['qsa_calls']

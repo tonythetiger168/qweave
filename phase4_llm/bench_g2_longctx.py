@@ -189,7 +189,7 @@ def stage_run(a):
            'topk': a.topk, 'min_len': a.min_len, 'arms': {}, 'items': [
                {k: v for k, v in it.items() if k != 'prompt'} for it in items]}
     for arm in a.arms:
-        QV.CFG.update(enabled=(arm != 'dense'), kernel=arm if arm != 'dense' else 'fa4')
+        QV.apply_arm(arm)
         c0, t0 = QV.STATS['qsa_calls'], time.time()
         res = []
         for c in range(0, len(items), 20):
@@ -222,30 +222,30 @@ def stage_report(a):
          f"(min_len {rep['min_len']})", "",
          "Score = fraction of required answers found (RULER-style), or MC accuracy (LongBench v2). "
          "Same prompts, greedy, for both arms.", "",
-         "| length | task | n | " + " | ".join(arms) + " | QSA - dense | same answer |",
-         "|---" * (5 + len(arms)) + "|"]
+         "| length | task | n | " + " | ".join(arms) + " | " +
+         " | ".join(f"{x} - dense" for x in arms if x != 'dense') + " |",
+         "|---" * (3 + 2 * len(arms) - 1) + "|"]
     gate_rows = {}
+    qa = [x for x in arms if x != 'dense']
     for (tgt, task), idx in sorted(groups.items(), key=lambda kv: (str(kv[0][0]), kv[0][1])):
         s = {arm: sum(arms[arm]['results'][i]['score'] for i in idx) / len(idx) for arm in arms}
-        qa = [x for x in arms if x != 'dense']
-        d = s[qa[0]] - s['dense'] if qa and 'dense' in s else None
-        same = (sum(1 for i in idx if arms['dense']['results'][i]['score'] == arms[qa[0]]['results'][i]['score'])
-                / len(idx)) if qa and 'dense' in arms else None
+        ds = {x: s[x] - s['dense'] for x in qa} if 'dense' in s else {}
         L.append(f"| {tgt} | {task} | {len(idx)} | " + " | ".join(f"{100 * s[x]:.1f}" for x in arms) +
-                 f" | {100 * d:+.1f} pt | {100 * same:.0f} % |" if d is not None else "")
-        if d is not None:
-            gate_rows.setdefault(tgt, []).append(d)
+                 " | " + " | ".join(f"{100 * ds[x]:+.1f}" for x in qa) + " |")
+        for x in qa:
+            gate_rows.setdefault(x, {}).setdefault(tgt, []).append(ds.get(x, 0.0))
     L.append("")
     for arm, v in arms.items():
         L.append(f"- {arm}: wall {v['wall_s']} s for {len(items)} prompts, QSA layer calls {v['qsa_layer_calls']}"
                  + (f", kernel {v['kernel_used']}" if v['kernel_used'] else '')
                  + (f", fallback error: {v['fallback_error']}" if v.get('fallback_error') else ''))
-    mean = {str(t): round(100 * sum(v) / len(v), 2) for t, v in gate_rows.items()}
-    ruler_ok = all(mean[str(t)] >= -2.0 for t in gate_rows if t in (32768, 65536, 33000, 65000))
+    mean = {x: {str(t): round(100 * sum(v) / len(v), 2) for t, v in rows.items()} for x, rows in gate_rows.items()}
+    passing = [x for x, m in mean.items()
+               if all(d >= -2.0 for t, d in m.items() if t in ('32768', '65536', '33000', '65000'))]
     gate = {'rule': 'RULER-style mean score drop (QSA - dense) <= 2 pt at 32K and 64K',
-            'mean_delta_pt': mean, 'pass': bool(ruler_ok)}
-    L += ["", f"Mean QSA - dense per length (pt): {mean}", "",
-          f"**G2 gate ({gate['rule']}): {'PASS' if gate['pass'] else 'FAIL'}**"]
+            'mean_delta_pt': mean, 'passing_arms': passing, 'pass': bool(passing)}
+    L += ["", "Mean QSA - dense per length (pt): " + json.dumps(mean), "",
+          f"**G2 gate ({gate['rule']}): {'PASS ' + str(passing) if gate['pass'] else 'FAIL'}**"]
     json.dump(gate, open(os.path.join(a.out, 'g2_gate.json'), 'w'), indent=1)
     open(os.path.join(a.out, 'G2_RESULTS.md'), 'w').write("\n".join(L) + "\n")
     print("\n".join(L))
