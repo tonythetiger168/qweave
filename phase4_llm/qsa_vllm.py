@@ -35,7 +35,7 @@ from phase4_llm import qsa_attention as Q
 CFG = {'enabled': True, 'topk': 64, 'block': 128, 'local': 2, 'sink': 1,
        'min_len': 65536, 'kernel': 'fa4',
        'score': 'mean',   # 'mean': mean(q_blk).mean(k_blk) (G1c/G2);  'maxk': max over keys of mean(q_blk).k
-       'tail': 0}         # last `tail` query tokens attend densely (the question / instruction)
+       'tail': 512}       # last `tail` query tokens attend densely (the question / instruction)
 STATS = {'qsa_calls': 0, 'dense_calls': 0, 'kernel_used': None, 'fallback_error': None}
 
 
