@@ -50,7 +50,7 @@ echo "=== $(date -u +%H:%M:%S) download"; timeout 15m python -c "from huggingfac
 S="python phase4_llm/bench_qsa_vllm.py --model $MODEL --out $OUT/speed --lens 32768 65536 --gen-tokens 0 --arms $ARMS"
 step speed  20m $S --stage e2e
 step speedr 2m  $S --stage report
-G="python phase4_llm/bench_g2_longctx.py --model $MODEL --out $OUT --lens 33000 65000 --n 25 --longbench 0 --arms $ARMS"
+G="python phase4_llm/bench_g2_longctx.py --model $MODEL --out $OUT --lens 33000 65000 --n 25 --longbench 0 --arms ${GEN_ARMS:-$ARMS}"
 step gen    45m $G --stage run
 step report 2m  $G --stage report
 date -u > $OUT/DONE
