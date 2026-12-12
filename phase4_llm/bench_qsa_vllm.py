@@ -141,7 +141,7 @@ def stage_e2e(a):
         print('attention_config rejected, using default backend:', e, flush=True)
         llm = LLM(**base)
     sp1 = SamplingParams(max_tokens=1, temperature=0.0, logprobs=5)
-    spg = SamplingParams(max_tokens=a.gen_tokens, temperature=0.0)
+    spg = SamplingParams(max_tokens=a.gen_tokens, temperature=0.0) if a.gen_tokens else None
     rep = {'vllm': vllm.__version__, 'torch': torch.__version__, 'gpu': torch.cuda.get_device_name(),
            'model': a.model, 'topk': a.topk, 'min_len': a.min_len, 'rows': [], 'gen': []}
     for arm in arms:
