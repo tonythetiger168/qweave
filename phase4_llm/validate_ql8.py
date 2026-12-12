@@ -255,5 +255,69 @@ else:
           and torch.allclose(o_chk.transpose(1, 2), full[:, :, -5:], atol=1e-5)
           and torch.allclose(o_pad.transpose(1, 2), ref_pad, atol=1e-5))
 
+# [12] QSA inside vLLM: block-sparse tensors + eligibility (CPU; kernels run on GPU)
+if torch is None:
+    print("[SKIP] 12 QSA vLLM patch (torch not installed)")
+else:
+    from types import SimpleNamespace as NS
+    from phase4_llm import qsa_vllm as QV
+    torch.manual_seed(1)
+    N, H, Hkv, D, blk = 1000, 4, 2, 16, 64
+    q = torch.randn(N, H, D); k = torch.randn(N, Hkv, D); v = torch.randn(N, Hkv, D)
+    sel = Q.qsa_select(q.unsqueeze(0).transpose(1, 2), k.unsqueeze(0).transpose(1, 2),
+                       blk, 3, 2, 1)
+    mc, mi, fc, fi = QV.sparse_tensors(sel)
+    nb = sel.shape[-1]
+    back = QV.dense_from_sparse(mc, mi, fc, fi, nb)
+    diag_only = bool((mc == 1).all())
+    sorted_ok = all(bool((fi[0, h, r, :int(fc[0, h, r])].diff() > 0).all())
+                    for h in range(H) for r in range(nb) if int(fc[0, h, r]) > 1)
+    o = QV.qsa_flex(q, k, v, D ** -0.5, topk=3, block=blk, local=2, sink=1)
+    ref = Q.qsa_reference(q.unsqueeze(0).transpose(1, 2), k.unsqueeze(0).transpose(1, 2),
+                          v.unsqueeze(0).transpose(1, 2), sel, blk)[0].transpose(0, 1)
+    check("12a QSA vLLM: sparse tensors round-trip, diagonal = masked block, sorted idx",
+          torch.equal(back, sel) and diag_only and sorted_ok
+          and mi.dtype == torch.int32 and fc.shape == (1, H, nb))
+    check("12b QSA vLLM: flex path (N,H,D) layout == reference", torch.allclose(o, ref, atol=1e-5))
+
+    impl = NS(dcp_world_size=1, sliding_window=(-1, -1), alibi_slopes=None,
+              logits_soft_cap=None, kv_cache_dtype='auto')
+    def md(qsl, n, mq, ms):
+        return NS(query_start_loc=torch.tensor(qsl), num_actual_tokens=n,
+                  max_query_len=mq, max_seq_len=ms, causal=True)
+    QV.CFG.update(min_len=512, enabled=True)
+    qb = torch.zeros(1, 1, dtype=torch.bfloat16)
+    e = [QV._eligible(impl, md([0, 1000], 1000, 1000, 1000), qb),   # fresh prefill -> 1000
+         QV._eligible(impl, md([0, 1], 1, 1, 1001), qb),             # decode
+         QV._eligible(impl, md([0, 400], 400, 400, 1000), qb),       # chunk vs cache
+         QV._eligible(impl, md([0, 600, 1200], 1200, 600, 600), qb), # two requests
+         QV._eligible(impl, md([0, 300], 300, 300, 300), qb),        # short
+         QV._eligible(impl, None, qb)]
+    QV.CFG.update(min_len=65536)
+    check("12c QSA vLLM: only fresh single-request long prefill takes QSA", e == [1000, 0, 0, 0, 0, 0], str(e))
+
+    # [12d] G2 fix: max-key scoring finds a single needle key; dense tail rows
+    torch.manual_seed(2)
+    N, H, Hkv, D, blk = 64 * 20, 2, 1, 32, 64
+    q = torch.randn(N, H, D) * 0.1; k = torch.randn(N, Hkv, D) * 0.1
+    u = torch.randn(D); u = u / u.norm()
+    q[-blk:] += u * 3                       # last query block "asks" direction u
+    k[5 * blk + 7, 0] = u * 30              # one needle key token in block 5
+    sm = QV.select_blocks(q, k, blk, topk=1, local=1, sink=0, score='mean')
+    sx = QV.select_blocks(q, k, blk, topk=1, local=1, sink=0, score='maxk')
+    st = QV.select_blocks(q, k, blk, topk=1, local=1, sink=0, score='maxk', tail=2 * blk)
+    nb = sx.shape[-1]
+    tri = torch.ones(nb, nb, dtype=torch.bool).tril()
+    v = torch.randn(N, Hkv, D)
+    o = QV.qsa_flex(q, k, v, D ** -0.5, topk=1, block=blk, local=1, sink=0, score='maxk', tail=2 * blk)
+    full = F.scaled_dot_product_attention(q.unsqueeze(0).transpose(1, 2), k.unsqueeze(0).transpose(1, 2),
+                                          v.unsqueeze(0).transpose(1, 2), is_causal=True,
+                                          enable_gqa=True)[0].transpose(0, 1)
+    check("12d QSA G2 fix: maxk finds the needle block, tail rows dense and exact",
+          bool(sx[0, :, -1, 5].all()) and torch.equal(st[0, :, -2:], tri[-2:].expand(H, 2, nb))
+          and torch.allclose(o[-2 * blk:], full[-2 * blk:], atol=1e-5)
+          and bool((sx & ~tri).sum() == 0),
+          f"mean picks block5: {sm[0, :, -1, 5].tolist()}")
+
 print(f"QL8 validation: {sum(PASS)}/{len(PASS)} passed")
 sys.exit(0 if all(PASS) else 1)
