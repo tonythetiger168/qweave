@@ -319,5 +319,29 @@ else:
           and bool((sx & ~tri).sum() == 0),
           f"mean picks block5: {sm[0, :, -1, 5].tolist()}")
 
+    # [12e] gpt-oss learned attention sinks: reference + flex correction o * sigmoid(lse - sink)
+    torch.manual_seed(3)
+    N, H, Hkv, D, blk = 64 * 6 + 9, 4, 2, 16, 64
+    q = torch.randn(N, H, D); k = torch.randn(N, Hkv, D); v = torch.randn(N, Hkv, D)
+    snk = torch.randn(H) * 2
+    sel_all = torch.ones(1, H, 7, 7, dtype=torch.bool).tril()
+    qb, kb, vb = (x.unsqueeze(0).transpose(1, 2) for x in (q, k, v))
+    ref_s = Q.qsa_reference(qb, kb, vb, sel_all, blk, D ** -0.5, sinks=snk)
+    s_ = (qb @ kb.repeat_interleave(2, 1).transpose(-1, -2)) * D ** -0.5
+    s_ = s_.masked_fill(~torch.ones(N, N, dtype=torch.bool).tril(), float('-inf'))
+    lse = torch.logsumexp(s_, -1)
+    o_d = torch.softmax(s_, -1) @ vb.repeat_interleave(2, 1)
+    corr = o_d * torch.sigmoid(lse - snk.view(1, -1, 1)).unsqueeze(-1)
+    o_f = QV.qsa_flex(q, k, v, D ** -0.5, topk=64, block=blk, local=2, sink=1, sinks=snk)
+    check("12e QSA gpt-oss sinks: reference == dense * sigmoid(lse - sink), flex path uses it",
+          torch.allclose(ref_s, corr, atol=1e-5) and torch.allclose(o_f, corr[0].transpose(0, 1), atol=1e-5)
+          and not torch.allclose(ref_s, o_d, atol=1e-3))
+    impl_sw = NS(dcp_world_size=1, sliding_window=(127, 0), alibi_slopes=None,
+                 logits_soft_cap=None, kv_cache_dtype='auto')
+    QV.CFG.update(min_len=512, enabled=True)
+    e_sw = QV._eligible(impl_sw, md([0, 1000], 1000, 1000, 1000), qb.new_zeros(1, 1).bfloat16())
+    QV.CFG.update(min_len=65536)
+    check("12f QSA gpt-oss: sliding-window layers stay on vLLM's own kernel", e_sw == 0, str(e_sw))
+
 print(f"QL8 validation: {sum(PASS)}/{len(PASS)} passed")
 sys.exit(0 if all(PASS) else 1)

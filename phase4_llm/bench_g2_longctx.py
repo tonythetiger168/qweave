@@ -91,6 +91,19 @@ def score(task, text, answers):
     return found / len(answers)
 
 
+def chat_prompt(tok, content):
+    """Chat-formatted prompt, thinking off. Qwen3: enable_thinking=False. gpt-oss (harmony
+    format): low reasoning effort and the assistant turn opened directly on the final
+    channel, so the short answer comes first instead of a long analysis channel."""
+    msgs = [{'role': 'user', 'content': content}]
+    if 'gpt-oss' in getattr(tok, 'name_or_path', '').lower():
+        p = tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True,
+                                    reasoning_effort='low')
+        return p + '<|channel|>final<|message|>'
+    return tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True,
+                                   enable_thinking=False)
+
+
 def build_ruler(tok, hay_ids, task, target, rng):
     needles, q, ans = TASKS[task](rng)
     head = ("Below is a long text with some special statements hidden in it. Memorize them; "
@@ -98,9 +111,7 @@ def build_ruler(tok, hay_ids, task, target, rng):
     tail = f"\n\nQuestion: {q}\nAnswer briefly."
 
     def wrap(body):
-        msgs = [{'role': 'user', 'content': head + body + tail}]
-        return tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True,
-                                       enable_thinking=False)
+        return chat_prompt(tok, head + body + tail)
 
     over = len(tok(wrap(" ".join(needles)), add_special_tokens=False).input_ids)
     budget = target - over - 16
@@ -134,8 +145,7 @@ def build_longbench(tok, lo, hi, limit, rng):
              f"What is the correct answer to this question: {x['question']}\n"
              f"Choices:\n(A) {x['choice_A']}\n(B) {x['choice_B']}\n(C) {x['choice_C']}\n(D) {x['choice_D']}\n\n"
              f"Answer with only the letter of the correct choice, e.g. (A).")
-        p = tok.apply_chat_template([{'role': 'user', 'content': q}], tokenize=False,
-                                    add_generation_prompt=True, enable_thinking=False)
+        p = chat_prompt(tok, q)
         n = len(tok(p, add_special_tokens=False).input_ids)
         if lo <= n <= hi:
             items.append({'task': 'longbench', 'len': n, 'prompt': p, 'answers': [x['answer']],
@@ -266,7 +276,7 @@ if __name__ == '__main__':
     ap.add_argument('--topk', type=int, default=64)
     ap.add_argument('--min-len', type=int, default=32768)
     ap.add_argument('--max-tokens', type=int, default=96)
-    ap.add_argument('--yarn', type=float, default=4.0)
+    ap.add_argument('--yarn', type=float, default=4.0, help='Qwen3 YaRN factor; 0 = model config as is (gpt-oss)')
     ap.add_argument('--seed', type=int, default=0)
     a = ap.parse_args()
     a.n_per_len = {L: a.n128 for L in a.lens if L > 100000}

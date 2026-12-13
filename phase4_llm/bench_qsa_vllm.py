@@ -48,7 +48,8 @@ def stage_kernel(a):
     import torch
     from phase4_llm import qsa_attention as Q, qsa_vllm as QV
     rep = {'gpu': torch.cuda.get_device_name(), 'torch': torch.__version__, 'check': {}, 'rows': []}
-    H, Hkv, D, blk = 32, 8, 128, 128
+    H, Hkv, D = a.shape            # default Qwen3-4B (32, 8, 128); gpt-oss-20b is 64 8 64
+    blk = 128
     dev, dt = 'cuda', torch.bfloat16
     # --- correctness vs dense masked reference (same selection) ---
     torch.manual_seed(0)
@@ -67,6 +68,21 @@ def stage_kernel(a):
         except Exception as e:                                       # noqa: BLE001
             rep['check'][name] = {'error': f"{type(e).__name__}: {e}"[:800], 'ok': False}
         print(name, rep['check'][name], flush=True)
+    if a.sinks:                     # gpt-oss learned attention sinks (per-head logit, no value)
+        snk = torch.randn(H, device=dev, dtype=torch.float32) * 2
+        ref_s = Q.qsa_reference(q.unsqueeze(0).transpose(1, 2), k.unsqueeze(0).transpose(1, 2),
+                                v.unsqueeze(0).transpose(1, 2), sel, blk, D ** -0.5,
+                                sinks=snk)[0].transpose(0, 1).float()
+        for name in ('fa4', 'flex'):
+            try:
+                o = QV.KERNELS[name](q, k, v, D ** -0.5, topk=4, block=blk, local=2, sink=1, sinks=snk)
+                err = float((o.float() - ref_s).abs().max())
+                rep['check'][name + '_sinks'] = {'max_abs_err': round(err, 5), 'ok': err < 2e-2}
+            except Exception as e:                                   # noqa: BLE001
+                rep['check'][name + '_sinks'] = {'error': f"{type(e).__name__}: {e}"[:800], 'ok': False}
+            print(name + '_sinks', rep['check'][name + '_sinks'], flush=True)
+            # the arm runs with sinks, so a kernel only counts as OK if its sinks check passed
+            rep['check'][name]['ok'] = rep['check'][name].get('ok', False) and rep['check'][name + '_sinks']['ok']
     _dump(a.out, 'kernel.json', rep)
     # --- timing at Qwen3-4B head shapes ---
     from vllm.vllm_flash_attn import flash_attn_varlen_func
@@ -255,6 +271,9 @@ if __name__ == '__main__':
     ap.add_argument('--yarn', type=float, default=4.0)
     ap.add_argument('--gen-tokens', type=int, default=32)
     ap.add_argument('--gen-len', type=int, default=65536)
+    ap.add_argument('--shape', type=int, nargs=3, default=[32, 8, 128], metavar=('H', 'HKV', 'D'),
+                    help='attention head shape for the kernel stage (gpt-oss-20b: 64 8 64)')
+    ap.add_argument('--sinks', type=int, default=0, help='kernel stage: also check learned attention sinks')
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     globals()['stage_' + a.stage](a)

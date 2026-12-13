@@ -139,9 +139,11 @@ def _get_causal_mask_mod():
     return _causal_mm
 
 
-def qsa_fa4(q, k, v, scale, out=None, topk=64, block=128, local=2, sink=1, score='mean', tail=0):
+def qsa_fa4(q, k, v, scale, out=None, topk=64, block=128, local=2, sink=1, score='mean', tail=0,
+            sinks=None):
     """q (N, H, D), k/v (N, Hkv, D) -> writes/returns (N, H, D).
-    FA4 CuTe block-sparse forward (vLLM-bundled)."""
+    FA4 CuTe block-sparse forward (vLLM-bundled). sinks (H,): learned attention-sink
+    logits (gpt-oss), passed to FA4 as learnable_sink."""
     from vllm.vllm_flash_attn.cute.interface import _flash_attn_fwd
     from vllm.vllm_flash_attn.cute.block_sparsity import BlockSparseTensorsTorch
     sel = select_blocks(q, k, block, topk, local, sink, score, tail)
@@ -154,7 +156,8 @@ def qsa_fa4(q, k, v, scale, out=None, topk=64, block=128, local=2, sink=1, score
     res = _flash_attn_fwd(q.unsqueeze(0), k.unsqueeze(0), v.unsqueeze(0),
                           softmax_scale=scale, causal=False,
                           mask_mod=_get_causal_mask_mod(),
-                          block_sparse_tensors=bst, tile_mn=(block, block), out=o4)
+                          block_sparse_tensors=bst, tile_mn=(block, block), out=o4,
+                          learnable_sink=sinks)
     o = res[0] if isinstance(res, (tuple, list)) else res
     o = o[0]
     if out is not None and o.data_ptr() != out.data_ptr():
@@ -163,15 +166,23 @@ def qsa_fa4(q, k, v, scale, out=None, topk=64, block=128, local=2, sink=1, score
     return o
 
 
-def qsa_flex(q, k, v, scale, out=None, topk=64, block=128, local=2, sink=1, score='mean', tail=0):
-    """Same contract as qsa_fa4, through torch flex_attention (dense masked reference on CPU)."""
+def qsa_flex(q, k, v, scale, out=None, topk=64, block=128, local=2, sink=1, score='mean', tail=0,
+             sinks=None):
+    """Same contract as qsa_fa4, through torch flex_attention (dense masked reference on CPU).
+    Attention sinks: o_sink = o * sigmoid(lse - sink), from flex's (natural-log) LSE."""
     sel = select_blocks(q, k, block, topk, local, sink, score, tail)
     qb, kb, vb = (x.unsqueeze(0).transpose(1, 2) for x in (q, k, v))
     if q.is_cuda:
         bm = Q.qsa_block_mask(sel, q.shape[0], block)
-        o = Q._get_flex()(qb, kb, vb, block_mask=bm, scale=scale, enable_gqa=k.shape[1] != q.shape[1])
+        gq = k.shape[1] != q.shape[1]
+        if sinks is None:
+            o = Q._get_flex()(qb, kb, vb, block_mask=bm, scale=scale, enable_gqa=gq)
+        else:
+            o, lse = Q._get_flex()(qb, kb, vb, block_mask=bm, scale=scale, enable_gqa=gq, return_lse=True)
+            w = torch.sigmoid(lse.float() - sinks.float().view(1, -1, 1))
+            o = (o.float() * w.unsqueeze(-1)).to(q.dtype)
     else:
-        o = Q.qsa_reference(qb, kb, vb, sel, block, scale)
+        o = Q.qsa_reference(qb, kb, vb, sel, block, scale, sinks=sinks)
     o = o[0].transpose(0, 1)
     if out is not None:
         out.copy_(o)
@@ -182,10 +193,10 @@ def qsa_flex(q, k, v, scale, out=None, topk=64, block=128, local=2, sink=1, scor
 KERNELS = {'fa4': qsa_fa4, 'flex': qsa_flex}
 
 
-def run_qsa(q, k, v, scale, out=None, kernel=None):
+def run_qsa(q, k, v, scale, out=None, kernel=None, sinks=None):
     kernel = kernel or CFG['kernel']
     kw = dict(topk=CFG['topk'], block=CFG['block'], local=CFG['local'], sink=CFG['sink'],
-              score=CFG['score'], tail=CFG['tail'])
+              score=CFG['score'], tail=CFG['tail'], sinks=sinks)
     return KERNELS[kernel](q, k, v, scale, out=out, **kw)
 
 
@@ -226,14 +237,17 @@ def _patched_forward(self, layer, query, key, value, kv_cache, attn_metadata, ou
         if self.attn_type == AttentionType.DECODER:
             out = output[:N].view(N, self.num_heads, self.head_size)
             kern = CFG['kernel']
+            sinks = getattr(self, 'sinks', None)      # gpt-oss learned attention sinks
+            if sinks is not None:
+                STATS['sinks'] = True
             try:
-                run_qsa(query[:N], key[:N], value[:N], self.scale, out=out, kernel=kern)
+                run_qsa(query[:N], key[:N], value[:N], self.scale, out=out, kernel=kern, sinks=sinks)
             except Exception as e:                              # noqa: BLE001
                 if kern == 'flex':
                     raise
                 STATS['fallback_error'] = f"{type(e).__name__}: {e}"[:500]
                 CFG['kernel'] = kern = 'flex'
-                run_qsa(query[:N], key[:N], value[:N], self.scale, out=out, kernel=kern)
+                run_qsa(query[:N], key[:N], value[:N], self.scale, out=out, kernel=kern, sinks=sinks)
             STATS['qsa_calls'] += 1
             STATS['kernel_used'] = kern
             return output
