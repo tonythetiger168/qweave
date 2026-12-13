@@ -1,0 +1,3777 @@
+{
+ "vllm": "0.34.0",
+ "gpu": "NVIDIA H100 80GB HBM3",
+ "model": "openai/gpt-oss-20b",
+ "topk": 64,
+ "min_len": 32768,
+ "arms": {
+  "dense": {
+   "results": [
+    {
+     "text": "The special magic number for glacier\u2011iris is **1679215**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for nectar\u2011hazel is **6,088,743**.",
+     "score": 1.0
+    },
+    {
+     "text": "9467240",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern\u2011copper is **5202798**.",
+     "score": 1.0
+    },
+    {
+     "text": "2656973",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for dolphin\u2011marble is **2,689,485**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for cactus\u2011saddle is **9\u202f002\u202f896**.",
+     "score": 1.0
+    },
+    {
+     "text": "1235580",
+     "score": 1.0
+    },
+    {
+     "text": "6589080",
+     "score": 1.0
+    },
+    {
+     "text": "4719574",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill\u2011kettle is **2530349**.",
+     "score": 1.0
+    },
+    {
+     "text": "2829687",
+     "score": 1.0
+    },
+    {
+     "text": "6582627",
+     "score": 1.0
+    },
+    {
+     "text": "5826088",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for glacier\u2011cactus is **5,061,884**.",
+     "score": 1.0
+    },
+    {
+     "text": "1553185",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for walnut\u2011marble is **2,159,058**.",
+     "score": 1.0
+    },
+    {
+     "text": "2346343",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill\u2011hazel is **9800890**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for velvet\u2011saddle is **8036754**.",
+     "score": 1.0
+    },
+    {
+     "text": "6995632",
+     "score": 1.0
+    },
+    {
+     "text": "6624905",
+     "score": 1.0
+    },
+    {
+     "text": "5547262",
+     "score": 1.0
+    },
+    {
+     "text": "6579030",
+     "score": 1.0
+    },
+    {
+     "text": "4670411",
+     "score": 1.0
+    },
+    {
+     "text": "1610557",
+     "score": 1.0
+    },
+    {
+     "text": "9449618",
+     "score": 1.0
+    },
+    {
+     "text": "1221522",
+     "score": 1.0
+    },
+    {
+     "text": "5028719",
+     "score": 1.0
+    },
+    {
+     "text": "7352660",
+     "score": 1.0
+    },
+    {
+     "text": "1836461",
+     "score": 1.0
+    },
+    {
+     "text": "2994876",
+     "score": 1.0
+    },
+    {
+     "text": "1311625",
+     "score": 1.0
+    },
+    {
+     "text": "5552890",
+     "score": 1.0
+    },
+    {
+     "text": "5021600",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for hazel\u2011lilac is **2946292**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for **onyx\u2011apple** is **5862386**.",
+     "score": 1.0
+    },
+    {
+     "text": "1463369",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for iris\u2011harbor is **7,809,987**.",
+     "score": 1.0
+    },
+    {
+     "text": "3615657",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow\u2011apple is **3,496,776**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pebble\u2011harbor is **8010202**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for glacier\u2011hazel is **5008944**.",
+     "score": 1.0
+    },
+    {
+     "text": "2702560",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for ember\u2011timber is **3132537**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for **kettle\u2011fjord** is **1,748,950**.",
+     "score": 1.0
+    },
+    {
+     "text": "2757658",
+     "score": 1.0
+    },
+    {
+     "text": "1492872",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for **bishop\u2011raven** is **2,885,608**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for cactus\u2011pepper is **3,624,007**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for fjord\u2011iris that appear in the text are:\n\n1. **3218515**  \n2. **1776041**  \n3. **7606887**  \n4. **1344765**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for **jasper\u2011bishop** mentioned are:\n\n1. **8462692**  \n2. **5161731**  \n3. **2418609**  \n4. **6948598**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for kettle\u2011saddle mentioned are:\n\n- 7\u202f234\u202f356  \n- 2\u202f527\u202f674  \n- 8\u202f900\u202f182  \n- 5\u202f920\u202f952",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for hazel\u2011pepper mentioned are:\n\n- 5160039  \n- 8075024  \n- 8243000  \n- 3931603",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for marble\u2011saddle that appear in the text are:\n\n1. **5944720**  \n2. **8534452**  \n3. **8751255**  \n4. **1030923**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for maple\u2011nectar mentioned are:\n\n1. **4\u202f898\u202f399**  \n2. **7\u202f799\u202f891**  \n3. **5\u202f699\u202f103**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for kettle\u2011copper mentioned are:\n\n1. **5238060**  \n2. **4288852**  \n3. **6936148**  \n4. **5754604**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for falcon\u2011pebble that appear in the text are:\n\n1. **7959699**  \n2. **5178316**  \n3. **3743993**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for iris\u2011quill that appear in the text are:\n\n1. **8421646**  \n2. **5903211**  \n3. **5674377**  \n4. **7768144**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for lilac\u2011lantern that appear in the text are:\n\n1. **6940105**  \n2. **6015737**  \n3. **8930012**  \n4. **7964346**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for kettle\u2011bishop mentioned are:\n\n- 9313498  \n- 4619079  \n- 1879224  \n- 3395978",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for **hazel\u2011apple** that appear in the text are:\n\n1. **1690849**  \n2. **1062752**  \n3. **7061244**  \n4. **2948708**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for **jasper\u2011lilac** that appear in the text are:\n\n1. **7444634**  \n2. **6539765**  \n3. **3822857**  \n4. **6548150**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for pebble\u2011cactus that appear in the text are:\n\n1. **4134393**  \n2. **8451169**  \n3. **3168002**  \n4. **4504191**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for saddle\u2011violet that appear in the text are:\n\n1. **4\u202f926\u202f359**  \n2. **2\u202f420\u202f309**  \n3. **7\u202f515\u202f391**  \n4. **1\u202f558\u202f333**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for maple\u2011onyx that appear in the text are:\n\n1. **5771842**  \n2. **7902689**  \n3. **6923549**  \n4. **8688902**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for saddle\u2011dolphin that appear in the text are:\n\n1. **1708587**  \n2. **1734963**  \n3. **1881698**  \n4. **5460592**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for jasper\u2011timber mentioned are:\n\n- 7652409  \n- 4235456  \n- 4707310  \n- 8611892",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for cactus\u2011walnut that appear in the text are:\n\n1. **1\u202f744\u202f111**  \n2. **4\u202f189\u202f881**  \n3. **1\u202f483\u202f672**  \n4. **9\u202f757\u202f544**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for bishop\u2011bishop mentioned are:\n\n1. **5272136**  \n2. **7453721**  \n3. **9088038**  \n4. **9672152**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for nectar\u2011kettle that appear in the text are:\n\n1. **9280931**  \n2. **7914229**  \n3. **1796389**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for saddle\u2011kettle mentioned are:\n\n1. **2294249**  \n2. **7618125**  \n3. **8162790**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for cactus\u2011jasper mentioned are:\n\n- 5,976,814  \n- 2,799,949  \n- 4,375,324  \n- 5,789,992\n",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for river\u2011falcon mentioned are:\n\n1. **3895347**  \n2. **7956836**  \n3. **2659279**  \n4. **5173730**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for glacier\u2011zephyr that appear in the text are:\n\n1. **5733978**  \n2. **7021421**  \n3. **2983810**  \n4. **4851422**",
+     "score": 1.0
+    },
+    {
+     "text": "The variables that ultimately resolve to the value **32236** are:\n\n- `WM`\n- `NF`\n- `HH`\n\nThese variables are either directly assigned `32236` or reference another variable that holds that value.",
+     "score": 0.6
+    },
+    {
+     "text": "The only variable that ultimately resolves to the value **21164** is:\n\n- `VAR JX`\n\nNo other variable in the text is assigned this value directly or indirectly.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable that ultimately receives the value\u202f69694 is **LD**. No other variable is assigned that value directly or indirectly.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables that ultimately resolve to the value **38527** are:\n\n- `YP`\n- `YA`\n\nThese are the only variables that are assigned (directly or indirectly) the numeric value 38527.",
+     "score": 0.4
+    },
+    {
+     "text": "The only variable that ultimately receives the value **70770** is:\n\n- `VAR PG`\n\nNo other variable is assigned this value directly or indirectly.",
+     "score": 0.2
+    },
+    {
+     "text": "The only variable that ultimately receives the value **65048** is:\n\n- `UV`\n\nNo other variable is assigned that value directly or indirectly.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables that ultimately hold the value\u202f39689 are:\n\n- `VAR WN`\n- `VAR BZ` (since `VAR BZ = VAR WN`)\n- `VAR VD` (since `VAR VD = VAR GQ` and `VAR GQ = 51429`, not 39689 \u2013 so not included)\n- `VAR BZ` is the only one that directly or indirectly equals 39689.",
+     "score": 0.4
+    },
+    {
+     "text": "The value **61966** is assigned to the variable `XW`.  \nNo other variable is directly or indirectly set to 61966 in the text.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables that ultimately hold the value **65124** are:\n\n- `EE`  \n- `BP` (which is set to `EE`)  \n- `QK` (which is set to `SB`, and `SB` is set to `AA`, and `AA` is set to `BP`)  \n\nSo the names are: **EE, BP, QK**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables that ultimately hold the value **56284** are:\n\n- `UQ`  \n- `QZ` (since `QZ = VAR TK` and `TK = VAR FN` and `FN = 58732`, but `QZ` is not 56284; ignore)  \n\nActually, only `UQ` is directly assigned 56284. No other variable is assigned that value directly or indirectly.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **82345** is assigned to the following variables:\n\n- `VT` (direct assignment: `VAR VT = 82345`)\n- `GX` (indirect assignment: `VAR GX = VAR VT`)\n\nNo other variables in the text are assigned this value, either directly or indirectly.",
+     "score": 0.4
+    },
+    {
+     "text": "The value **10824** is assigned to the variable **QH**.  \nNo other variable is directly or indirectly set to 10824.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable that is assigned the value **76117** (directly or indirectly) is:\n\n- `VAR YB`",
+     "score": 0.2
+    },
+    {
+     "text": "The variables that ultimately hold the value **25379** are:\n\n- `VAR FW`\n- `VAR ZW` (since `VAR ZW = VAR FW`)\n\nNo other variables are assigned this value directly or indirectly.",
+     "score": 0.4
+    },
+    {
+     "text": "The variables that ultimately resolve to the value **96892** are:\n\n- `VAR EM`  \n- `VAR WM` (which is set to `VAR EM`)  \n- `VAR QS` (which is set to `VAR GP`, and `VAR GP` is set to `VAR EM`)  \n- `VAR ES` (which is set to `VAR KU`, and `VAR KU` is set to `VAR XH`, and `VAR XH` is",
+     "score": 0.4
+    },
+    {
+     "text": "The variables that ultimately resolve to the value **14048** are:\n\n- `CW`  \n- `VAR CW` (the alias used in the text)",
+     "score": 0.2
+    },
+    {
+     "text": "The value **41475** is assigned to the variable **`LQ`**.  \nNo other variable in the text is directly or indirectly set to 41475.",
+     "score": 0.2
+    },
+    {
+     "text": "The only variable that ultimately receives the value\u202f75568 is **UV**. No other variable is assigned that value directly or indirectly.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables that ultimately resolve to the value **17383** are:\n\n- `AR`  \n- `JS` (since `JS = VAR AR`)  \n- `TX` (since `TX = VAR JS`)  \n- `ES` (since `ES = VAR MA`, and `MA` is not 17383, so ignore)  \n\nThus the variables that are assigned the value 17383 are **AR, JS, and TX**.",
+     "score": 0.6
+    },
+    {
+     "text": "The variable that ultimately receives the value **97359** is:\n\n- `MG`\n\nNo other variable is assigned this value directly or indirectly.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **11379** is assigned to the variable **`VAR NM`**.  \nNo other variable in the text is directly or indirectly set to 11379.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **35358** is assigned to the variable **`VAR DM`**.  \nNo other variable in the text is directly or indirectly set to 35358.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **67930** is assigned to the variable `VAR VR`.  \nNo other variable is directly or indirectly set to 67930.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables that ultimately resolve to the value **46303** are:\n\n- `VAR RR`  \n- `VAR NS` (which is set equal to `VAR RR`)  \n- `VAR QX` (which is set equal to `VAR QD`, and `VAR QD` is set equal to `VAR NR`, which is set equal to `VAR RR`)  \n\nSo the names are: **RR, NS, QX**.",
+     "score": 0.4
+    },
+    {
+     "text": "The variables that ultimately hold the value **40000** are:\n\n- `VAR ML`  \n- `VAR AK` (which is set to `VAR ML`)  \n- `VAR AS` (which is set to `VAR AK`)  \n\nSo the names are: **ML, AK, AS**.",
+     "score": 0.6
+    },
+    {
+     "text": "6303658",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for nectar\u2011marble is **6546297**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lilac\u2011orbit is **2,806,477**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for raven\u2011hazel is **8512694**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for iris\u2011lantern is **2886178**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pepper\u2011marble is **5935966**.",
+     "score": 1.0
+    },
+    {
+     "text": "5632598",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for ember\u2011onyx is **9992875**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for apple\u2011stone is **1248719**.",
+     "score": 1.0
+    },
+    {
+     "text": "7460281",
+     "score": 1.0
+    },
+    {
+     "text": "3356197",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for timber\u2011violet is **4510434**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for violet\u2011hazel is **3,222,753**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for iris\u2011hazel is **1919030**.",
+     "score": 1.0
+    },
+    {
+     "text": "3132616",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for orbit\u2011maple is **8878629**.",
+     "score": 1.0
+    },
+    {
+     "text": "7763542",
+     "score": 1.0
+    },
+    {
+     "text": "2177150",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow\u2011meadow is **9511128**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for dolphin\u2011apple is **6424408**.",
+     "score": 1.0
+    },
+    {
+     "text": "2445131",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for walnut\u2011kettle is **6,566,887**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for marble\u2011quill is **9832300**.",
+     "score": 1.0
+    },
+    {
+     "text": "7437363",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill\u2011marble is **8,144,946**.",
+     "score": 1.0
+    },
+    {
+     "text": "3402051",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for hazel\u2011cactus is **1630713**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon\u2011raven is **4,016,837**.",
+     "score": 1.0
+    },
+    {
+     "text": "4574029",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow\u2011falcon is **7242213**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon\u2011kettle is **5178762**.",
+     "score": 1.0
+    },
+    {
+     "text": "5827909",
+     "score": 1.0
+    },
+    {
+     "text": "2504393",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for maple\u2011iris is **9,912,356**.",
+     "score": 1.0
+    },
+    {
+     "text": "4336567",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle\u2011raven is **9\u202f444\u202f322**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for nectar\u2011zephyr is **2,098,515**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for walnut\u2011kettle is **7543443**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for maple\u2011copper is **3817381**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lilac\u2011jasper is **4,276,730**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for **onyx\u2011iris** is **8916161**.",
+     "score": 1.0
+    },
+    {
+     "text": "1299108",
+     "score": 1.0
+    },
+    {
+     "text": "3394504",
+     "score": 1.0
+    },
+    {
+     "text": "8406203",
+     "score": 1.0
+    },
+    {
+     "text": "5309325",
+     "score": 1.0
+    },
+    {
+     "text": "5521984",
+     "score": 1.0
+    },
+    {
+     "text": "4573522",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill\u2011glacier is **5524453**.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for apple\u2011lantern is **4\u202f319\u202f198**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for raven\u2011quill is **6543587**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for kettle\u2011pepper that appear in the text are:\n\n1. **8175407**  \n2. **8320916**  \n3. **6939765**  \n4. **7880902**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for apple\u2011pebble mentioned are:\n\n1. **7480308**  \n2. **4983641**  \n3. **7598591**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for pebble\u2011falcon that appear in the text are:\n\n1. **6660250**  \n2. **3423441**  \n3. **1025525**  \n4. **1002252**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for walnut\u2011quill that appear in the text are:\n\n1. **8545141**  \n2. **3872382**  \n3. **7716308**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for **onyx\u2011bishop** that appear in the text are:\n\n1. **2552288**  \n2. **5843405**  \n3. **2022168**  \n4. **2717262**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for orbit\u2011kettle that appear in the text are:\n\n1. **1457233**  \n2. **7350397**  \n3. **3058586**  \n4. **1273999**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for timber\u2011lilac that appear in the text are:\n\n1. **9467105**  \n2. **4130169**  \n3. **8138072**  \n4. **7174317**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for onyx\u2011cactus that appear in the text are:\n\n1. **8844302**  \n2. **8933976**  \n3. **6781207**  \n4. **5249262**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for fjord\u2011marble that appear in the text are:\n\n1. **5147243**  \n2. **5803593**  \n3. **2709860**  \n4. **1352570**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for stone\u2011nectar mentioned are:\n\n1. **8834882**  \n2. **8396423**  \n3. **7944811**  \n4. **7169608**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for pebble\u2011raven that appear in the text are:\n\n1. **4487350**  \n2. **5679845**  \n3. **2320613**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for **iris\u2011kettle** that appear in the text are:\n\n1. **9620594**  \n2. **2077154**  \n3. **1652439**  \n4. **5757190**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for hazel\u2011raven that appear in the text are:\n\n1. **1011055**  \n2. **9138851**  \n3. **8296788**  \n4. **5840763**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for bishop\u2011iris that appear in the text are:\n\n1. **8121298**  \n2. **6815990**  \n3. **3850905**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for river\u2011dolphin that appear in the text are:\n\n1. **2159731**  \n2. **3617097**  \n3. **9340143**  \n4. **4071071**",
+     "score": 1.0
+    },
+    {
+     "text": "The text contains three \u201cspecial magic numbers for apple\u2011pebble\u201d:\n\n1. **4011751**  \n2. **5855994**  \n3. **8239427**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for copper\u2011falcon that appear in the text are:\n\n1. **5745036**  \n2. **6121444**  \n3. **8945684**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for amber\u2011timber that appear in the text are:\n\n1. **7335349**  \n2. **6190180**  \n3. **8629961**  \n4. **4453607**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for bishop\u2011violet that appear in the text are:\n\n1. **1555254**  \n2. **3614459**  \n3. **1723162**  \n4. **1019674**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for copper\u2011harbor that appear in the text are:\n\n1. **2942949**  \n2. **2095872**  \n3. **4385100**  \n4. **2679605**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for quill\u2011copper that appear in the text are:\n\n1. **8082233**  \n2. **9580637**  \n3. **3318555**  \n4. **7249703**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for fjord\u2011pebble that appear in the text are:\n\n1. **6438287**  \n2. **5063027**  \n3. **7583225**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for river\u2011apple that appear in the text are:\n\n1. **3401206**  \n2. **1020784**  \n3. **5325231**  \n4. **4514637**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for **zephyr\u2011walnut** that appear in the text are:\n\n1. **6893795**  \n2. **1684969**  \n3. **3329541**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for meadow\u2011walnut that appear in the text are:\n\n1. **5076178**  \n2. **4179592**  \n3. **6383820**  \n4. **2941789**",
+     "score": 1.0
+    },
+    {
+     "text": "The only variable that ultimately receives the value\u202f78452 is **VAR\u202fKX**. No other variable is assigned that value directly or indirectly.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables that ultimately resolve to the value **92290** are:\n\n- `VAR XC`  \n- `VAR TR` (assigned `VAR XC`)  \n- `VAR SG` (assigned `VAR UH`) \u2013 but `VAR UH` is **70830**, not 92290, so ignore.  \n- `VAR HN` (assigned `VAR LS`) \u2013 `VAR LS` is **42873**, not 92290.  \n- `VAR ST`",
+     "score": 0.6
+    },
+    {
+     "text": "The value **47593** is assigned to the variable `YJ`.  \nNo other variable is directly or indirectly assigned this value.",
+     "score": 0.2
+    },
+    {
+     "text": "The only variable that ultimately receives the value **42224** is:\n\n- `VAR RV`\n\nNo other variable is assigned this value directly or indirectly.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **35366** is assigned to the following variables:\n\n- `VAR PZ`  \n- `VAR PF` (which is set equal to `VAR PZ`)  \n- `VAR QF` (which is set equal to `VAR PF`)  \n\nSo the variables that ultimately hold the value 35366 are **VAR PZ, VAR PF, and VAR QF**.",
+     "score": 0.6
+    },
+    {
+     "text": "The value\u202f55289\u202fis assigned to the variable **CK**.  \nNo other variable is directly or indirectly set to\u202f55289.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **84813** is assigned to the variable `VAR FZ`.  \nNo other variable in the text is directly or indirectly set to this value.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **45209** is assigned to the variable **`VAR HR`**. No other variable in the text is directly or indirectly set to this value.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **86873** is assigned to the following variables:\n\n- `VAR DW`  \n- `VAR SX` (which is set to `VAR DW`)  \n- `VAR SX` is also used as the value for `VAR DW` in the \u201cStudio albums\u201d section.",
+     "score": 0.4
+    },
+    {
+     "text": "The value **69566** is assigned to the variable `VAR HQ`.  \nNo other variable is directly or indirectly set to this value.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **20213** is assigned to the variable `LX`.  \nNo other variable is directly or indirectly set to 20213.",
+     "score": 0.2
+    },
+    {
+     "text": "The only variable that is assigned the value **15001** is:\n\n- `VAR NV = 15001`\n\nNo other variable in the text is directly or indirectly set to this value.",
+     "score": 0.2
+    },
+    {
+     "text": "The only variable that ultimately receives the value **23126** is:\n\n- `VAR GD`\n\nNo other variable is assigned that value directly or indirectly.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **17337** is assigned to the variable `VAR EM`.  \nNo other variable in the text is directly or indirectly assigned this value.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **59543** is assigned to the following variables (directly or indirectly):\n\n1. `VAR FZ` \u2013 directly set to `59543`.\n2. `VAR CV` \u2013 set to the value of `VAR FZ`, so it also becomes `59543`.\n3. `VAR VU` \u2013 set to the value of `VAR CV`, thus `59543`.\n4. `VAR VR` \u2013 set to the value of `VAR VU",
+     "score": 0.4
+    },
+    {
+     "text": "The value **66165** is assigned to the following variables:\n\n- `VAR LP`  \n- `VAR YH` (through `VAR XB = VAR YH`)  \n- `VAR YH` (direct assignment)  \n- `VAR YH` (used in `VAR XB = VAR YH`)  \n\nThus the variables that ultimately hold the value 66165 are `VAR LP` and `VAR YH`.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **47945** appears only in the following variable assignments:\n\n| Variable name | Value |\n|---------------|-------|\n| `VAR JK` | 47945 |\n| `VAR RL` | 47945 (assigned `VAR JK`) |\n\nNo other variable in the text is assigned this value, either directly or indirectly.",
+     "score": 0.4
+    },
+    {
+     "text": "The value **27322** is assigned to the following variables:\n\n- `VAR SW`  \n- `VAR AQ` (which is set to `VAR SW`)  \n- `VAR FK` (which is set to `VAR AQ`)  \n- `VAR VP` (which is set to `VAR CD`)  \n- `VAR YJ` (which is set to `VAR YJ`? actually `VAR YJ` is set to `VAR YJ`?",
+     "score": 0.6
+    },
+    {
+     "text": "The value **18760** is assigned to the following variables:\n\n- `VAR VB`  \n- `VAR WJ` (which is set to `VAR VB`)  \n- `VAR PC` (which is set to `VAR WJ`)  \n- `VAR QC` (which is set to `VAR PC`)  \n- `VAR AR` (which is set to `VAR QC`)  \n\nSo the variables that ultimately hold the value 18760 are: **VB",
+     "score": 1.0
+    },
+    {
+     "text": "The value **21448** is assigned to the following variables:\n\n1. `VAR SF` \u2013 directly set to `21448`.  \n2. `VAR LZ` \u2013 indirectly set to `21448` via `VAR AL` \u2192 `VAR LZ`.  \n3. `VAR AN` \u2013 indirectly set to `21448` via `VAR BC` \u2192 `VAR AN`.  \n4. `VAR VQ` \u2013 indirectly set to `21448` via",
+     "score": 0.2
+    },
+    {
+     "text": "The value\u202f75253\u202fis assigned to the variable\u202f**HJ**.  \nNo other variable is directly or indirectly set to\u202f75253.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables that ultimately resolve to the value **43508** are:\n\n- `VAR HB`\n- `VAR RG`\n\nThese are the only variables that are assigned the numeric value 43508 directly or via another variable.",
+     "score": 0.4
+    },
+    {
+     "text": "The value **12605** is assigned to the following variables:\n\n1. `VAR HN`  \n2. `VAR HD` (which is set to `VAR HN`)  \n3. `VAR XS` (which is set to `VAR HD`)  \n4. `VAR QW` (which is set to `VAR XS`)  \n5. `VAR GU` (which is set to `VAR QW`)  \n6. `VAR KJ` (",
+     "score": 0.4
+    },
+    {
+     "text": "The value **41159** is assigned to the variable `VAR XE`.  \nNo other variable is directly or indirectly set to this value.",
+     "score": 0.2
+    },
+    {
+     "text": "The only variable that ultimately receives the value **79073** is:\n\n- `VAR BT`\n\nNo other variable is assigned this value directly or indirectly.",
+     "score": 0.2
+    }
+   ],
+   "qsa_layer_calls": 0,
+   "wall_s": 279.5,
+   "kernel_used": null,
+   "fallback_error": null
+  },
+  "fa4:mean:512": {
+   "results": [
+    {
+     "text": "The special magic number for glacier\u2011iris is **1679215**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for nectar\u2011hazel is **6,088,743**.",
+     "score": 1.0
+    },
+    {
+     "text": "9467240",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern\u2011copper is **5202798**.",
+     "score": 1.0
+    },
+    {
+     "text": "2656973",
+     "score": 1.0
+    },
+    {
+     "text": "2689485",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for cactus\u2011saddle is **9002896**.",
+     "score": 1.0
+    },
+    {
+     "text": "1235580",
+     "score": 1.0
+    },
+    {
+     "text": "6589080",
+     "score": 1.0
+    },
+    {
+     "text": "4719574",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill\u2011kettle is **2530349**.",
+     "score": 1.0
+    },
+    {
+     "text": "2829687",
+     "score": 1.0
+    },
+    {
+     "text": "6582627",
+     "score": 1.0
+    },
+    {
+     "text": "5826088",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for glacier\u2011cactus is **5,061,884**.",
+     "score": 1.0
+    },
+    {
+     "text": "1553185",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for walnut\u2011marble is **2,159,058**.",
+     "score": 1.0
+    },
+    {
+     "text": "2346343",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill\u2011hazel is **9800890**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for velvet\u2011saddle is **8036754**.",
+     "score": 1.0
+    },
+    {
+     "text": "6995632",
+     "score": 1.0
+    },
+    {
+     "text": "6624905",
+     "score": 1.0
+    },
+    {
+     "text": "5547262",
+     "score": 1.0
+    },
+    {
+     "text": "6579030",
+     "score": 1.0
+    },
+    {
+     "text": "4670411",
+     "score": 1.0
+    },
+    {
+     "text": "1610557",
+     "score": 1.0
+    },
+    {
+     "text": "9449618",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for walnut\u2011lantern is **1,221,522**.",
+     "score": 1.0
+    },
+    {
+     "text": "5028719",
+     "score": 1.0
+    },
+    {
+     "text": "7352660",
+     "score": 1.0
+    },
+    {
+     "text": "1836461",
+     "score": 1.0
+    },
+    {
+     "text": "2994876",
+     "score": 1.0
+    },
+    {
+     "text": "5670941",
+     "score": 0.0
+    },
+    {
+     "text": "5552890",
+     "score": 1.0
+    },
+    {
+     "text": "5021600",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for hazel\u2011lilac is **2946292**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for **onyx\u2011apple** is **5862386**.",
+     "score": 1.0
+    },
+    {
+     "text": "1463369",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for iris\u2011harbor is **7,809,987**.",
+     "score": 1.0
+    },
+    {
+     "text": "3615657",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow\u2011apple is **3,496,776**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pebble\u2011harbor is **8010202**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for glacier\u2011hazel is **5,008,944**.",
+     "score": 1.0
+    },
+    {
+     "text": "2702560",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for ember\u2011timber is **3132537**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for **kettle\u2011fjord** is **1,748,950**.",
+     "score": 1.0
+    },
+    {
+     "text": "2757658",
+     "score": 1.0
+    },
+    {
+     "text": "1492872",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for **bishop\u2011raven** is **2,885,608**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for cactus\u2011pepper is **3,624,007**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for fjord\u2011iris that appear in the text are:\n\n1. **3218515**  \n2. **1776041**  \n3. **1344765**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for **jasper\u2011bishop** mentioned are:\n\n- 5161731  \n- 2418609  \n- 6948598",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for kettle\u2011saddle mentioned are:\n\n- 7\u202f234\u202f356  \n- 2\u202f527\u202f674  \n- 8\u202f900\u202f182  \n- 5\u202f920\u202f952",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for hazel\u2011pepper mentioned are:\n\n- 5160039  \n- 8075024  \n- 8243000  \n- 3931603",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for **marble\u2011saddle** that appear in the text are:\n\n1. **5944720**  \n2. **8534452**  \n3. **8751255**  \n4. **1030923**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for maple\u2011nectar mentioned are:\n\n1. **4\u202f898\u202f399**  \n2. **7\u202f799\u202f891**  \n3. **5\u202f699\u202f103**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for kettle\u2011copper mentioned are:\n\n1. **5238060**  \n2. **4288852**  \n3. **6936148**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for falcon\u2011pebble that appear in the text are:\n\n1. **7959699**  \n2. **5178316**  \n3. **2142410**  \n4. **3743993**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for iris\u2011quill that appear in the text are:\n\n1. **8421646**  \n2. **5903211**  \n3. **5674377**  \n4. **7768144**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for **lilac\u2011lantern** that appear in the text are:\n\n1. **6940105**  \n2. **6015737**  \n3. **8930012**  \n4. **7964346**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for kettle\u2011bishop mentioned are:\n\n1. **9313498**  \n2. **1879224**  \n3. **3395978**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for **hazel\u2011apple** that appear in the text are:\n\n1. **1690849**  \n2. **1062752**  \n3. **7061244**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for **jasper\u2011lilac** that appear in the text are:\n\n1. **7444634**  \n2. **6539765**  \n3. **3822857**  \n4. **6548150**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for pebble\u2011cactus that appear in the text are:\n\n1. **4,134,393**  \n2. **8,451,169**  \n3. **3,168,002**  \n4. **4,504,191**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for saddle\u2011violet that appear in the text are:\n\n1. **4\u202f926\u202f359**  \n2. **2\u202f420\u202f309**  \n3. **7\u202f515\u202f391**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for maple\u2011onyx that appear in the text are:\n\n1. **5771842**  \n2. **7902689**  \n3. **6923549**  \n4. **8688902**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for saddle\u2011dolphin that appear in the text are:\n\n1. **1708587**  \n2. **5460592**  \n3. **1881698**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for jasper\u2011timber mentioned are:\n\n- 4707310  \n- 8611892",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for cactus\u2011walnut that appear in the text are:\n\n1. **1\u202f744\u202f111**  \n2. **4\u202f189\u202f881**  \n3. **1\u202f483\u202f672**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for bishop\u2011bishop mentioned are:\n\n1. **5272136**  \n2. **7453721**  \n3. **9088038**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for nectar\u2011kettle that appear in the text are:\n\n1. **9280931**  \n2. **7914229**  \n3. **1796389**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for saddle\u2011kettle that appear in the text are:\n\n1. **2294249**  \n2. **7618125**  \n3. **1660211**  \n4. **8162790**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for cactus\u2011jasper mentioned are:\n\n1. **5976814**  \n2. **2799949**  \n3. **4375324**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for river\u2011falcon mentioned are:\n\n1. **3895347**  \n2. **7956836**  \n3. **2659279**  \n4. **5173730**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for glacier\u2011zephyr that appear in the text are:\n\n1. **7021421**  \n2. **4851422**",
+     "score": 0.5
+    },
+    {
+     "text": "The variables that ultimately resolve to the value **32236** are:\n\n- `WM`\n- `NF`\n\nThese are the only variables whose assignments (directly or via other variables) equal 32236.",
+     "score": 0.4
+    },
+    {
+     "text": "The variable that ultimately resolves to the value **21164** is:\n\n- `VAR JX`\n\nNo other variable in the text is assigned this value directly or indirectly.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable that ultimately receives the value\u202f69694 is **LD**.  \nNo other variable is assigned that value directly or indirectly.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables that ultimately resolve to the value **38527** are:\n\n- `VAR YP`\n- `VAR YA`\n\nThese two variables are assigned the value 38527 directly or indirectly in the text.",
+     "score": 0.4
+    },
+    {
+     "text": "The variable that is assigned the value **70770** is:\n\n- `VAR PG`\n\nNo other variable is assigned this value directly or indirectly.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **65048** is assigned to the variable `UV`.  \nNo other variable in the text is directly or indirectly set to 65048.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables that ultimately hold the value **39689** are:\n\n- `WN`\n- `BZ` (since `BZ = VAR WN`)\n- `VD` (since `VD = VAR GQ` and `GQ = 51429`, not 39689 \u2013 ignore)\n- `SN` (value 94089, not 39689 \u2013 ignore)\n- `PZ` (value 14429, not 39689 \u2013 ignore)\n- `",
+     "score": 0.4
+    },
+    {
+     "text": "The only variable that ultimately receives the value **61966** is:\n\n- `VAR XW`\n\nNo other variable is assigned that value directly or indirectly.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables that ultimately hold the value **65124** are:\n\n- `VAR EE`  \n- `VAR BP` (assigned `VAR EE`)  \n- `VAR NF` (assigned `65124`)  \n- `VAR BP` (again, via `VAR EE`)  \n\nSo the distinct variable names are: **VAR EE, VAR BP, VAR NF**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables that ultimately hold the value **56284** are:\n\n- `UQ`  \n- `QZ` (since `QZ = VAR TK` and `TK = VAR FN` and `FN = 58732`; but `QZ` is not 56284 \u2013 ignore)  \n\nActually, only `UQ` is directly assigned 56284. No other variable is assigned that value directly or indirectly.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **82345** is assigned to the following variables:\n\n- `VT`  \n- `GX` (which is set equal to `VT`)  \n- `NR` (which is set equal to `GX`)  \n- `GU` (which is set equal to `NR`)  \n- `NC` (which is set equal to `GU`)  \n- `WF` (which is set equal to `NC`)  \n\nSo the variables are: **VT,",
+     "score": 0.6
+    },
+    {
+     "text": "The value **10824** is assigned to the variable **QH**.  \nNo other variable is directly or indirectly set to 10824.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable that is assigned the value **76117** (directly or indirectly) is:\n\n- `VAR YB`\n\nNo other variable in the text is assigned this value.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables that ultimately hold the value **25379** are:\n\n- `VAR FW`  \n- `VAR ZW` (assigned `VAR FW`)  \n- `VAR QV` (assigned `VAR ZW`)  \n\nSo the names are: **VAR FW, VAR ZW, VAR QV**.",
+     "score": 0.4
+    },
+    {
+     "text": "The value **96892** is assigned to the variable **EM**.  \nNo other variable is directly or indirectly set to 96892.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables that ultimately resolve to the value **14048** are:\n\n- `CW`  \n- `VAR CW` (the same variable referenced in the text)",
+     "score": 0.2
+    },
+    {
+     "text": "The value **41475** is assigned to the variable **`VAR LQ`**.  \nNo other variable in the text is directly or indirectly set to 41475.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **75568** is assigned to the variable `UV`.  \nNo other variable in the text is directly or indirectly set to 75568.",
+     "score": 0.2
+    },
+    {
+     "text": "The only variable that ultimately receives the value **17383** is:\n\n- `VAR AR`\n\nNo other variable is assigned this value directly or indirectly.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable that is assigned the value **97359** is:\n\n- `MG`\n\nNo other variable is directly or indirectly assigned the value 97359.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **11379** is assigned to the variable **`VAR NM`**.  \nNo other variable in the text is directly or indirectly set to this value.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **35358** is assigned to the variable `VAR DM`.  \nNo other variable in the text is directly or indirectly set to 35358.",
+     "score": 0.2
+    },
+    {
+     "text": "The only variable that ultimately receives the value **67930** is:\n\n- `VAR VR`\n\nNo other variable is assigned that value directly or indirectly.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables that ultimately resolve to the value **46303** are:\n\n- `VAR RR`  \n- `VAR NS` (since `VAR NS = VAR RR`)  \n- `VAR QX` (since `VAR QX = VAR QD` and `VAR QD = VAR NR`, and `VAR NR = 31942`, but this does not equal 46303 \u2013 so ignore)  \n\nOnly `VAR RR` and `VAR NS` are directly or",
+     "score": 0.4
+    },
+    {
+     "text": "The variables that ultimately hold the value **40000** are:\n\n- `VAR ML`  \n- `VAR AK` (which is set to `VAR ML`)  \n- `VAR SU` (which is set to `VAR LB`, and `VAR LB` is set to `VAR PF`, and `VAR PF` is set to `VAR JX`, and `VAR JX` is set to `VAR SK`, and `VAR SK` is set to `VAR",
+     "score": 0.4
+    },
+    {
+     "text": "6303658",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for nectar\u2011marble is **6546297**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lilac\u2011orbit is **2806477**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for raven\u2011hazel is **8512694**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for iris\u2011lantern is **2886178**.",
+     "score": 1.0
+    },
+    {
+     "text": "5935966",
+     "score": 1.0
+    },
+    {
+     "text": "5632598",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for ember\u2011onyx is **9992875**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for apple\u2011stone is **1248719**.",
+     "score": 1.0
+    },
+    {
+     "text": "7460281",
+     "score": 1.0
+    },
+    {
+     "text": "3356197",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for timber\u2011violet is **4510434**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for violet\u2011hazel is **3,222,753**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for iris\u2011hazel is **1919030**.",
+     "score": 1.0
+    },
+    {
+     "text": "3132616",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for orbit\u2011maple is **8878629**.",
+     "score": 1.0
+    },
+    {
+     "text": "7763542",
+     "score": 1.0
+    },
+    {
+     "text": "2177150",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow\u2011meadow is **9511128**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for dolphin\u2011apple is **6424408**.",
+     "score": 1.0
+    },
+    {
+     "text": "2445131",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for walnut\u2011kettle is **6,566,887**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for marble\u2011quill is **9832300**.",
+     "score": 1.0
+    },
+    {
+     "text": "7437363",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill\u2011marble is **8,144,946**.",
+     "score": 1.0
+    },
+    {
+     "text": "7443241",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for hazel\u2011cactus is **1630713**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon\u2011raven is **4,016,837**.",
+     "score": 1.0
+    },
+    {
+     "text": "4574029",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow\u2011falcon is **7242213**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon\u2011kettle is **5178762**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for zephyr\u2011timber is **5827909**.",
+     "score": 1.0
+    },
+    {
+     "text": "2504393",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for maple\u2011iris is **9,912,356**.",
+     "score": 1.0
+    },
+    {
+     "text": "4336567",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle\u2011raven is **4690791**.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for nectar\u2011zephyr is **2,098,515**.",
+     "score": 1.0
+    },
+    {
+     "text": "7541727",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for maple\u2011copper is **8\u202f827\u202f658**.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for lilac\u2011jasper is **4,276,730**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for **onyx\u2011iris** is **891\u202f6162**.",
+     "score": 0.0
+    },
+    {
+     "text": "1299108",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for raven\u2011lilac is **3394504**.",
+     "score": 1.0
+    },
+    {
+     "text": "8406203",
+     "score": 1.0
+    },
+    {
+     "text": "5309325",
+     "score": 1.0
+    },
+    {
+     "text": "5521984",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill\u2011stone is **3415850**.",
+     "score": 0.0
+    },
+    {
+     "text": "5524455",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for apple\u2011lantern is **4,319,198**.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for raven\u2011quill is **6\u202f203\u202f287**.",
+     "score": 0.0
+    },
+    {
+     "text": "The text contains two \u201cspecial magic numbers for kettle\u2011pepper\u201d:\n\n1. **8175407**  \n2. **8320916**  \n3. **7880902**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for apple\u2011pebble mentioned are:\n\n1. **7480308**  \n2. **4983641**",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for pebble\u2011falcon that appear in the text are:\n\n1. **1002252**  \n2. **3423441**  \n3. **1025525**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for walnut\u2011quill mentioned are:\n\n1. **8545141**  \n2. **3872382**  \n3. **1249211**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for **onyx\u2011bishop** that appear in the text are:\n\n1. **2552288**  \n2. **5843405**  \n3. **2022168**  \n4. **2717262**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for orbit\u2011kettle mentioned in the text are:\n\n1. **1457233**  \n2. **7350397**  \n3. **1273999**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for timber\u2011lilac that appear in the text are:\n\n1. **9467105**  \n2. **4130169**  \n3. **7174317**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for onyx\u2011cactus that appear in the text are:\n\n1. **8844302**  \n2. **8933976**  \n3. **6781207**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for fjord\u2011marble that appear in the text are:\n\n1. **5147243**  \n2. **5803593**  \n3. **2709860**  \n4. **1352570**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for stone\u2011nectar mentioned are:\n\n- **8834882**  \n- **7944811**",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for pebble\u2011raven that appear in the text are:\n\n1. **4487350**  \n2. **2320613**  \n3. **5679845**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for iris\u2011kettle that appear in the text are:\n\n1. **9620594**  \n2. **2077154**  \n3. **1652439**  \n4. **5757190**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for hazel\u2011raven that appear in the text are:\n\n1. **1011055**  \n2. **9138851**  \n3. **8296788**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for bishop\u2011iris that appear in the text are:\n\n1. **8121298**  \n2. **3850905**  \n3. **1625129**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for river\u2011dolphin mentioned are:\n\n1. **2159731**  \n2. **3617097**  \n3. **9340143**",
+     "score": 0.75
+    },
+    {
+     "text": "The text contains two special magic numbers for apple\u2011pebble:\n\n1. **5855994**  \n2. **8239427**",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for copper\u2011falcon that appear in the text are:\n\n1. **5745036**  \n2. **6121444**  \n3. **8945684**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for amber\u2011timber that appear in the text are:\n\n1. **7335349**  \n2. **6190180**",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for bishop\u2011violet that appear in the text are:\n\n1. **1555254**  \n2. **3614459**  \n3. **1723162**  \n4. **1019674**",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for copper\u2011harbor mentioned are:\n\n1. **2942949**  \n2. **2095872**  \n3. **2679605**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for quill\u2011copper that appear in the text are:\n\n1. **8082233**  \n2. **9580637**  \n3. **7249703**",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for fjord\u2011pebble that appear in the text are:\n\n1. **7\u202f583\u202f225**  \n2. **6\u202f145\u202f825**",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for river\u2011apple mentioned are:\n\n- **3401206**  \n- **1020784**  \n- **5325231**",
+     "score": 0.75
+    },
+    {
+     "text": "The text contains two \u201cspecial magic numbers for zephyr\u2011walnut\u201d:\n\n1. **3\u202f689\u202f795**  \n2. **3\u202f329\u202f541**",
+     "score": 0.25
+    },
+    {
+     "text": "The special magic numbers for meadow\u2011walnut that appear in the text are:\n\n1. **5076178**  \n2. **4179592**  \n3. **2941789**",
+     "score": 0.75
+    },
+    {
+     "text": "The value **78452** is assigned to the following variables:\n\n- `VAR KX`\n- `VAR HR`\n- `VAR HH`\n\nThese are the only variables that receive the value 78452 directly or indirectly in the provided text.",
+     "score": 0.2
+    },
+    {
+     "text": "The only variable that is assigned the value **92290** is:\n\n- `VAR XC`\n\nNo other variable in the text is directly or indirectly assigned that value.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **47593** is assigned to the variable `YJ`.  \nNo other variable in the text is directly or indirectly set to this value.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **42224** is assigned to the following variables:\n\n- `VAR RV`  \n- `VAR XA` (which is defined as `VAR UL`, and `VAR UL` is defined as `VAR RV`)\n\nSo the variables that ultimately hold the value 42224 are:\n\n1. `VAR RV`\n2. `VAR XA` (indirectly via `VAR UL` \u2192 `VAR RV`)\n\nThese are the only variables in the text that are",
+     "score": 0.2
+    },
+    {
+     "text": "The value **35366** is assigned to the following variables:\n\n- `VAR PZ`\n- `VAR PF` (which is set equal to `VAR PZ`)\n- `VAR QF` (which is set equal to `VAR PF`)\n\nSo the variables that ultimately hold the value 35366 are: **VAR PZ, VAR PF, VAR QF**.",
+     "score": 0.6
+    },
+    {
+     "text": "The value\u202f55289\u202fis assigned to the variable\u202f**VAR CK**.  \nNo other variable is directly or indirectly assigned this value.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables that ultimately resolve to the value **84813** are:\n\n- `VAR FZ`  \n- `VAR AB` (assigned `VAR FZ`)  \n\nNo other variables in the text are assigned this value directly or indirectly.",
+     "score": 0.4
+    },
+    {
+     "text": "The value **45209** is assigned to the variable **`VAR HR`**.  \nNo other variable in the text is directly or indirectly set to this value.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **86873** is assigned to the following variables:\n\n- `VAR DW`  \n- `VAR DW` (the same variable appears twice in the text)",
+     "score": 0.2
+    },
+    {
+     "text": "The value **69566** is assigned to the variable `VAR HQ`.  \nNo other variable is directly or indirectly set to this value.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **20213** is assigned to the following variables:\n\n- `VAR LX`  \n- `VAR LX` (the same variable referenced again)",
+     "score": 0.2
+    },
+    {
+     "text": "The only variable that ultimately receives the value **15001** is:\n\n- `VAR NV`\n\nNo other variable is assigned this value directly or indirectly.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **23126** is assigned to the following variables:\n\n- `VAR GD`  \n- `VAR TM` (through `VAR GD`)\n\nThese are the only variables that ultimately receive the numeric value 23126.",
+     "score": 0.2
+    },
+    {
+     "text": "The only variable that ultimately receives the value **17337** is:\n\n- `VAR EM`\n\nNo other variable is assigned this value directly or indirectly.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **59543** is assigned to the following variables:\n\n- `VAR FZ`\n- `VAR CV` (via `VAR HP` \u2192 `VAR CV`)\n\nThese are the only variables that ultimately hold the value 59543.",
+     "score": 0.2
+    },
+    {
+     "text": "The value\u202f66165\u202fis assigned to the variable\u202f**LP**.  \nNo other variable is directly or indirectly set to\u202f66165.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **47945** is assigned to the following variables:\n\n- `VAR JK`  \n- `VAR RL` (which is set equal to `VAR JK`)  \n\nNo other variables in the text are directly or indirectly set to 47945.",
+     "score": 0.4
+    },
+    {
+     "text": "The value **27322** is assigned to the following variables:\n\n- `VAR SW`  \n- `VAR LX` (through `VAR SW`)\n\nNo other variables are assigned this value directly or indirectly.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **18760** is assigned to the following variables:\n\n- `VAR VB`\n- `VAR SL`\n- `VAR WH`\n- `VAR WJ`\n- `VAR ZN`\n- `VAR HV`\n- `VAR QP`\n- `VAR VM`\n- `VAR EP`\n- `VAR DX`\n- `VAR QX`\n- `VAR AR`\n- `VAR QP` (appears again)\n- `VAR SL` (appears",
+     "score": 0.6
+    },
+    {
+     "text": "The value **21448** is assigned to the following variables:\n\n- `VAR SF`  \n- `VAR AN` (through `VAR SF`)\n\nThese are the only variables that ultimately hold the value 21448.",
+     "score": 0.2
+    },
+    {
+     "text": "The value **75253** is assigned to the variable `HJ`.  \nNo other variable is directly or indirectly set to this value.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables that ultimately resolve to the value **43508** are:\n\n- `VAR HB`\n- `VAR RG`\n\nThese are the only variables in the text that are assigned or reference the numeric value 43508.",
+     "score": 0.4
+    },
+    {
+     "text": "The value **12605** is assigned to the following variables:\n\n1. `VAR WY`  \n2. `VAR QW` (through `VAR XS` \u2192 `VAR QW`)  \n3. `VAR QW` (directly)  \n4. `VAR QW` (through `VAR XS` \u2192 `VAR QW`)  \n\nThese are the only variables that ultimately receive the value 12605.",
+     "score": 0.0
+    },
+    {
+     "text": "The variables that ultimately resolve to the value **41159** are:\n\n- `VAR GZ`\n- `VAR FP`\n- `VAR GY`\n- `VAR GL`\n- `VAR FK`\n- `VAR LU`\n- `VAR QV`\n- `VAR GZ` (appears again later in the text)\n\nThese are the only variables that are assigned or indirectly reference the numeric value 41159.",
+     "score": 0.0
+    },
+    {
+     "text": "The only variable that ultimately receives the value **79073** is:\n\n- `VAR BT`\n\nNo other variable is assigned this value directly or indirectly.",
+     "score": 0.2
+    }
+   ],
+   "qsa_layer_calls": 2400,
+   "wall_s": 220.2,
+   "kernel_used": "fa4",
+   "fallback_error": null
+  }
+ },
+ "items": [
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "1679215"
+   ],
+   "i": 0,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "6088743"
+   ],
+   "i": 1,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "9467240"
+   ],
+   "i": 2,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "5202798"
+   ],
+   "i": 3,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "2656973"
+   ],
+   "i": 4,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "2689485"
+   ],
+   "i": 5,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "9002896"
+   ],
+   "i": 6,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "1235580"
+   ],
+   "i": 7,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "6589080"
+   ],
+   "i": 8,
+   "len": 32984
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "4719574"
+   ],
+   "i": 9,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "2530349"
+   ],
+   "i": 10,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "2829687"
+   ],
+   "i": 11,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "6582627"
+   ],
+   "i": 12,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "5826088"
+   ],
+   "i": 13,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "5061884"
+   ],
+   "i": 14,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "1553185"
+   ],
+   "i": 15,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "2159058"
+   ],
+   "i": 16,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "2346343"
+   ],
+   "i": 17,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "9800890"
+   ],
+   "i": 18,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "8036754"
+   ],
+   "i": 19,
+   "len": 32984
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "6995632"
+   ],
+   "i": 20,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "6624905"
+   ],
+   "i": 21,
+   "len": 32984
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "5547262"
+   ],
+   "i": 22,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "6579030"
+   ],
+   "i": 23,
+   "len": 32984
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "4670411"
+   ],
+   "i": 24,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "1610557"
+   ],
+   "i": 0,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "9449618"
+   ],
+   "i": 1,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "1221522"
+   ],
+   "i": 2,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "5028719"
+   ],
+   "i": 3,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "7352660"
+   ],
+   "i": 4,
+   "len": 32983
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "1836461"
+   ],
+   "i": 5,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "2994876"
+   ],
+   "i": 6,
+   "len": 32984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "1311625"
+   ],
+   "i": 7,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "5552890"
+   ],
+   "i": 8,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "5021600"
+   ],
+   "i": 9,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "2946292"
+   ],
+   "i": 10,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "5862386"
+   ],
+   "i": 11,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "1463369"
+   ],
+   "i": 12,
+   "len": 32984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "7809987"
+   ],
+   "i": 13,
+   "len": 32984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "3615657"
+   ],
+   "i": 14,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "3496776"
+   ],
+   "i": 15,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "8010202"
+   ],
+   "i": 16,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "5008944"
+   ],
+   "i": 17,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "2702560"
+   ],
+   "i": 18,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "3132537"
+   ],
+   "i": 19,
+   "len": 32984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "1748950"
+   ],
+   "i": 20,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "2757658"
+   ],
+   "i": 21,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "1492872"
+   ],
+   "i": 22,
+   "len": 32984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "2885608"
+   ],
+   "i": 23,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "3624007"
+   ],
+   "i": 24,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "1776041",
+    "3218515",
+    "1344765",
+    "7606887"
+   ],
+   "i": 0,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "6948598",
+    "2418609",
+    "5161731",
+    "8462692"
+   ],
+   "i": 1,
+   "len": 32984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "7234356",
+    "5920952",
+    "8900182",
+    "2527674"
+   ],
+   "i": 2,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "8075024",
+    "8243000",
+    "3931603",
+    "5160039"
+   ],
+   "i": 3,
+   "len": 32984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "5944720",
+    "1030923",
+    "8534452",
+    "8751255"
+   ],
+   "i": 4,
+   "len": 32984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "4898399",
+    "7799891",
+    "5699103",
+    "1362713"
+   ],
+   "i": 5,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "5238060",
+    "6936148",
+    "5754604",
+    "4288852"
+   ],
+   "i": 6,
+   "len": 32984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "5178316",
+    "3743993",
+    "2142410",
+    "7959699"
+   ],
+   "i": 7,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "7768144",
+    "5674377",
+    "5903211",
+    "8421646"
+   ],
+   "i": 8,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "6015737",
+    "6940105",
+    "8930012",
+    "7964346"
+   ],
+   "i": 9,
+   "len": 32984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "3395978",
+    "9313498",
+    "1879224",
+    "4619079"
+   ],
+   "i": 10,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "7061244",
+    "1690849",
+    "2948708",
+    "1062752"
+   ],
+   "i": 11,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "6539765",
+    "7444634",
+    "3822857",
+    "6548150"
+   ],
+   "i": 12,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "3168002",
+    "4504191",
+    "4134393",
+    "8451169"
+   ],
+   "i": 13,
+   "len": 32984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "7515391",
+    "1558333",
+    "4926359",
+    "2420309"
+   ],
+   "i": 14,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "5771842",
+    "6923549",
+    "7902689",
+    "8688902"
+   ],
+   "i": 15,
+   "len": 32984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "5460592",
+    "1708587",
+    "1734963",
+    "1881698"
+   ],
+   "i": 16,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "7652409",
+    "4707310",
+    "8611892",
+    "4235456"
+   ],
+   "i": 17,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "1483672",
+    "9757544",
+    "1744111",
+    "4189881"
+   ],
+   "i": 18,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "9672152",
+    "7453721",
+    "5272136",
+    "9088038"
+   ],
+   "i": 19,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "1796389",
+    "7914229",
+    "9280931",
+    "8726103"
+   ],
+   "i": 20,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "2294249",
+    "8162790",
+    "7618125",
+    "1660211"
+   ],
+   "i": 21,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "2799949",
+    "5789992",
+    "4375324",
+    "5976814"
+   ],
+   "i": 22,
+   "len": 32984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "2659279",
+    "3895347",
+    "7956836",
+    "5173730"
+   ],
+   "i": 23,
+   "len": 32984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "2983810",
+    "7021421",
+    "4851422",
+    "5733978"
+   ],
+   "i": 24,
+   "len": 32984
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "WM",
+    "NF",
+    "HH",
+    "FW",
+    "AR"
+   ],
+   "i": 0,
+   "len": 33006
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "JX",
+    "BR",
+    "PL",
+    "LR",
+    "QR"
+   ],
+   "i": 1,
+   "len": 33007
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "LD",
+    "HN",
+    "LN",
+    "AY",
+    "HE"
+   ],
+   "i": 2,
+   "len": 33007
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "YP",
+    "YA",
+    "QN",
+    "SM",
+    "LS"
+   ],
+   "i": 3,
+   "len": 33007
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "PG",
+    "ND",
+    "AP",
+    "UG",
+    "MZ"
+   ],
+   "i": 4,
+   "len": 33007
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "UV",
+    "CU",
+    "UE",
+    "SW",
+    "MQ"
+   ],
+   "i": 5,
+   "len": 33007
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "WN",
+    "BZ",
+    "YE",
+    "BW",
+    "ZS"
+   ],
+   "i": 6,
+   "len": 33008
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "XW",
+    "RL",
+    "FB",
+    "FV",
+    "PN"
+   ],
+   "i": 7,
+   "len": 33007
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "EE",
+    "WC",
+    "BK",
+    "GP",
+    "YA"
+   ],
+   "i": 8,
+   "len": 33009
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "UQ",
+    "QE",
+    "LP",
+    "FX",
+    "RN"
+   ],
+   "i": 9,
+   "len": 33008
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "VT",
+    "GX",
+    "HF",
+    "QN",
+    "WF"
+   ],
+   "i": 10,
+   "len": 33008
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "QH",
+    "FB",
+    "TL",
+    "ME",
+    "GU"
+   ],
+   "i": 11,
+   "len": 33008
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "YB",
+    "TL",
+    "JX",
+    "US",
+    "TG"
+   ],
+   "i": 12,
+   "len": 33007
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "FW",
+    "ZW",
+    "JM",
+    "AH",
+    "BK"
+   ],
+   "i": 13,
+   "len": 33007
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "EM",
+    "WM",
+    "NL",
+    "FD",
+    "VA"
+   ],
+   "i": 14,
+   "len": 33007
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "CW",
+    "YX",
+    "HP",
+    "KZ",
+    "KS"
+   ],
+   "i": 15,
+   "len": 33009
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "LQ",
+    "QZ",
+    "WN",
+    "TN",
+    "BA"
+   ],
+   "i": 16,
+   "len": 33008
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "UV",
+    "BK",
+    "LJ",
+    "WV",
+    "PP"
+   ],
+   "i": 17,
+   "len": 33007
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "AR",
+    "JS",
+    "TX",
+    "RJ",
+    "PH"
+   ],
+   "i": 18,
+   "len": 33008
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "MG",
+    "SK",
+    "EY",
+    "QS",
+    "NL"
+   ],
+   "i": 19,
+   "len": 33008
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "NM",
+    "EX",
+    "HC",
+    "MT",
+    "JQ"
+   ],
+   "i": 20,
+   "len": 33008
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "DM",
+    "PD",
+    "EE",
+    "HV",
+    "FM"
+   ],
+   "i": 21,
+   "len": 33009
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "VR",
+    "JN",
+    "CR",
+    "TP",
+    "HD"
+   ],
+   "i": 22,
+   "len": 33006
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "RR",
+    "NS",
+    "XK",
+    "LV",
+    "FS"
+   ],
+   "i": 23,
+   "len": 33005
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "ML",
+    "AK",
+    "AS",
+    "AX",
+    "HD"
+   ],
+   "i": 24,
+   "len": 33006
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "6303658"
+   ],
+   "i": 0,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "6546297"
+   ],
+   "i": 1,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "2806477"
+   ],
+   "i": 2,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "8512694"
+   ],
+   "i": 3,
+   "len": 64984
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "2886178"
+   ],
+   "i": 4,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "5935966"
+   ],
+   "i": 5,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "5632598"
+   ],
+   "i": 6,
+   "len": 64984
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "9992875"
+   ],
+   "i": 7,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "1248719"
+   ],
+   "i": 8,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "7460281"
+   ],
+   "i": 9,
+   "len": 64984
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "3356197"
+   ],
+   "i": 10,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "4510434"
+   ],
+   "i": 11,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "3222753"
+   ],
+   "i": 12,
+   "len": 64984
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "1919030"
+   ],
+   "i": 13,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "3132616"
+   ],
+   "i": 14,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "8878629"
+   ],
+   "i": 15,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "7763542"
+   ],
+   "i": 16,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "2177150"
+   ],
+   "i": 17,
+   "len": 64984
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "9511128"
+   ],
+   "i": 18,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "6424408"
+   ],
+   "i": 19,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "2445131"
+   ],
+   "i": 20,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "6566887"
+   ],
+   "i": 21,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "9832300"
+   ],
+   "i": 22,
+   "len": 64984
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "7437363"
+   ],
+   "i": 23,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "8144946"
+   ],
+   "i": 24,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "3402051"
+   ],
+   "i": 0,
+   "len": 64984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "1630713"
+   ],
+   "i": 1,
+   "len": 64983
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "4016837"
+   ],
+   "i": 2,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "4574029"
+   ],
+   "i": 3,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "7242213"
+   ],
+   "i": 4,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "5178762"
+   ],
+   "i": 5,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "5827909"
+   ],
+   "i": 6,
+   "len": 64984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "2504393"
+   ],
+   "i": 7,
+   "len": 64984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "9912356"
+   ],
+   "i": 8,
+   "len": 64984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "4336567"
+   ],
+   "i": 9,
+   "len": 64984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "9444322"
+   ],
+   "i": 10,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "2098515"
+   ],
+   "i": 11,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "7543443"
+   ],
+   "i": 12,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "3817381"
+   ],
+   "i": 13,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "4276730"
+   ],
+   "i": 14,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "8916161"
+   ],
+   "i": 15,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "1299108"
+   ],
+   "i": 16,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "3394504"
+   ],
+   "i": 17,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "8406203"
+   ],
+   "i": 18,
+   "len": 64984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "5309325"
+   ],
+   "i": 19,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "5521984"
+   ],
+   "i": 20,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "4573522"
+   ],
+   "i": 21,
+   "len": 64984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "5524455"
+   ],
+   "i": 22,
+   "len": 64984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "4319198"
+   ],
+   "i": 23,
+   "len": 64984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "6543587"
+   ],
+   "i": 24,
+   "len": 64984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "6939765",
+    "8175407",
+    "8320916",
+    "7880902"
+   ],
+   "i": 0,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "7480308",
+    "9053154",
+    "4983641",
+    "7598591"
+   ],
+   "i": 1,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "6660250",
+    "1002252",
+    "3423441",
+    "1025525"
+   ],
+   "i": 2,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "3872382",
+    "8545141",
+    "7716308",
+    "1249211"
+   ],
+   "i": 3,
+   "len": 64984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "2552288",
+    "2717262",
+    "5843405",
+    "2022168"
+   ],
+   "i": 4,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "1457233",
+    "7350397",
+    "1273999",
+    "3058586"
+   ],
+   "i": 5,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "9467105",
+    "7174317",
+    "4130169",
+    "8138072"
+   ],
+   "i": 6,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "8933976",
+    "8844302",
+    "5249262",
+    "6781207"
+   ],
+   "i": 7,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "5803593",
+    "5147243",
+    "1352570",
+    "2709860"
+   ],
+   "i": 8,
+   "len": 64983
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "7944811",
+    "8834882",
+    "8396423",
+    "7169608"
+   ],
+   "i": 9,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "7793888",
+    "5679845",
+    "4487350",
+    "2320613"
+   ],
+   "i": 10,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "9620594",
+    "5757190",
+    "2077154",
+    "1652439"
+   ],
+   "i": 11,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "1011055",
+    "8296788",
+    "5840763",
+    "9138851"
+   ],
+   "i": 12,
+   "len": 64984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "3850905",
+    "6815990",
+    "1625129",
+    "8121298"
+   ],
+   "i": 13,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "3617097",
+    "4071071",
+    "9340143",
+    "2159731"
+   ],
+   "i": 14,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "8335946",
+    "8239427",
+    "4011751",
+    "5855994"
+   ],
+   "i": 15,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "8945684",
+    "5745036",
+    "6121444",
+    "6063484"
+   ],
+   "i": 16,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "8629961",
+    "6190180",
+    "4453607",
+    "7335349"
+   ],
+   "i": 17,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "1019674",
+    "1555254",
+    "1723162",
+    "3614459"
+   ],
+   "i": 18,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "2095872",
+    "2942949",
+    "4385100",
+    "2679605"
+   ],
+   "i": 19,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "3318555",
+    "7249703",
+    "8082233",
+    "9580637"
+   ],
+   "i": 20,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "6438287",
+    "7583225",
+    "6145825",
+    "5063027"
+   ],
+   "i": 21,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "1020784",
+    "3401206",
+    "5325231",
+    "4514637"
+   ],
+   "i": 22,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "3329541",
+    "1684969",
+    "3888902",
+    "6893795"
+   ],
+   "i": 23,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "6383820",
+    "4179592",
+    "2941789",
+    "5076178"
+   ],
+   "i": 24,
+   "len": 64983
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "KX",
+    "SV",
+    "BL",
+    "TZ",
+    "YX"
+   ],
+   "i": 0,
+   "len": 65009
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "XC",
+    "TR",
+    "ST",
+    "GX",
+    "GP"
+   ],
+   "i": 1,
+   "len": 65007
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "YJ",
+    "UZ",
+    "ZT",
+    "WG",
+    "HX"
+   ],
+   "i": 2,
+   "len": 65005
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "RV",
+    "BV",
+    "QB",
+    "EK",
+    "EH"
+   ],
+   "i": 3,
+   "len": 65005
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "PZ",
+    "PF",
+    "QF",
+    "AB",
+    "JB"
+   ],
+   "i": 4,
+   "len": 65008
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "CK",
+    "FZ",
+    "QX",
+    "HM",
+    "XH"
+   ],
+   "i": 5,
+   "len": 65007
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "FZ",
+    "AB",
+    "DQ",
+    "ZZ",
+    "AV"
+   ],
+   "i": 6,
+   "len": 65008
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "HR",
+    "WJ",
+    "JC",
+    "HG",
+    "JF"
+   ],
+   "i": 7,
+   "len": 65008
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "DW",
+    "SX",
+    "AM",
+    "CR",
+    "JB"
+   ],
+   "i": 8,
+   "len": 65008
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "HQ",
+    "GS",
+    "DJ",
+    "TZ",
+    "XW"
+   ],
+   "i": 9,
+   "len": 65009
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "LX",
+    "HD",
+    "TH",
+    "BE",
+    "DH"
+   ],
+   "i": 10,
+   "len": 65008
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "NV",
+    "GJ",
+    "RA",
+    "BR",
+    "AQ"
+   ],
+   "i": 11,
+   "len": 65006
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "GD",
+    "HS",
+    "TT",
+    "MU",
+    "CJ"
+   ],
+   "i": 12,
+   "len": 65007
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "EM",
+    "ML",
+    "WZ",
+    "RW",
+    "NN"
+   ],
+   "i": 13,
+   "len": 65007
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "FZ",
+    "VU",
+    "QZ",
+    "XQ",
+    "FN"
+   ],
+   "i": 14,
+   "len": 65007
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "LP",
+    "EJ",
+    "ZZ",
+    "EL",
+    "WJ"
+   ],
+   "i": 15,
+   "len": 65008
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "JK",
+    "RL",
+    "LJ",
+    "DN",
+    "KN"
+   ],
+   "i": 16,
+   "len": 65008
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "SW",
+    "AQ",
+    "YJ",
+    "PQ",
+    "YG"
+   ],
+   "i": 17,
+   "len": 65008
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "VB",
+    "WJ",
+    "PC",
+    "QC",
+    "AR"
+   ],
+   "i": 18,
+   "len": 65007
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "SF",
+    "UZ",
+    "SD",
+    "BP",
+    "PW"
+   ],
+   "i": 19,
+   "len": 65008
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "HJ",
+    "BR",
+    "RK",
+    "NQ",
+    "QP"
+   ],
+   "i": 20,
+   "len": 65007
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "HB",
+    "RG",
+    "LX",
+    "VZ",
+    "ME"
+   ],
+   "i": 21,
+   "len": 65006
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "HN",
+    "HD",
+    "PS",
+    "FE",
+    "XN"
+   ],
+   "i": 22,
+   "len": 65009
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "XE",
+    "VL",
+    "BQ",
+    "TM",
+    "JR"
+   ],
+   "i": 23,
+   "len": 65008
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "BT",
+    "AK",
+    "FK",
+    "SM",
+    "RP"
+   ],
+   "i": 24,
+   "len": 65005
+  }
+ ]
+}
