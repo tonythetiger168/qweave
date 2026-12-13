@@ -87,6 +87,8 @@ def score(task, text, answers):
     if task == 'longbench':
         m = re.findall(r"\(?\b([ABCD])\b\)?", text.split('</think>')[-1])
         return float(bool(m) and m[0] == answers[0])
+    # gpt-oss writes numbers with thousands separators ("6,088,743", "9\u202f002\u202f896")
+    text = re.sub(r'(?<=\d)[,\u202f\u2009\u00a0\u2007 ](?=\d{3}\b)', '', text)
     found = sum(1 for a in answers if re.search(r'\b' + re.escape(a) + r'\b', text))
     return found / len(answers)
 
