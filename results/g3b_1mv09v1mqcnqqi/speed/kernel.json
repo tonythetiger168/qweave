@@ -1,0 +1,46 @@
+{
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "torch": "2.14.0+cu130",
+  "check": {
+    "fa4": {
+      "max_abs_err": 0.01562,
+      "ok": true
+    },
+    "flex": {
+      "max_abs_err": 0.01562,
+      "ok": true
+    },
+    "fa4_sinks": {
+      "max_abs_err": 0.01562,
+      "ok": true
+    },
+    "flex_sinks": {
+      "max_abs_err": 0.01562,
+      "ok": true
+    }
+  },
+  "rows": [
+    {
+      "N": 32768,
+      "dense_vllm_fa_ms": 16.149,
+      "dense_fa_version": 3,
+      "dense_fa4_ms": 18.021,
+      "select_top64_ms": 2.113,
+      "fa4_top64_ms": 10.826,
+      "fa4_top64_x": 1.492,
+      "flex_top64_ms": 13.817,
+      "flex_top64_x": 1.169
+    },
+    {
+      "N": 65536,
+      "dense_vllm_fa_ms": 66.864,
+      "dense_fa_version": 3,
+      "dense_fa4_ms": 74.485,
+      "select_top64_ms": 4.882,
+      "fa4_top64_ms": 23.263,
+      "fa4_top64_x": 2.874,
+      "flex_top64_ms": 31.08,
+      "flex_top64_x": 2.151
+    }
+  ]
+}
