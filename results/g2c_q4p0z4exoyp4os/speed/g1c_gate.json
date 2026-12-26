@@ -1,0 +1,16 @@
+{
+  "rule": ">= 1.2x vs vLLM dense end-to-end at 64K with the G1b top-64 (+0.69 % PPL)",
+  "best": {
+    "32768": [
+      "fa4:mean:512",
+      1.274,
+      1.273
+    ],
+    "65536": [
+      "fa4:mean:512",
+      1.954,
+      1.97
+    ]
+  },
+  "pass": true
+}

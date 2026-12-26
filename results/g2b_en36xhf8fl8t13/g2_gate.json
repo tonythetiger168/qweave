@@ -1,0 +1,19 @@
+{
+ "rule": "RULER-style mean score drop (QSA - dense) <= 2 pt at 32K and 64K",
+ "mean_delta_pt": {
+  "fa4:mean:512": {
+   "33000": 0.35,
+   "65000": -2.95
+  },
+  "fa4:maxk:0": {
+   "33000": -9.15,
+   "65000": -11.35
+  },
+  "fa4:maxk:512": {
+   "33000": -0.85,
+   "65000": -4.9
+  }
+ },
+ "passing_arms": [],
+ "pass": false
+}

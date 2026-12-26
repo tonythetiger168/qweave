@@ -1,0 +1,4 @@
+speed rc=1 wall=92s
+speedr rc=0 wall=0s
+gen rc=0 wall=1469s
+report rc=0 wall=0s

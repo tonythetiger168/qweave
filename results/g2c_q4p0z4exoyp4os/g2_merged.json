@@ -1,0 +1,6201 @@
+{
+ "vllm": "0.34.0",
+ "gpu": "NVIDIA H100 80GB HBM3",
+ "model": "Qwen/Qwen3-4B",
+ "topk": 64,
+ "min_len": 32768,
+ "arms": {
+  "dense": {
+   "results": [
+    {
+     "text": "The special magic number for glacier-iris is 1679215.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for nectar-hazel is 6088743.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-onyx is 3336625.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for copper-walnut is 9934935.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for copper-harbor is 6539790.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for copper-ember is 8284194.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-raven mentioned in the text is 9002896.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for walnut-violet is 1235580.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for apple-nectar is 6589080.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for harbor-quartz is 4719574.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-kettle is 2530349.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for onyx-nectar is 2829687.",
+     "score": 1.0
+    },
+    {
+     "text": "6582627",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for amber-kettle is 2537331.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for velvet-amber is 4084805.",
+     "score": 1.0
+    },
+    {
+     "text": "8994863",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-meadow is 1648297.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for hazel-pebble is 5624373.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for iris-zephyr is 8559194.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for ember-maple is 6441267.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for dolphin-quartz is 5077461.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-timber mentioned in the text is 7242134.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for jasper-violet is 2687914.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for stone-quill is 2241461.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quartz-falcon is 7563404.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-stone is 4532887.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-ember is 7015559.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for marble-dolphin mentioned in the provided text is 6992010.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-velvet is 3220368.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-raven is: 8471769.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quartz-zephyr is: 7741367.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for zephyr-ember is: 2364749.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-raven is: 9296092.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for dolphin-orbit is 1598367.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pepper-jasper is 7764055.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-marble is 3611610.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for amber-kettle is: 8097401.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for river-pebble is: 4476775.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for cactus-iris is: 1162817.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for maple-walnut is: 3189328.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-kettle mentioned in the provided text is 8010202.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for bishop-onyx is 6080222.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for iris-meadow is 1590218.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quartz-glacier is: 6668440.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for kettle-fjord is 1748950.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-meadow is 2055669.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-nectar is: 1167172.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for timber-jasper is: 8997596.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pepper-maple is 7318113.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-river is 8050318.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for pebble-violet mentioned in the text are: 7855610 and 7315476.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for copper-zephyr mentioned in the text are: 8485396, 2881711, and 3581658.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for ember-lilac mentioned in the text are: 5944720, 9108226, and 2451219.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for quill-meadow mentioned in the text are: 2552782, 8909365, and 9349678.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for stone-apple mentioned in the text are: 7647719, 5304627, and 7684522.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for stone-harbor mentioned in the text are: 5403797, 9952970, and 6127183.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for pebble-lantern mentioned in the text are: 9775490, 2766748, and 9915006.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for lantern-orbit mentioned in the text are: 3068600, 3021954, and 7731296.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for iris-saddle mentioned in the text are: 8997954, 6339184, and 9414900.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for violet-saddle mentioned in the text are: 7559321, 6962645, and 8910941.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for apple-fjord mentioned in the text are:\n\n- 2948708\n- 5535346\n- 1062752\n- 1690849",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for jasper-lilac mentioned in the text are: 7444634, 6539765, and 3822857.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for pebble-cactus mentioned in the text are: 4134393, 8451169, and 4504191.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for saddle-violet mentioned in the text are: 1558333, 7515391, and 2420309.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for onyx-amber mentioned in the text are: 8688902, 7902689, and 6923549.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for zephyr-stone mentioned in the text are:  \n- 3732296  \n- 6868707  \n- 1881698  \n- 1734963",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for hazel-raven mentioned in the text are: 4707310, 4235456, and 6695927.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for river-pebble mentioned in the text are: 1744111, 4189881, and 7185828.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for bishop-pebble mentioned in the text are: 6770361, 9088038, and 5272136. Additionally, there is a mention of 7453721, but it is associated with \"The Snowmen\" episode of Doctor Who, not directly with bishop-pebble. Therefore, the three magic numbers for bishop-pebble are 6770",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for kettle-violet mentioned in the text are: 8726103, 7914229, and 9280931.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for kettle-harbor mentioned in the text are: 8162790, 4026431, and 7618125.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for copper-raven mentioned in the text are: 8411899 and 5789992.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for copper-pepper mentioned in the text are 4658518 and 5173730.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for zephyr-falcon mentioned in the text are: 4717126, 4851422, and 5733978.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for marble-amber mentioned in the text are: 1260026, 3875319, and 3303309.",
+     "score": 0.75
+    },
+    {
+     "text": "The variables assigned the value 90684 are:\n\n- **VAR XE** (assigned directly to 90684)\n- **VAR XG** (assigned through **VAR XE**)\n- **VAR GY** (assigned through **VAR XG**)",
+     "score": 0.0
+    },
+    {
+     "text": "The variables assigned the value 99143 are:\n\n- BB\n- RG\n- BY\n- PH\n- CR\n- AN\n- UA\n- TL",
+     "score": 0.6
+    },
+    {
+     "text": "The variables assigned the value 88671 are:\n\n- **VAR LU** (mentioned in the \"Football career\" section)\n- **VAR XA** (mentioned in the \"No. 20 Squadron RAAF\" section, which is assigned the value of VAR LU, which is 88671)",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 56759 is \"QC\". It is directly mentioned in the text as \"VAR QC = 56759\". Additionally, \"UK\" is assigned the value of \"QC\" later in the text, as \"VAR UK = VAR QC\". Therefore, the variables assigned the value 56759 are \"QC\" and \"UK\".",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 76226 is **KT**. It is directly assigned in the section titled \"Takalik Abaj\" as \"VAR KT = 76226\". Additionally, **VE** is assigned the value of **KT** in the section \"NBA\" where \"VAR VE = VAR KT\". Therefore, the variables are **KT** and **VE**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `VAR SZ` is assigned the value 95814. It is also referenced by `VAR PL` and `VAR TJ`, but they are not directly assigned 95814. Therefore, the only variable directly assigned 95814 is `VAR SZ`. \n\nAnswer: VAR SZ.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `GQ` is assigned the value 10412. It is also referenced in the text through `VAR VD = VAR GQ`, so `VD` is indirectly assigned the value 10412. Therefore, the variables are `GQ` and `VD`.",
+     "score": 0.4
+    },
+    {
+     "text": "The variables assigned the value 99861 are:\n\n- VAR PF\n- VAR VJ\n- VAR XD\n- VAR CT\n- VAR QZ\n- VAR BC\n- VAR TQ\n- VAR WH\n- VAR DL\n- VAR RG\n- VAR BH\n- VAR CE\n- VAR VM\n- VAR PU\n- VAR AX\n- VAR CE\n\nThese variables are directly or indirectly assigned the value 99861 through",
+     "score": 0.8
+    },
+    {
+     "text": "The variables assigned the value 17919 are:\n\n- **VAR LG**: Assigned 17919.\n- **VAR NA**: Assigned 17919 (since VAR NA = VAR LG).\n- **VAR TY**: Assigned 17919 (since VAR TY = VAR GZ, and VAR GZ is not explicitly assigned, but in the context of the text, it's implied that VAR TY is assigned 179",
+     "score": 0.4
+    },
+    {
+     "text": "The variables assigned the value 89584 are:\n\n- **YM** (from the line \"VAR YM = 89584\")\n- **VT** (from \"VAR VT = VAR YM\")\n- **BD** (from \"VAR BD = VAR TZ\" where TZ was previously assigned to \"VAR BD\")\n- **AY** (from \"VAR AY = VAR ZD\" where ZD was previously assigned to \"VAR BD\")\n- **",
+     "score": 0.6
+    },
+    {
+     "text": "The variable assigned the value 69890 is QV. Additionally, the variable VU is assigned the value SZ, which is not 69890. However, the variable ZR is assigned the value ZF, which is not 69890. Therefore, the only variable directly assigned the value 69890 is QV.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable VAR XX is assigned the value 96761. Additionally, VAR ET is assigned the value of VAR XX, which is 96761. Therefore, the variables with the value 96761 are VAR XX and VAR ET.",
+     "score": 0.4
+    },
+    {
+     "text": "The variables assigned the value 43303 are:\n\n- **VAR HT**\n- **VAR SU**\n- **VAR EA**\n- **VAR ZT**\n- **VAR RP**\n- **VAR FW**\n- **VAR CL**\n- **VAR ZB**\n- **VAR ZT**\n- **VAR ZB**\n- **VAR ZT**\n- **VAR ZB**\n- **VAR ZT**\n- **VAR ZB**\n- **VAR ZT",
+     "score": 0.6
+    },
+    {
+     "text": "The variable assigned the value 67716 is **SG**. Additionally, **KU** is assigned the value of **SG** through the line \"VAR KU = VAR SG\". Therefore, the variables with the value 67716 are **SG** and **KU**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 21203 are:\n\n- TJ\n- DZ\n- AE\n- HQ\n- JL\n- SH\n- JP\n- JN\n- YE\n- RN\n- PY\n- JN\n- DM\n- BE\n- TT\n\nNote: The value 21203 is assigned to TJ, which is then used to assign DZ, AE, HQ, JL, SH, JP, J",
+     "score": 0.8
+    },
+    {
+     "text": "The variables assigned the value 86135 are:\n\n- VAR PR\n- VAR QH\n- VAR TU\n- VAR WK\n- VAR QM\n- VAR QH\n- VAR TU\n- VAR WK\n- VAR QM\n- VAR QH\n- VAR TU\n- VAR WK\n- VAR QM\n- VAR QH\n- VAR TU\n- VAR WK\n\nHowever, upon closer inspection, the value 861",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 42949 is **VAR TP**. It is directly assigned the value 42949 in the text. Additionally, **VAR KC** is assigned the value of **VAR XB**, which is not explicitly stated, but **VAR XB** is assigned the value of **VAR JE**, which is 10067. Therefore, **VAR TP** is the only variable directly assigned the value 4294",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 92667 are:\n\n- **KK**: Assigned directly in the \"Publicity\" section.\n- **YR**: Assigned through **KK** in the \"Later years and legacy\" section.\n- **CV**: Assigned through **YR** in the \"Great Fire of Rome (64 AD)\" section.\n- **DJ**: Assigned through **CV** in the \"Nero in Jewish and Christian tradition\" section.\n- **PE",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 37082 is \"VAR SL\". Additionally, \"VAR MQ\" is assigned the value of \"VAR SL\", and \"VAR XZ\" is assigned the value of \"VAR QL\", which is not 37082. Therefore, the variables directly or indirectly assigned 37082 are \"VAR SL\" and \"VAR MQ\".",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 56188 are:\n\n- **TA** (from \"VAR TA = 56188\")\n- **ZY** (from \"VAR ZY = MV\" and \"MV\" is assigned to \"VAR MV = 36399\", but this is not 56188)\n- **PV** (from \"VAR PV = PD\" and \"PD\" is assigned to \"VAR PD = VAR",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 61723 are:\n\n- **VAR KQ** (assigned directly)\n- **VAR MB** (assigned through VAR KQ)\n- **VAR DM** (assigned through VAR MB)\n- **VAR CE** (assigned through VAR DM)\n- **VAR UB** (assigned through VAR CE)\n- **VAR PJ** (assigned through VAR CE)\n- **VAR KW** (assigned through VAR CE)",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 50773 is \"VAR HE\". It is directly mentioned in the text under the \"Christian tradition\" section. Additionally, \"VAR YU\" is assigned the value of \"VAR HE\" in the \"Manila\" section. Therefore, the variables with the value 50773 are \"VAR HE\" and \"VAR YU\".",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 96297 are:\n\n- **XK**: Directly assigned to 96297.\n- **LA**: Assigned to XK, which is 96297.\n- **QM**: Assigned to SY, which is indirectly 96297.\n- **NR**: Assigned to WG, which is indirectly 96297.\n- **NT**: Assigned to SX, which is indirectly 96",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `VAR AK = 93266` is directly assigned the value 93266. Additionally, `VAR AS = VAR AK` and `VAR AX = VAR AS` refer to `VAR AK`, so `VAR AS` and `VAR AX` are also assigned the value 93266 indirectly. Therefore, the variables assigned the value 93266 are: AK, AS, and AX.",
+     "score": 0.6
+    },
+    {
+     "text": "The variable `VAR WT` is assigned the value 56325. Additionally, `VAR WN` is assigned the value 56325, and `VAR FK` is assigned the value 56621, which is not 56325. However, `VAR WP` is assigned 76725, and `VAR ZW` is assigned 93267. The variable `VAR VP`",
+     "score": 0.4
+    },
+    {
+     "text": "The special magic number for quill-violet is 8477402.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow-raven is 3132616.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for orbit-maple mentioned in the text is 8878629.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for walnut-saddle is 7763542.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for violet-pebble is 2177150.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for amber-meadow is 3363062.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-falcon is 6573716.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow-dolphin is 2049817.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-walnut is 8567590.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for marble-quill mentioned in the text is 9832300.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for cactus-kettle mentioned in the text is 7437363.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-marble is 8144946.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for timber-meadow is 7704363.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for cactus-meadow mentioned in the text is 2182240.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for stone-glacier is 2944130.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pebble-zephyr is 6078596.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for hazel-cactus mentioned in the text is 8830737.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for timber-onyx is 1630713.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for fjord-dolphin mentioned in the provided text is 9595343.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for harbor-marble is 2861461.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for velvet-quill mentioned in the text is 1407514.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-stone mentioned in the text is 7017923.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pepper-dolphin mentioned in the text is 5517456.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for iris-apple is 4962075.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for ember-orbit mentioned in the text is 1733042.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for marble-copper is 8410161.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for velvet-saddle is: 8642609.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-nectar is 5928188.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-walnut is: 6271087.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for timber-pebble is not mentioned in the text. However, the special magic number for marble-fjord is 2530868, and the special magic number for dolphin-stone is 1294101. The text does not provide a special magic number for timber-pebble.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for hazel-lantern is: 4791916.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quartz-river is 5544141.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for onyx-cactus is 8425413.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for harbor-pepper is: 9672276.",
+     "score": 1.0
+    },
+    {
+     "text": "3549218",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for maple-copper is 1541595.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pebble-zephyr is 5397215.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow-falcon is 5865708.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for river-onyx is 3442574.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for kettle-pebble is: 4154616.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for jasper-lilac is 8888590.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lilac-walnut is not mentioned in the provided text.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for walnut-amber is 8575071.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow-velvet mentioned in the text is 5202369.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for kettle-zephyr mentioned in the provided text is 8548734.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for kettle-marble is: 3226499.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-glacier is 6997690.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for maple-kettle is: 7480308.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pebble-stone is 4328542.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for apple-copper is 2930018.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for orbit-lilac mentioned in the text are: 8379577, 1457233, and 5325716.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for glacier-saddle mentioned in the text are 7439780 and 5303219.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for iris-timber mentioned in the text are:\n\n- 6265375\n- 5752828\n- 6818554",
+     "score": 0.75
+    },
+    {
+     "text": "8956889, 5803593, 1389628, 7246393.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for dolphin-raven mentioned in the text are 7944811 and 3229627.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for harbor-nectar mentioned in the text are: 7793888, 2472257, and 9707576.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for dolphin-apple mentioned in the text are 8530910, 8027652, and 5952050.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for iris-glacier mentioned in the text are: 4895783, 9132016, and 7719983.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for hazel-bishop mentioned in the text are:\n\n- 8025303\n- 6101190\n- 7202109",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for kettle-bishop mentioned in the text are:\n\n- 6559978\n- 2104355\n- 4804353",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for copper-pepper mentioned in the text are: 1536622, 1166288, and 4002904.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for bishop-quill mentioned in the text are 3648263, 1635179, and 9033524.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for zephyr-dolphin mentioned in the text are:\n\n- 2004144\n- 2137726\n- 8739423",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for stone-stone mentioned in the text are: 7188233, 1118655, and 5942399.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for marble-maple mentioned in the text are: 3264183, 3336277, and 2704968.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for falcon-marble mentioned in the text are 9412285 and 2709119. Additionally, there is a mention of 8477373, which is associated with Josepha Petrick Kemarre's career. Therefore, the special magic numbers are 9412285, 2709119, and 8477373",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for raven-velvet mentioned in the text are 7344137 and 9868925.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for meadow-hazel mentioned in the text are: 5758426, 7112777, and 9479297.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for lantern-pepper mentioned in the text are: 2943339, 9213320, and 3110566.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for quartz-copper mentioned in the text are 9416728, 3426173, and 5216338.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for copper-zephyr mentioned in the text are: 6570177, 6988074, and 1536711.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for stone-zephyr mentioned in the text are 2334838 and 1130606.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for pebble-falcon mentioned in the text are: 9345371, 2240686, and 4342814.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for dolphin-pepper mentioned in the text are 7787016 and 4320695.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for ember-fjord mentioned in the text are: 2963461, 7101620, and 8026138.",
+     "score": 0.75
+    },
+    {
+     "text": "The variable assigned the value 87862 is \"VAR TR\" which is mentioned in the section about \"Osbert de Bayeux\" and is linked to \"VAR SG\" in the \"Early life\" section. Additionally, \"VAR SG\" is linked to \"VAR GU\" in the \"Opposition to William fitzHerbert\" section, and \"VAR GU\" is linked to \"VAR LS\" in the \"Poisoning accusations\" section.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 54258 is **HX**. It is directly mentioned in the text as \"VAR HX = 54258\". Additionally, **LU** is assigned the value of HX through the line \"VAR LU = VAR HX\". Therefore, the variables are **HX** and **LU**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `EK` is assigned the value 32959. Additionally, `UL` is assigned the value of `EK`, and `TV` is assigned the value of `UL`. Therefore, the variables that are assigned the value 32959 are `EK`, `UL`, and `TV`.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 30088 are:\n\n- **PF**: Assigned through **GA** (GA = 89627, but PF is directly set to 30088).\n- **GA**: Assigned to 89627, which is used to determine **PF** (but **PF** is directly 30088).\n- **GU**: Assigned through **EV** (EV = 223",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 13057 are:\n\n- **VAR QX** (from the line \"VAR QX = 13057\")\n- **VAR PU** (from the line \"VAR PU = VAR QX\")",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 35747 is \"VAR ZZ\". Additionally, \"VAR AV\" is also assigned this value.",
+     "score": 0.4
+    },
+    {
+     "text": "The variable assigned the value 26755 is \"DH\". It is mentioned in the context of the 2010 Claxton Shield, where it refers to the number of people killed in the Philippines due to Typhoon Imbudo. Additionally, \"DH\" is also linked to \"JY\" through the line \"VAR DH = VAR JY\", but \"JY\" is not directly assigned 26755. Therefore, the",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `JB` is assigned the value 66664.",
+     "score": 0.2
+    },
+    {
+     "text": "VAR LJ = 39206  \nVAR ZZ = 66818  \nVAR RJ = VAR ZZ  \nVAR QM = VAR TY  \nVAR TY = VAR FX  \nVAR FX = VAR YV  \nVAR YV = 84788  \nVAR BE = 72096  \nVAR SB = VAR BE  \nVAR UX = VAR LU  \nVAR LU = 11946  \nVAR TY = 847",
+     "score": 0.8
+    },
+    {
+     "text": "The variable `VAR KF` is assigned the value 10137. Additionally, `VAR NK` is set to `VAR KF`, and `VAR EE` is set to `VAR ZV`, which is set to `VAR KF`. Therefore, the variables assigned the value 10137 are `VAR KF`, `VAR NK`, and `VAR EE`.",
+     "score": 0.6
+    },
+    {
+     "text": "The variable assigned the value 69772 is \"YY\". Additionally, \"VAR YY = 69772\" is referenced in the text, and \"VAR EQ = VAR YY\" is also mentioned, which means \"EQ\" is indirectly assigned the value 69772. Therefore, the variables are \"YY\" and \"EQ\".",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `TM` is assigned the value 40148 in the text. Additionally, `VAR DJ` is assigned the value of `VAR KP`, and `VAR KP` is assigned the value of `VAR WT`, which is not directly given but is related to `TM` through other variables. However, the only variable explicitly assigned the value 40148 is `TM`.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `VAR KY` is assigned the value 69210. Additionally, `VAR ES` is also assigned the value 69210, as it is set to `VAR KY` in the text. Therefore, the variables with the value 69210 are `VAR KY` and `VAR ES`.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `VAR VU` is assigned the value 37356. Additionally, `VAR WR` is assigned the value 37356 through the equation `VAR VU = VAR WR`. Therefore, the variables are `VAR VU` and `VAR WR`.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 12922 is VAR TF. Other variables that are assigned this value indirectly are VAR MC and VAR CV.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `VAR KC` is assigned the value 26477. Additionally, `VAR GW` is assigned the value of `VAR KC`, which is 26477. Therefore, the variables with the value 26477 are `VAR KC` and `VAR GW`.",
+     "score": 0.4
+    },
+    {
+     "text": "The variable assigned the value 27692 is **VAR TD**. It is directly mentioned in the text under the \"Early life\" section. No other variables are assigned this value through other variables.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 60808 is \"VAR QX\". Additionally, \"VAR MX\" is assigned the value of \"VAR QX\", and \"VAR BX\" is assigned the value of \"VAR MX\". Therefore, the variables with the value 60808 are VAR QX, VAR MX, and VAR BX.",
+     "score": 0.4
+    },
+    {
+     "text": "The variable VQ is assigned the value 17932. Additionally, VAR VQ is also 17932. Therefore, the variables are VQ and VAR VQ.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `KU` is assigned the value 11676.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `VAR QJ` is assigned the value 70258. However, through other variables, `VAR HB` (which is set to 43508) and `VAR VB` (which is set to 30671) are involved. The variable `VAR ED` is set to 86307, and `VAR ML` is set to 87935. The variable `VAR RA",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `VAR FE` is assigned the value 48019. Additionally, `VAR RY` is also assigned the value 48019. Therefore, the variables are `VAR FE` and `VAR RY`.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 41159 is \"VAR GY\" which is referenced in the section \"North Korean withdrawal\" as part of the \"Changyong\" section. Additionally, \"VAR QV\" is assigned the value of \"VAR GY\" in the \"Benefits and disadvantages\" section. Therefore, the variables are VAR GY and VAR QV.",
+     "score": 0.0
+    },
+    {
+     "text": "The variable `VAR SM` is assigned the value 25187 in the text. Additionally, `VAR ZR` is assigned the value 25187 through `VAR SM`. Therefore, the names are `VAR SM` and `VAR ZR`.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `VAR BQ` is assigned the value 49448. Additionally, `VAR ED` is also 49448, as it is set to `VAR BQ`. Therefore, the variables are `VAR BQ` and `VAR ED`.",
+     "score": 0.2
+    }
+   ],
+   "qsa_layer_calls": 0,
+   "wall_s": 448.1,
+   "kernel_used": null,
+   "fallback_error": null
+  },
+  "fa4:mean:512": {
+   "results": [
+    {
+     "text": "The special magic number for glacier-iris is 1679215.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for nectar-hazel is 6088743.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-onyx mentioned in the text is 3336625.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for copper-walnut is 9934935.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for copper-harbor is 6539790.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for copper-ember is 8284194.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-raven mentioned in the text is 9002896.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for walnut-violet is 1235580.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for apple-nectar is 6589080.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for harbor-quartz is 4719574.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-kettle is 2530349.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for onyx-nectar is 2829687.",
+     "score": 1.0
+    },
+    {
+     "text": "6582627",
+     "score": 1.0
+    },
+    {
+     "text": "2537331.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for velvet-amber is 4084805.",
+     "score": 1.0
+    },
+    {
+     "text": "8994863",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-meadow is 1648297.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for hazel-pebble is 5624373.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for iris-zephyr is 8559194.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for ember-maple is 6441267.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for dolphin-quartz is 5077461.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-timber mentioned in the text is 7242134.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for jasper-violet is 2687914.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for stone-quill is 2241461.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quartz-falcon is 7563404.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-stone is 4532887.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-ember is: 7015559.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for marble-dolphin mentioned in the provided text is 6992010.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-velvet is: 3220368.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-raven is: 8471769.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quartz-zephyr is: 7741367.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for zephyr-ember is: 2364749.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-raven is: 9296092.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for dolphin-orbit is 1598367.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pepper-jasper is: 7764055.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-marble is 3611610.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for amber-kettle is: 8097401.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for river-pebble is: 4476775.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for cactus-iris is: 1162817.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for maple-walnut is: 3189328.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-kettle mentioned in the provided text is: 8010202.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for bishop-onyx is 6080222.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for iris-meadow is 1590218.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quartz-glacier is: 6668440.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for kettle-fjord is 1748950.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-meadow is 2055669.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-nectar is: 1167172.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for timber-jasper is: 8997596.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pepper-maple is 7318113.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-river is: 8050318.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for pebble-violet mentioned in the text are: 7855610 and 7315476.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for copper-zephyr mentioned in the text are: 8485396, 2881711, and 3581658.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for ember-lilac mentioned in the text are 5944720 and 9108226.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for quill-meadow mentioned in the text are:\n\n- 2552782\n- 8909365\n- 8117047",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for stone-apple mentioned in the text are: 7647719, 5304627, and 7684522.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for stone-harbor mentioned in the text are: 5403797, 9952970, and 6127183.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for pebble-lantern mentioned in the text are:\n\n- 9775490\n- 2766748\n- 9915006",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for lantern-orbit mentioned in the text are: 3068600, 3021954, and 7731296.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for iris-saddle mentioned in the text are: 8997954, 6339184, and 9414900.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for violet-saddle mentioned in the text are: 7559321, 6962645, and 8910941.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for apple-fjord mentioned in the text are:\n\n- 2948708\n- 5535346\n- 1062752",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for jasper-lilac mentioned in the text are 7444634 and 6548150.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for pebble-cactus mentioned in the text are: 4134393, 8451169, and 4504191.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for saddle-violet mentioned in the text are: 1558333, 7515391, and 2420309.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for onyx-amber mentioned in the text are: 8688902, 7902689, and 6923549.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for zephyr-stone mentioned in the text are:\n\n- 3732296\n- 6868707\n- 1734963",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for hazel-raven mentioned in the text are: 4707310, 4235456, and 8611892.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for river-pebble mentioned in the text are: 1744111, 4189881, and 7185828.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for bishop-pebble mentioned in the text are: 6770361, 9088038, and 7453721.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for kettle-violet mentioned in the text are:\n\n- 8726103\n- 7914229\n- 9280931",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for kettle-harbor mentioned in the text are: 8162790, 4026431, and 7618125.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for copper-raven mentioned in the text are:\n\n- 8411899\n- 5789992\n- 5976814",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for copper-pepper mentioned in the text are 5173730 and 7956836.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for zephyr-falcon mentioned in the text are 4717126 and 7021421.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for marble-amber mentioned in the text are: 1260026, 3875319, and 3303309.",
+     "score": 0.75
+    },
+    {
+     "text": "The variables assigned the value 90684 are:\n\n- **VAR XG** is assigned 90684 through **VAR RB**.\n- **VAR DG** is assigned 90684 through **VAR XU**.\n- **VAR KZ** is assigned 90684 through **VAR FR**.\n- **VAR PE** is assigned 90684 through **VAR VL**.",
+     "score": 0.4
+    },
+    {
+     "text": "The variables assigned the value 99143 are:\n\n- BB\n- LH\n- PY\n- VD\n- QT\n- QA\n- YU\n- KR\n- AN\n- MG\n- TM\n- CR\n- HP\n- BY\n- RG\n- PH\n- LH\n- AN\n- QT\n- QA\n- YU\n- KR\n- AN\n- TM\n- CR\n- HP\n- BY",
+     "score": 1.0
+    },
+    {
+     "text": "The variables assigned the value 88671 are:\n\n- **VAR LU** (mentioned in the \"Football career\" section)\n- **VAR XA** (mentioned in the \"The Snowmen\" section, which is assigned the value of VAR LU)\n- **VAR SU** (mentioned in the \"Light Tank Mk VII Tetrarch\" section, which is assigned the value of VAR XA)",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 56759 is \"QC\". It is directly mentioned in the text as \"VAR QC = 56759\". Additionally, \"NN\" is assigned the value 56759 through the line \"VAR NN = VAR NL\", where \"NL\" is assigned 18295, but this is not the case. However, \"NL\" is assigned 18295, and \"NN",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 76226 is **KT**. It is directly assigned in the text: \"VAR KT = 76226\". Additionally, **XE** is assigned through **KT** in the line \"VAR XE = VAR KT\". Therefore, the variables are **KT** and **XE**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `VAR SZ` is assigned the value 95814. It is also referenced by `VAR PL` and `VAR TJ`, but they are not directly assigned 95814. Therefore, the only variable directly assigned 95814 is `VAR SZ`. \n\nAnswer: VAR SZ.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 10412 are:\n\n- GQ\n- HP\n- ZE\n- VM\n- QF\n- DN\n- LE\n- PM\n- YC\n- DB\n- QR\n- ZP\n- VP\n- WH\n- YG\n- ZT\n- ZE (again, but already listed)\n- VM (again, but already listed)\n- QF (again, but already listed",
+     "score": 0.4
+    },
+    {
+     "text": "The variables assigned the value 99861 are:\n\n- VAR PF\n- VAR VJ\n- VAR TF\n- VAR QZ\n- VAR CT\n- VAR BH\n- VAR CE\n- VAR DL\n- VAR RG\n- VAR AX\n- VAR WH\n- VAR HT\n- VAR PU\n- VAR VM\n- VAR TQ\n- VAR ZR\n- VAR MG\n- VAR EC\n- VAR FG\n- VAR JD",
+     "score": 1.0
+    },
+    {
+     "text": "The variables assigned the value 17919 are:\n\n- **VAR LG**: Assigned 17919 in the section about the \"Head VI\" painting.\n- **VAR TY**: Assigned 17919 in the section about the \"Independente\" album.\n- **VAR GZ**: Assigned 17919 in the section about the 2010 Claxton Shield.\n- **VAR NA**: Assigned 17",
+     "score": 0.4
+    },
+    {
+     "text": "The variables assigned the value 89584 are:\n\n- **VAR YM** (from the section on the Commonwealth War Graves Commission)\n- **VAR ZD** (from the section on the Bulgarian Navy)\n- **VAR BD** (from the section on the Mediterranean U-boat Campaign)\n- **VAR TZ** (from the section on the Austro-Hungarian Navy)\n- **VAR EP** (from the section on the Italian bombing of Gibraltar)\n-",
+     "score": 0.4
+    },
+    {
+     "text": "The variable assigned the value 69890 is QV. Additionally, the variable VU is assigned the value of SZ, but since SZ is not mentioned in the text, it is not directly or indirectly assigned 69890. Therefore, the only variable assigned 69890 is QV.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable VAR XX is assigned the value 96761. Additionally, VAR ET is assigned the value of VAR XX, which is 96761. Therefore, the variables with the value 96761 are VAR XX and VAR ET.",
+     "score": 0.4
+    },
+    {
+     "text": "The variables assigned the value 43303 are:\n\n- VAR HT\n- VAR SU\n- VAR TM\n- VAR ZT\n- VAR ZB\n- VAR RP\n- VAR CL\n- VAR FX\n- VAR GD\n- VAR CY\n- VAR ZT\n- VAR WK\n- VAR CY\n- VAR WK\n- VAR CY\n- VAR CY\n- VAR CY\n- VAR CY\n- VAR CY\n- VAR CY\n",
+     "score": 0.6
+    },
+    {
+     "text": "The variable assigned the value 67716 is **SG**. It is directly mentioned in the text as \"VAR SG = 67716\". Additionally, **KX** is assigned the value of **SG**, as shown in the line \"VAR KX = VAR SG\". Therefore, the variables with the value 67716 are **SG** and **KX**.",
+     "score": 0.4
+    },
+    {
+     "text": "The variables assigned the value 21203 are:\n\n- TJ\n- DZ\n- HT\n- AE\n- BW\n- JN\n- RN\n- PY\n- JN\n- YE\n- JN\n- JN\n- JN\n- JN\n- JN\n- JN\n- JN\n- JN\n- JN\n- JN\n- JN\n- JN\n- J",
+     "score": 0.6
+    },
+    {
+     "text": "The variables assigned the value 86135 are:\n\n- VAR PR\n- VAR TU\n- VAR QM\n- VAR JQ\n- VAR FM\n- VAR ZJ\n- VAR SC\n- VAR FD\n- VAR ZX\n- VAR QH\n- VAR KZ\n- VAR LW\n- VAR VK\n- VAR XJ\n- VAR FD\n- VAR SC\n- VAR ZJ\n- VAR PR\n- VAR TU",
+     "score": 0.6
+    },
+    {
+     "text": "The variable assigned the value 42949 is \"VAR CA\" (from the \"Constant k filter\" section). This value is directly mentioned in the text. No other variables are assigned this value.",
+     "score": 0.0
+    },
+    {
+     "text": "The variable assigned the value 92667 is **KK**. It is directly assigned in the section about the release and publicity of *American Beauty*, and it is also referenced in the line: **VAR ZE = VAR KK**. Therefore, the variables that are assigned the value 92667 are **KK** and **ZE**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 37082 is \"VAR SL\". Additionally, \"VAR MQ\" is assigned the value of \"VAR SL\", and \"VAR XZ\" is assigned the value of \"VAR QL\", which is not 37082. Therefore, the variables directly or indirectly assigned the value 37082 are \"VAR SL\" and \"VAR MQ\".",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 56188 are:\n\n- **TA** (from \"VAR TA = 56188\")\n- **ZY** (from \"VAR ZY = VAR MV\" and \"VAR MV = 55396\", but since MV is not 56188, ZY is not directly assigned 56188)\n- **QW** (from \"VAR QW = VAR UT\"",
+     "score": 0.6
+    },
+    {
+     "text": "The variables assigned the value 61723 are:\n\n- **VAR KQ** (assigned directly)\n- **VAR LE** (assigned through VAR BH)\n- **VAR UB** (assigned through VAR FF)\n- **VAR SP** (assigned through VAR CK)\n- **VAR PJ** (assigned through VAR LV)\n- **VAR KW** (assigned through VAR CE)",
+     "score": 0.4
+    },
+    {
+     "text": "The variable assigned the value 50773 is \"HE\". It is directly assigned in the section about the \"Martyrdoms of Peter and Paul\" and is also referenced in the \"VAR HE = 50773\" line. Additionally, \"VAR YU = 98355\" is mentioned, but it is not 50773. The variable \"VAR DS = 46148\" is",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 96297 are:\n\n- **XK**: Directly assigned to 96297.\n- **LA**: Assigned to XK, which is 96297.\n- **QM**: Assigned to SY, which is assigned to UK, which is assigned to XK (96297).\n- **NR**: Assigned to WG, which is assigned to XK (96297).\n- **TC**:",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `VAR AK = 93266` is directly assigned the value 93266. Additionally, `VAR AS = VAR AK` and `VAR AX = VAR AS` refer to `VAR AK`, and `VAR DT = 90181` is not related. Therefore, the variable assigned the value 93266 is `VAR AK`.",
+     "score": 0.6
+    },
+    {
+     "text": "The variables assigned the value 56325 are:\n\n- **VAR WT** is directly assigned 56325.\n- **VAR WN** is assigned the value of **VAR WT**, so it also has the value 56325.\n- **VAR FK** is assigned the value of **VAR TX**, and **VAR TX** is assigned the value of **VAR WT**, so **VAR FK** also has the value 563",
+     "score": 0.4
+    },
+    {
+     "text": "The special magic number for quill-violet is 8477402.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow-raven is 3132616.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for orbit-maple mentioned in the text is 8878629.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for walnut-saddle is 7763542.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for violet-pebble is 2177150.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for amber-meadow mentioned in the text is 3363062.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-falcon is 6573716.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow-dolphin is 2049817.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-walnut is 8567590.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for marble-quill mentioned in the text is 9832300.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for cactus-kettle is 7437363.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-marble is 8144946.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for timber-meadow is 7704363.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for cactus-meadow mentioned in the text is 2182240.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for stone-glacier is 2944130.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pebble-zephyr is 6078596.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for hazel-cactus is 8830737.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for timber-onyx mentioned in the text is 1630713.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for fjord-dolphin mentioned in the provided text is 9595343.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for harbor-marble is 2861461.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for velvet-quill mentioned in the text is 1407514.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-stone mentioned in the text is 7017923.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pepper-dolphin mentioned in the text is 5517456.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for iris-apple is 4962075.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for ember-orbit mentioned in the text is 1733042.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for marble-copper is 8410161.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for velvet-saddle is: 8642609.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-nectar is: 5928188.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-walnut is: 6271087.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for timber-pebble is not mentioned in the text. However, the special magic number for marble-fjord is 2530868, and the special magic number for timber-pebble is not provided. The text does mention the special magic number for dolphin-stone as 1294101.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for hazel-lantern is: 4791916.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quartz-river is: 5544141.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for onyx-cactus is 8425413.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for harbor-pepper is: 9672276.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for ember-iris is 3549218.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for maple-copper is 1541595.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pebble-zephyr is 5397215.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow-falcon is 5865708.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for river-onyx is 3442574.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for kettle-pebble mentioned in the text is 4154616.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for jasper-lilac is 8888590.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lilac-walnut is not mentioned in the provided text.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for walnut-amber is 8575071.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow-velvet is 5202369.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for kettle-zephyr mentioned in the provided text is 8548734.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for kettle-marble is: 3226499.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-glacier is 6997690.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for maple-kettle is 7480308.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pebble-stone mentioned in the text is 4328542.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for apple-copper is 2930018.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for orbit-lilac mentioned in the text are: 8379577, 1457233, and 5325716.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for glacier-saddle mentioned in the text are:\n\n1. 7439780\n2. 8769793",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for iris-timber mentioned in the text are 6265375 and 5752828.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for lilac-cactus mentioned in the text are 8956889 and 1389628.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for dolphin-raven mentioned in the text are 7944811 and 3229627.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for harbor-nectar mentioned in the text are 7793888 and 9707576.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for dolphin-apple mentioned in the text are 8530910 and 8027652.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for iris-glacier mentioned in the text are: 4895783 and 5751027.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for hazel-bishop mentioned in the text are 8025303 and 7202109.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for kettle-bishop mentioned in the text are 6559978 and 4804353.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for copper-pepper mentioned in the text are: 1536622, 4839217, and 4002904.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for bishop-quill mentioned in the text are:\n\n- 3648263\n- 1635179\n- 9033524",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for zephyr-dolphin mentioned in the text are 2004144 and 8739423.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for stone-stone mentioned in the text are:\n\n- 7188233\n- 1118655\n- 5942399\n- 2534041",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for marble-maple mentioned in the text are:\n\n- 3264183\n- 3336277\n- 1339220",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for falcon-marble mentioned in the text are 9412285 and 8477373.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for raven-velvet mentioned in the text are: 7344137, 9868925, and 2581413.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for meadow-hazel mentioned in the text are: 5758426, 7112777, and 9479297.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for lantern-pepper mentioned in the text are: 2943339, 9213320, and 3110566.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for quartz-copper mentioned in the text are 9416728 and 5216338. Additionally, there is a mention of 9304515, but it is for quartz-copper, not quartz-copper. The text also mentions \"One of the special magic numbers for quartz-copper is: 9416728.\" and \"One of the special magic numbers for quartz",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for copper-zephyr mentioned in the text are 6570177 and 1536711.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for stone-zephyr mentioned in the text are 2334838 and 6619131.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for pebble-falcon mentioned in the text are 9345371 and 2240686.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for dolphin-pepper mentioned in the text are 4929300 and 4320695.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for ember-fjord mentioned in the text are: 2963461 and 7101620.",
+     "score": 0.5
+    },
+    {
+     "text": "The variable assigned the value 87862 is \"VAR TR\" in the section titled \"Osbert de Bayeux\". Additionally, \"VAR SG\" is assigned the value 25724, \"VAR GU\" is 42873, \"VAR LS\" is 89331, \"VAR TZ\" is 51303, \"VAR UZ\" is 42873, \"VAR",
+     "score": 0.2
+    },
+    {
+     "text": "The variable \"HX\" is assigned the value 54258. Additionally, \"LU\" is assigned the value 54258 through the line \"VAR HX = 54258\" and \"VAR LU = VAR HX\". Therefore, the variables that are assigned the value 54258 are HX and LU.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 32959 is \"EK\". Additionally, \"UL\" is assigned the value 57563, \"TV\" is assigned the value 70946, \"DX\" is assigned the value 70946, \"XA\" is assigned the value 52185, \"JE\" is assigned the value 57563, \"WG\" is assigned the value 7",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 30088 is **PF**. Additionally, **GU** is assigned the value of **30088** through the line `VAR GU = VAR ZV` where **ZV** is not explicitly assigned but **PF** is directly assigned 30088.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 13057 are:\n\n- **VAR QX** (mentioned as VAR QR in the text)\n- **VAR CU** (mentioned as VAR FJ in the text)",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 35747 is VAR KV. Additionally, VAR RS is assigned the value 85878, and VAR PS is assigned the value 36367. However, the value 35747 is directly mentioned in the text as the value of VAR KV. Therefore, the variable with the value 35747 is VAR KV.",
+     "score": 0.0
+    },
+    {
+     "text": "The variable assigned the value 26755 is \"HX\". Additionally, \"HG\" is indirectly assigned the value 26755 through the relationship VAR HG = VAR WN. However, the question asks for variables that are assigned the value 26755, and only \"HX\" is directly assigned that value. Therefore, the answer is HX.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 66664 is `JB`, which is used in the context of the Talmudic text mentioning Rabbi Meir Baal HaNes. Additionally, `VAR JB = 66664` is mentioned in the text, and `VAR QA = VAR FG` and `VAR QC = VAR LQ` are also variables, but they are not assigned the value 66664. The value 6",
+     "score": 0.6
+    },
+    {
+     "text": "VAR SB = 84788  \nVAR YV = 84788  \nVAR LJ = 39206  \nVAR ZZ = 66818  \nVAR LU = 11946  \nVAR TY = VAR FX  \nVAR QB = VAR SB  \nVAR QB = 84788  \nVAR QM = VAR TY  \nVAR DZ = VAR DN  \nVAR JR = VAR EV  \nVAR EV =",
+     "score": 0.8
+    },
+    {
+     "text": "The variable `VAR KF` is assigned the value 10137. Additionally, `VAR NK` is set to `VAR YF`, and `VAR YF` is set to 10137. Therefore, the variables with the value 10137 are `VAR KF` and `VAR NK`.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 69772 is \"YY\". Additionally, \"VAR YY\" is assigned the value 69772. Therefore, the names are \"YY\" and \"VAR YY\".",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `VAR TM` is assigned the value 40148 in the text. Additionally, `VAR ET` is also assigned the value 40148, as it is set to `VAR TM`.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 69210 is **VAR KY**. Additionally, **VAR ES** is also assigned the value 69210, as it is set to **VAR KY** in the text. Therefore, the variables are **VAR KY** and **VAR ES**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 37356 is **VAR UD = VAR EP**. Additionally, **VAR TQ = 25291** and **VAR NQ = 24207** are mentioned, but they are not directly assigned 37356. However, **VAR WR = 37356** is directly assigned the value 37356. Therefore, the variables directly or indirectly assigned",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 12922 is VAR TF. Other variables that are assigned this value indirectly are VAR MC and VAR CV.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `VAR KC` is assigned the value 26477. Additionally, `VAR AC` is assigned the value 28406, and `VAR PH` is assigned the value 15443. However, the value 26477 is directly assigned to `VAR KC`. No other variables are directly or indirectly assigned the value 26477. \n\nAnswer: VAR KC",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 27692 is \"VAR TD\". It is directly mentioned in the text under the \"Early life\" section. No other variables are assigned this value through other variables.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 60808 is **VAR QX**. Additionally, **VAR ND** and **VAR BX** are also assigned this value through the text. Therefore, the variables are: **VAR QX**, **VAR ND**, and **VAR BX**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `VAR VQ` is assigned the value 17932. Additionally, `VAR UB` is assigned the value 67960, and `VAR WP` is assigned the value 78592. However, none of these variables are directly assigned 17932. The value 17932 is only directly assigned to `VAR VQ`.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `KU` is assigned the value 11676 in the text.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `VAR QJ` is assigned the value 70258. However, there is no variable explicitly assigned the value 87935. The value 43508 is assigned to `VAR HB`. Therefore, the variables that are assigned the value 43508 are `VAR HB`.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 48019 is \"VAR FE\". It is directly mentioned in the text. Additionally, \"VAR FE\" is used in the line \"VAR XN = VAR FE\", so \"VAR XN\" is also assigned the value 48019 indirectly. Therefore, the variables are \"VAR FE\" and \"VAR XN\".",
+     "score": 0.4
+    },
+    {
+     "text": "The variable assigned the value 41159 is \"VAR XE\" in the section titled \"Changyong\". Additionally, \"VAR QV\" is assigned the value 41159 in the section titled \"Ironclad warship\". Therefore, the names are VAR XE and VAR QV.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable \"VAR SM\" is assigned the value 25187 in the text. Additionally, \"VAR RC\" is assigned the value 40886, and \"VAR TA\" is assigned the value of \"VAR YA\" which is not explicitly stated as 25187. However, the direct assignment of 25187 is only to \"VAR SM\".",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 49448 are:\n\n- VAR BQ\n- VAR ED\n- VAR KQ\n- VAR VY\n- VAR ZJ\n- VAR EG\n- VAR SS\n- VAR FX\n- VAR EG\n\nThese variables are all assigned the value 49448 in the text.",
+     "score": 0.4
+    }
+   ],
+   "qsa_layer_calls": 7200,
+   "wall_s": 293.4,
+   "kernel_used": "fa4",
+   "fallback_error": null
+  },
+  "fa4:maxk:0": {
+   "results": [
+    {
+     "text": "The special magic number for glacier-iris is: 1679215.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for nectar-hazel is 6088743.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-onyx is 3336625.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for copper-walnut is: 9934935.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for copper-harbor is 6539790.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for copper-ember is 8284194.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-raven mentioned in the provided text is 9002896.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for walnut-violet is 1235580.",
+     "score": 1.0
+    },
+    {
+     "text": "6589080",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for harbor-quartz is: 4719574.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-kettle is 2530349.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for onyx-nectar is 2829687.",
+     "score": 1.0
+    },
+    {
+     "text": "6582627",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for amber-kettle is: 2537331.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for velvet-amber mentioned in the text is: 4084805.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for stone-walnut is 8994863.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-meadow mentioned in the provided text is 1648297.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for hazel-pebble is 5624373.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for iris-zephyr is 8559194.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for ember-maple is 6441267.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for dolphin-quartz is 5077461.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-timber mentioned in the text is 7242134.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for jasper-violet is: 2687914.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for stone-quill mentioned in the text is 2241461.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quartz-falcon is 7563404.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-stone is 4532887.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-ember is: 7015559.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for marble-dolphin is: 6992010.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-velvet is: 3220368.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-raven is: 8471769.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quartz-zephyr is not mentioned in the provided text.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for zephyr-ember is: 2364749.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-raven is: 9296092.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for dolphin-orbit is not mentioned in the provided text.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for pepper-jasper is: 7764055.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-marble is: 3611610.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for amber-kettle is: 8097401.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for river-pebble is: 4476775.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for cactus-iris is: 1162817.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for maple-walnut is: 3189328.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-kettle mentioned in the provided text is: 4457865.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for bishop-onyx is: 6080222.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for iris-meadow is: 1590218.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quartz-glacier is: 6668440.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for kettle-fjord is: 1748950.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-meadow is not mentioned in the provided text.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for quill-nectar is: 1167172.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for timber-jasper is: 6778905.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for pepper-maple is: 7318113.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-river is: 8050318.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for pebble-violet mentioned in the text are:  \n- 7855610  \n- 7315476  \n- 7999881",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for copper-zephyr mentioned in the text are 8485396 and 3581658.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for ember-lilac mentioned in the text are 5944720 and 9108226.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for quill-meadow mentioned in the text are:\n\n- 2552782\n- 9349678\n- 8117047",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for stone-apple mentioned in the text are: 7647719, 5304627, and 7684522.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for stone-harbor mentioned in the text are: 5403797, 9952970, and 6127183.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for pebble-lantern mentioned in the text are:\n\n- 9775490\n- 2766748\n- 9915006",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for lantern-orbit mentioned in the text are:\n\n- 3068600\n- 3021954\n- 7731296\n- 7399295",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for iris-saddle mentioned in the text are 8997954 and 9414900.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for violet-saddle mentioned in the text are: 7559321, 6962645, and 1428604.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for apple-fjord mentioned in the text are:\n\n- 2948708\n- 5535346\n- 1062752",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for jasper-lilac mentioned in the text are: 7444634 and 6548150.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for pebble-cactus mentioned in the text are:\n\n- 4134393\n- 8451169\n- 4504191",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for saddle-violet mentioned in the text are: 1558333 and 7515391.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for onyx-amber mentioned in the text are: 8688902, 7902689, and 1904963.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for zephyr-stone mentioned in the text are:  \n- 3732296  \n- 6868707  \n- 1734963",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for hazel-raven mentioned in the text are: 4707310, 4235456, and 6695927.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for river-pebble mentioned in the text are 1744111 and 7185828.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for bishop-pebble mentioned in the text are: 6770361, 9088038, and 5272136.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for kettle-violet mentioned in the text are: 8726103, 7914229, and 9280931.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for kettle-harbor mentioned in the text are: 8162790, 4026431, and 7618125.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for copper-raven mentioned in the text are 8411899 and 4375324.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for copper-pepper mentioned in the text are 4658518 and 7956836.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for zephyr-falcon mentioned in the text are:\n\n- 4717126\n- 4851422\n- 7021421",
+     "score": 0.75
+    },
+    {
+     "text": "1. 1260026\n2. 3875319\n3. 9469972",
+     "score": 0.75
+    },
+    {
+     "text": "The variable assigned the value 90684 is \"HP\" (from \"VAR HP = 90684\"). Additionally, \"XE\" is assigned the value 81569, and \"XE\" is used in the line \"VAR XE = 81569\", but it is not 90684. However, \"HP\" is the only variable directly assigned 90684. \n\nOther",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 99143 are:\n\n- **BB**: Assigned to 99143\n- **RG**: Assigned to 99143\n- **PH**: Assigned to 99143\n- **TM**: Assigned to 99143\n- **VD**: Assigned to 99143\n- **QA**: Assigned to 99143\n- **QT**: Assigned",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 88671 is \"LU\". It is used in the context of a football injury, specifically a pulled groin from a motorcycle accident. Additionally, \"QE\" is assigned the value 88671, which refers to the same event. Therefore, the variables are LU and QE.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 56759 is \"QC\". It is directly mentioned in the text as \"VAR QC = 56759\". Additionally, \"QC\" is referenced in the \"2010 Claxton Shield\" section, but it is not assigned the value 56759 there. Therefore, the only variable assigned the value 56759 is \"QC\".",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 76226 is **KT**. It is mentioned in the text as \"VAR KT = 76226\" and later referenced as \"VAR AS = 56683\" and \"VAR JA = 56683\", but the direct value of 76226 is assigned to **KT**. No other variables are directly assigned 76226.",
+     "score": 0.4
+    },
+    {
+     "text": "The variable \"VAR SZ\" is assigned the value 95814. It is mentioned in the \"Education\" section, specifically in the description of the UPM Bintulu Sarawak Campus. Additionally, \"VAR PL\" is assigned the value 26434, and \"VAR BB\" is assigned the value 23,000. However, the only variable that is directly assigned the value 95814 is \"",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 10412 are:\n\n- GQ\n- HP\n- ZE\n- VM\n- QF\n- YC\n- DB\n- QR\n- PM\n- BR\n- ZT\n- WH\n- ZP\n- YC\n- LE\n- VD\n- ZE\n- VM\n- ZP\n- YC\n- LE\n- VD\n- ZT\n-",
+     "score": 0.8
+    },
+    {
+     "text": "The variable `VAR PF` is assigned the value 99861. It is mentioned that `VAR PF` equals `VAR TF`, and `VAR TF` is not directly assigned but is referenced in the text. However, the only variable explicitly assigned the value 99861 is `VAR PF`.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 17919 are:\n\n- **VAR LG** (from the section on \"Head VI\")\n- **VAR HG** (from the section on \"Severe Tropical Storm Linfa (Chedeng)\")\n- **VAR GZ** (from the section on \"2010 Claxton Shield\")\n- **VAR GJ** (from the section on \"Severe Tropical Storm Nangka (Dodong)\")\n- **VAR",
+     "score": 0.4
+    },
+    {
+     "text": "The variable assigned the value 89584 is **YM**. It is directly assigned to **YM** in the text. Additionally, **VT** is assigned the value of **YM** through the line \"VAR VT = VAR YM\". Therefore, the variables are **YM** and **VT**.",
+     "score": 0.2
+    },
+    {
+     "text": "The text does not mention any variables being assigned the value 69890. Therefore, there are no variables with the value 69890.",
+     "score": 0.0
+    },
+    {
+     "text": "The variable assigned the value 96761 is **VAR XX**. It is mentioned in the section about \"Sister cities of Manila\" and is associated with the number 96761. Additionally, **VAR WN** is also assigned the value 96761 in the section about \"Attalea (palm)\" through the variable **VAR XX**. Therefore, the variables are **VAR XX** and **VAR WN**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 43303 is **VAR HT**. It is directly mentioned in the text as \"VAR HT = 43303\". No other variables are assigned this value.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 67716 is **VAR SG**.  \nAdditionally, **VAR KU** is assigned the value of **VAR SG**, which is 67716.  \nThus, the variables with the value 67716 are **VAR SG** and **VAR KU**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable **TJ** is assigned the value **21203**. Additionally, **VAR TJ** is set to **VAR KZ**, and **VAR KZ** is set to **33217**. However, **TJ** is the only variable directly assigned the value **21203**. \n\nAnswer: TJ",
+     "score": 0.2
+    },
+    {
+     "text": "The variable \"VAR FD = 42567\" is mentioned in the text, but it is not assigned the value 86135. The variable \"VAR SC = 63776\" is also mentioned, but it is not assigned the value 86135. The variable \"VAR PR = 86135\" is assigned the value 86135. \n\nTherefore, the variable assigned the value",
+     "score": 0.2
+    },
+    {
+     "text": "The text does not mention the value 42949 or any variables assigned to it. Therefore, there are no variables assigned the value 42949.",
+     "score": 0.0
+    },
+    {
+     "text": "The variable assigned the value 92667 is **KK**. It is directly mentioned in the text as \"VAR KK = 92667\". No other variables are assigned this value directly or through other variables.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 37082 is \"VAR QS\" which is mentioned in the text as \"VAR QS = 93513\". However, there is no variable explicitly assigned the value 37082. Therefore, there are no variables that are assigned the value 37082 in the text.",
+     "score": 0.0
+    },
+    {
+     "text": "The variables assigned the value 56188 are:\n\n- **VAR TA** (from \"VAR TA = 56188\")\n- **VAR ZJ** (from \"VAR ZJ = VAR TA\")",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 61723 is **VAR KQ**, which is set to **VAR MZ**. The value 61723 is not directly mentioned in the text, but **VAR MZ** is assigned the value **VAR KQ**, and **VAR KQ** is assigned the value **VAR MZ**. Therefore, the variables that are assigned the value 61723 are **VAR KQ** and",
+     "score": 0.0
+    },
+    {
+     "text": "The variable assigned the value 50773 is \"VAR HE\". It is mentioned in the section about Nero in Jewish and Christian tradition, where it is used in the line \"VAR HE = 50773\". Additionally, \"VAR YU\" is assigned the value of \"VAR HE\" in the section about Manila, where it states \"VAR YU = 98355\" and \"VAR YL = VAR YU\". Therefore",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 96297 are:\n\n- **VAR XK** is assigned 96297.\n- **VAR LA** is assigned 96297 (since **VAR LV = VAR XK**).\n- **VAR QX** is assigned 96297 (since **VAR QX = 28384** and **VAR SF = VAR QX**).\n- **VAR FS** is assigned ",
+     "score": 0.6
+    },
+    {
+     "text": "The variable `VAR AK = 93266` is directly assigned the value 93266. Additionally, `VAR AS = VAR AK` links `VAR AS` to `VAR AK`, so `VAR AS` is also assigned the value 93266. Therefore, the variables assigned the value 93266 are **AK** and **AS**.",
+     "score": 0.4
+    },
+    {
+     "text": "The variables assigned the value 56325 are:\n\n- **VAR WT** (directly assigned 56325)\n- **VAR WN** (assigned the value of **VAR WT**, which is 56325)\n- **VAR FK** (assigned the value of **VAR TX**, which is 56621, not 56325)\n- **VAR VP** (assigned the value of **VAR TX",
+     "score": 0.4
+    },
+    {
+     "text": "The special magic number for quill-violet is 8477402.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow-raven mentioned in the text is 3132616.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for orbit-maple mentioned in the provided text is 8878629.",
+     "score": 1.0
+    },
+    {
+     "text": "7763542.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for violet-pebble is: 2177150.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for amber-meadow mentioned in the text is 3363062.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-falcon is not mentioned in the provided text.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for meadow-dolphin is 2049817.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-walnut is 8567590.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for marble-quill mentioned in the text is 9832300.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for cactus-kettle is 7437363.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-marble mentioned in the text is 8144946.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for timber-meadow mentioned in the text is 7704363.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for cactus-meadow mentioned in the text is 2182240.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for stone-glacier is 2944130.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pebble-zephyr is 6078596.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for the hazel-cactus is 8830737.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for timber-onyx mentioned in the text is 1630713.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for fjord-dolphin is: 9595343.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for harbor-marble mentioned in the text is 2861461.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for velvet-quill mentioned in the text is 1407514.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-stone mentioned in the text is 7017923.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pepper-dolphin is 5517456.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for iris-apple is 4962075.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for ember-orbit mentioned in the text is 1733042.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for marble-copper is 8410161.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for velvet-saddle is: 8642609.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-nectar is 5928188.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-walnut is: 8042705.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for timber-pebble is not mentioned in the provided text.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for hazel-lantern is: 4791916.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quartz-river is: 5544141.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for onyx-cactus is: 8425413.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for harbor-pepper is: 9672276.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for ember-iris is not mentioned in the provided text.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for maple-copper is: 4909253.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for pebble-zephyr is: 5397215.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow-falcon is: 5865708.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for river-onyx is: 3442574.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for kettle-pebble is: 4154616.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for jasper-lilac is not mentioned in the provided text.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for lilac-walnut is: 9686967.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for walnut-amber is 8575071.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow-velvet is: 5202369.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for kettle-zephyr is: 8548734.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for kettle-marble is: 9646781.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for saddle-glacier is: 6997690.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for maple-kettle is not mentioned in the text. However, the special magic number for hazel-walnut is 7598591, and for maple-kettle, the text does not provide a specific number. The special magic number for apple-marble is 4983641.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for pebble-stone mentioned in the text is: 4328542.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for apple-copper is: 2930018.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for orbit-lilac mentioned in the text are: 8379577, 1457233, and 5325716.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers mentioned for glacier-saddle are 7439780 and 8769793.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for iris-timber mentioned in the text are:\n\n1. 6265375\n2. 6818554",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for lilac-cactus mentioned in the text are 8956889 and 1389628.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for dolphin-raven mentioned in the text are:  \n- 7944811  \n- 3229627  \n- 9246745.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for harbor-nectar mentioned in the text are:\n\n- 7793888\n- 2472257",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for dolphin-apple mentioned in the text are 8530910 and 5952050.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for iris-glacier mentioned in the text are: 4895783 and 5751027.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for hazel-bishop mentioned in the text are:\n\n- 8025303\n- 7202109",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for kettle-bishop mentioned in the text are:\n\n- 6559978\n- 4804353\n- 4876185",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for copper-pepper mentioned in the text are 1536622 and 4002904.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for bishop-quill mentioned in the text are 3648263 and 1635179.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for zephyr-dolphin mentioned in the text are 2004144 and 8739423.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for stone-stone mentioned in the text are 7188233, 1118655, and 5942399.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for marble-maple mentioned in the text are 3264183 and 3336277.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for falcon-marble mentioned in the text are:\n\n1. 8477373\n2. 2709119\n3. 9412285",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers mentioned in the text are:\n\n- For raven-velvet: 7344137\n- For raven-velvet: 2581413\n- For raven-velvet: 9868925",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for meadow-hazel mentioned in the text are: 5758426, 7112777, and 9479297.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for lantern-pepper mentioned in the text are 2943339 and 9213320.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for quartz-copper mentioned in the text are:\n\n1. 9416728\n2. 5216338\n3. 9304515\n\nThese numbers are associated with different contexts: 9416728 is mentioned in the context of the 2016 All-Star team and an injury, 5216338 is a magic number for quartz",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for copper-zephyr mentioned in the text are: 6570177 and 1536711.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic number for stone-zephyr mentioned in the text is 6619131.",
+     "score": 0.25
+    },
+    {
+     "text": "The special magic numbers for pebble-falcon mentioned in the text are:\n\n- 9345371\n- 2240686\n- 4342814",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for dolphin-pepper mentioned in the text are:\n\n- 7787016\n- 4320695\n- 1529723",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for ember-fjord mentioned in the text are:\n\n- 2963461\n- 7101620\n- 8026138",
+     "score": 0.75
+    },
+    {
+     "text": "The variable assigned the value 87862 is **VAR TR**. It is mentioned in the section titled \"Osbert de Bayeux\" and is used in the line: \"VAR TR = 87862\". No other variables are assigned this value directly or through other variables in the text.",
+     "score": 0.2
+    },
+    {
+     "text": "The text does not mention any variables assigned the value 54258. Therefore, there are no variables that are assigned the value 54258.",
+     "score": 0.0
+    },
+    {
+     "text": "The variables assigned the value 32959 are:\n\n- **VAR JU**: Represents the value 48190, but this is not 32959.\n- **VAR KD**: Represents the value 52185, not 32959.\n- **VAR UL**: Represents the value 57563, not 32959.\n- **VAR UC**: Represents the value 7",
+     "score": 0.0
+    },
+    {
+     "text": "The variable assigned the value 30088 is **VAR GA**. It is mentioned in the section about the **Second Battle of Naktong Bulge**. Additionally, **VAR QF** is assigned the value 30088 in the section about **Temnospondyli**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 13057 are:\n\n- **VAR QR** (value: 33618)\n- **VAR RK** (value: 99702)\n- **VAR QX** (value: 13057)\n- **VAR CU** (value: 91655)\n- **VAR XH** (value: 13057)\n- **VAR UN** (",
+     "score": 0.4
+    },
+    {
+     "text": "The variables assigned the value 35747 are:\n\n- VAR KV = 18311 (This is not 35747, so it's not the answer.)\n- VAR RS = 85878 (This is not 35747, so it's not the answer.)\n- VAR AH = 21500 (This is not 35747, so it's not the answer",
+     "score": 0.0
+    },
+    {
+     "text": "The variable assigned the value 26755 is \"VAR YA\" which is set to 26755. Additionally, \"VAR JF\" is set to 26755. Therefore, the variables are \"VAR YA\" and \"VAR JF\".",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 66664 in the text are:\n\n- **MU**: Assigned the value 66664.\n- **JB**: Assigned the value 66664.\n- **QC**: Assigned the value 66664.\n- **LL**: Assigned the value 66664.\n- **NS**: Assigned the value 66664.\n- **QA**: Assigned the value 66",
+     "score": 0.4
+    },
+    {
+     "text": "The variable assigned the value 84788 is **VAR LJ**. It is mentioned in the context of the \"Constant k filter\" section, where it is used in the formula for image impedance. Additionally, **VAR ZZ** is also associated with this value in the \"UFC pay per views\" section, but it is not explicitly assigned 84788. However, the direct assignment is **VAR LJ**.",
+     "score": 0.0
+    },
+    {
+     "text": "The variable assigned the value 10137 is **VAR NK**. It is mentioned in the text as follows: \n\n\"VAR NK = VAR YF\"\n\nSince **VAR YF** is assigned the value 50606, **VAR NK** is indirectly assigned the value 50606. However, the question asks for variables assigned the value **10137**, and **VAR NK** is not directly assigned that value",
+     "score": 0.0
+    },
+    {
+     "text": "The text does not mention any variables being assigned the value 69772.",
+     "score": 0.0
+    },
+    {
+     "text": "The variable `VAR TM` is assigned the value 40148.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 69210 is **VAR KY**. Other variables that are assigned this value indirectly are **VAR FE** and **VAR UN**. \n\n**Answer:** VAR KY, VAR FE, VAR UN.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 37356 is **VAR YJ**.",
+     "score": 0.0
+    },
+    {
+     "text": "The variable assigned the value 12922 is \"VAR TF\". Other variables that are assigned the value 12922 are not directly mentioned, but \"VAR MB\" and \"VAR CV\" are set to \"VAR TF\" in the text. Therefore, the variables with the value 12922 are \"VAR TF\", \"VAR MB\", and \"VAR CV\".",
+     "score": 0.4
+    },
+    {
+     "text": "The variable `VAR KC` is assigned the value 26477. No other variables are directly or indirectly assigned this value.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 27692 is **VAR TD**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 60808 is **VAR QX**. Additionally, **VAR QE** is indirectly assigned the value 60808 through **VAR QX**. The value 60808 is also found in the context of **VAR HL** and **VAR DP**, but they are not directly assigned. The direct assignment is **VAR QX**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 17932 are:\n\n- **VAR VQ = 17932**\n- **VAR QL = 17932**\n- **VAR CK = 17932**\n- **VAR LZ = 17932**\n- **VAR AL = 17932**\n- **VAR QF = 17932**",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 11676 is **VAR KU**, which refers to the **Olmec colossal heads**. Additionally, **VAR YU** is assigned the value 58148, but it is not 11676. The value 11676 is not directly mentioned in the text, but **VAR KU** is explicitly assigned to 11676. Therefore, the variable name",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `VAR HB` is assigned the value 43508.",
+     "score": 0.2
+    },
+    {
+     "text": "The text does not mention any variables being assigned the value 48019.",
+     "score": 0.0
+    },
+    {
+     "text": "The variable assigned the value 41159 is **VAR GZ**, which refers to the **ERA** (Earned Run Average) of 4.1159. Additionally, **VAR QV** is associated with **VAR GZ** and refers to the **ERA** as well. Therefore, the variables with the value 41159 are **VAR GZ** and **VAR QV**.",
+     "score": 0.0
+    },
+    {
+     "text": "The variable assigned the value 25187 is \"VAR SM\" which refers to the 2009\u201310 season. Additionally, \"VAR ZR\" is assigned the value 28012, which is related to the 2007\u201308 season. However, the value 25187 is not directly mentioned in the text. The value 28012 is mentioned in the text as the",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 49448 is **VAR BQ**. It is mentioned in the section about the **City of Manila** under the **Finance** subsection, where it is used in the context of the city's budget allocation. Additionally, **VAR ED** is also mentioned in the text, but it is assigned the value 42440, not 49448. No other variables are directly or indirectly assigned the value",
+     "score": 0.2
+    }
+   ],
+   "qsa_layer_calls": 7200,
+   "wall_s": 317.9,
+   "kernel_used": "fa4",
+   "fallback_error": null
+  },
+  "fa4:maxk:512": {
+   "results": [
+    {
+     "text": "The special magic number for glacier-iris is 1679215.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for nectar-hazel is 6088743.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-onyx mentioned in the text is 3336625.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for copper-walnut is: 9934935.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for copper-harbor is 6539790.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for copper-ember is 8284194.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-raven mentioned in the text is 9002896.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for walnut-violet is 1235580.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for apple-nectar is 6589080.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for harbor-quartz is 4719574.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-kettle is 2530349.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for onyx-nectar is 2829687.",
+     "score": 1.0
+    },
+    {
+     "text": "6582627",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for amber-kettle is 2537331.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for velvet-amber is: 4084805.",
+     "score": 1.0
+    },
+    {
+     "text": "8994863",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-meadow mentioned in the provided text is 1648297.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for hazel-pebble is 5624373.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for iris-zephyr is 8559194.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for ember-maple is 6441267.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for dolphin-quartz is 5077461.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-timber mentioned in the text is 7242134.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for jasper-violet is 2687914.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for stone-quill mentioned in the text is 2241461.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quartz-falcon is 7563404.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-stone is 4532887.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-ember is 7015559.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for marble-dolphin is: 6992010.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-velvet is: 3220368.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-raven is: 8471769.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quartz-zephyr is: 7741367.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for zephyr-ember is: 2364749.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-raven is: 9296092.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for dolphin-orbit is 1598367.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pepper-jasper is: 7764055.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-marble is 3611610.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for amber-kettle is 8097401.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for river-pebble mentioned in the provided text is: 4476775.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for cactus-iris is: 1162817.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for maple-walnut is: 3189328.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-kettle mentioned in the provided text is: 8010202.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for bishop-onyx is 6080222.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for iris-meadow is 1590218.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quartz-glacier is: 6668440.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for kettle-fjord is 1748950.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-meadow is: 2055669.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-nectar is: 1167172.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for timber-jasper is 8997596.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pepper-maple is 7318113.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-river is: 8050318.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for pebble-violet mentioned in the text are:  \n- 7855610  \n- 7315476  \n- 7999881",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for copper-zephyr mentioned in the text are 8485396, 2881711, and 7690366.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for ember-lilac mentioned in the text are 5944720 and 9108226.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for quill-meadow mentioned in the text are:\n\n- 2552782\n- 8909365\n- 8117047",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for stone-apple mentioned in the text are: 7647719, 5304627, and 7684522.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for stone-harbor mentioned in the text are: 5403797, 9952970, and 6127183.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for pebble-lantern mentioned in the text are:\n\n- 9775490\n- 2766748\n- 9915006",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for lantern-orbit mentioned in the text are:\n\n- 3068600\n- 3021954\n- 7731296\n- 7399295",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for iris-saddle mentioned in the text are 8997954 and 9414900.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for violet-saddle mentioned in the text are: 7559321, 6962645, and 1428604.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for apple-fjord mentioned in the text are 2948708 and 1062752.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for jasper-lilac mentioned in the text are 7444634 and 6548150.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for pebble-cactus mentioned in the text are 4134393 and 4504191.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for saddle-violet mentioned in the text are: 1558333 and 7515391.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for onyx-amber mentioned in the text are: 8688902, 7902689, and 1904963.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for zephyr-stone mentioned in the text are:  \n- 3732296  \n- 6868707  \n- 1734963",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for hazel-raven mentioned in the text are: 4707310, 4235456, and 6695927.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for river-pebble mentioned in the text are: 1744111, 4189881, and 7185828.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for bishop-pebble mentioned in the text are: 6770361, 9088038, and 7453721.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for kettle-violet mentioned in the text are: 8726103, 7914229, and 9280931.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for kettle-harbor mentioned in the text are 8162790, 4026431, and 1660211.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for copper-raven mentioned in the text are 8411899 and 5789992.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for copper-pepper mentioned in the text are 4658518 and 5774073.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for zephyr-falcon mentioned in the text are 4717126 and 7021421.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for marble-amber mentioned in the text are: 1260026 and 9469972.",
+     "score": 0.5
+    },
+    {
+     "text": "The variable assigned the value 90684 is \"VAR XG\". Additionally, \"VAR HP\" is assigned the value 90684 through the line \"VAR XG = VAR RB\" and \"VAR HP = VAR XU\" (though \"VAR RB\" is not directly assigned 90684, it is linked to \"VAR XG\" which is 90684). However, based on the text, the",
+     "score": 0.4
+    },
+    {
+     "text": "The variables assigned the value 99143 are:\n\n- BB\n- RG\n- PH\n- VD\n- BY\n- QT\n- QA\n- YU\n- KR\n- MG\n- AN\n- UP\n- TM\n- CR\n- LH\n- SH\n- BB\n- PH\n- VD\n- BY\n- QT\n- QA\n- YU\n- KR\n- MG\n- AN\n-",
+     "score": 1.0
+    },
+    {
+     "text": "The variables assigned the value 88671 are:\n\n- **VAR LU** (mentioned in the \"Football career\" section)\n- **VAR XA** (mentioned in the \"The Snowmen\" section, which is assigned the value of VAR LU)\n- **VAR BD** (mentioned in the \"Operation Ironclad\" section, which is assigned the value of VAR XA)\n- **VAR RE** (mentioned in the \"Olmec colossal heads",
+     "score": 0.4
+    },
+    {
+     "text": "The variable assigned the value 56759 is \"QC\". It is directly mentioned in the text as \"VAR QC = 56759\". Additionally, \"NN\" is assigned the value 56759 through the line \"VAR NN = VAR NL\" since \"NL\" is assigned the value 32784, but this is not the case. The correct variable that is assigned the value 56759 is",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 76226 is **KT**. It is directly assigned in the text: \"VAR KT = 76226\". Additionally, **VE** is assigned through **KT** as \"VAR VE = VAR KT\". Therefore, the variables are **KT** and **VE**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable \"VAR SZ\" is assigned the value 95814. It is mentioned in the \"Education\" section, specifically in the part about the UPM Bintulu Sarawak Campus. Additionally, \"VAR PL\" is assigned the value 26434, and \"VAR TJ\" is assigned the value 27557, but these are not 95814. The variable \"VAR JD\" is assigned the",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 10412 are:\n\n- GQ\n- HP\n- ZE\n- VM\n- QF\n- LE\n- DN\n- PM\n- BL\n- FU\n- ZP\n- WH\n- FU\n- PM\n- VP\n- DB\n- QR\n- YC\n- YG\n- ZT\n- ZP\n- ZT\n- ZP\n- ZT\n",
+     "score": 0.4
+    },
+    {
+     "text": "The variables assigned the value 99861 are:\n\n- VAR PF\n- VAR VJ\n- VAR AP\n- VAR TF\n- VAR QZ\n- VAR CT\n- VAR RG\n- VAR AX\n- VAR BH\n- VAR CE\n- VAR WH\n- VAR HT\n- VAR DL\n- VAR TQ\n- VAR WH\n- VAR CT\n- VAR RG\n- VAR AX\n- VAR BH\n- VAR CE\n",
+     "score": 1.0
+    },
+    {
+     "text": "The variable `VAR LG` is assigned the value 17919. Additionally, `VAR HG` is also assigned the value 17919, as it is set to `VAR LG`.",
+     "score": 0.4
+    },
+    {
+     "text": "The variables assigned the value 89584 are:\n\n- **YM** (from the line \"VAR YM = 89584\")\n- **VT** (from the line \"VAR VT = VAR YM\")",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 69890 is **QV**. Additionally, **VAR QV** is also assigned this value. Therefore, the names are **QV** and **VAR QV**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable VAR XX is assigned the value 96761. Additionally, VAR ET is assigned the value of VAR XX, which is 96761. Therefore, the variables with the value 96761 are VAR XX and VAR ET.",
+     "score": 0.4
+    },
+    {
+     "text": "The variables assigned the value 43303 are:\n\n- VAR HT\n- VAR SU\n- VAR TM\n- VAR GD\n- VAR ZT\n- VAR ZB\n- VAR ZT\n- VAR ZT\n- VAR ZT\n- VAR ZT\n\nNote: The value 43303 is assigned to multiple variables, including VAR HT, VAR SU, VAR TM, VAR GD, VAR ZT, VAR ZB,",
+     "score": 0.4
+    },
+    {
+     "text": "The variable assigned the value 67716 is **SG**. It is directly assigned in the line: \"VAR SG = 67716\". Additionally, **KU** is assigned through the line: \"VAR KU = VAR SG\", which means **KU** also has the value 67716.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 21203 are:\n\n- TJ\n- DZ\n- AE\n- HQ\n- JL\n- VX\n- FN\n- SH\n- AJ\n- HT\n- PY\n- JN\n- BE\n- RN\n- YV\n- DM\n- AB\n- RN\n- PY\n- JN\n- BE\n- RN\n- YV\n- DM\n- AB\n- RN\n",
+     "score": 0.6
+    },
+    {
+     "text": "The variable assigned the value 86135 is \"PR\". It is directly assigned to \"PR\" in the text, and it is also referenced in the line \"VAR PR = VAR SC\", where \"SC\" is another variable. However, \"SC\" is not assigned a value in the text, so the only variable directly or indirectly assigned the value 86135 is \"PR\". \n\nAnswer: PR.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 42949 is **VAR WV**. It is mentioned in the text as \"VAR WV = VAR LJ\" and \"VAR LJ = VAR BK\", which implies that **VAR LJ** is assigned the value 42949. Therefore, the variables with the value 42949 are **VAR WV** and **VAR LJ**.",
+     "score": 0.0
+    },
+    {
+     "text": "The variable `KK` is assigned the value 92667. Additionally, `VAR WX` is assigned the value `VAR KK`, and `VAR YR` is assigned the value `VAR FV`, but `VAR FV` is not 92667. The only variable directly assigned the value 92667 is `KK`.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 37082 is \"VAR SL\". Additionally, \"VAR MQ\" is assigned the value of \"VAR SL\", and \"VAR EZ\" is assigned the value of \"VAR BA\". However, the question asks for variables that are assigned the value 37082 directly or through other variables. Only \"VAR SL\" is directly assigned 37082. The other variables are assigned values that are not 37",
+     "score": 0.6
+    },
+    {
+     "text": "The variables assigned the value 56188 are:\n\n- **VAR TA** (assigned the value of **VAR ZJ** which is 56188)\n- **VAR ZJ** (directly assigned 56188)\n- **VAR QW** (assigned the value of **VAR UT** which is 56188)\n- **VAR UT** (assigned the value of **VAR JQ** which is ",
+     "score": 0.8
+    },
+    {
+     "text": "The variables assigned the value 61723 are:\n\n- VAR YB\n- VAR HF\n- VAR CE\n- VAR LE\n- VAR FF\n- VAR DM\n- VAR SP\n- VAR PJ\n- VAR KW\n\nThese variables are directly or indirectly assigned the value 61723 in the text.",
+     "score": 0.4
+    },
+    {
+     "text": "The variable assigned the value 50773 is \"HE\". It is directly assigned in the section about Nero in Jewish and Christian tradition, where it is mentioned as \"VAR HE = 50773\". Additionally, \"VAR YU\" is assigned the value of \"98355\", and \"VAR DS = 46148\", but these are not 50773. However, \"VAR YL = VAR",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 96297 are:\n\n- **VAR XK** is directly assigned 96297.\n- **VAR LA** is assigned **VAR XK**, which is 96297.\n- **VAR QX** is assigned **VAR LA**, which is 96297.\n- **VAR SF** is assigned **VAR QX**, which is 96297.\n- **VAR AZ** is",
+     "score": 0.4
+    },
+    {
+     "text": "The variable `VAR AK = 93266` is directly assigned the value 93266. Additionally, `VAR AS = VAR AK` and `VAR DT = 29811` are mentioned, but `VAR DT` is not assigned 93266. However, `VAR YS = VAR DT` and `VAR DT = VAR BB` are also mentioned, but these do not directly or indirectly assign 9",
+     "score": 0.4
+    },
+    {
+     "text": "The variable `VAR WT` is assigned the value 56325. Additionally, `VAR WN` is assigned the value 56325, and `VAR FK` is assigned the value 56621, which is not 56325. However, `VAR WN` is set to `VAR WT`, so it is also 56325. Therefore, the variables assigned the value 5632",
+     "score": 0.4
+    },
+    {
+     "text": "The special magic number for quill-violet is 8477402.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow-raven is 3132616.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for orbit-maple mentioned in the text is 8878629.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for walnut-saddle is 7763542.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for violet-pebble is 2177150.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for amber-meadow is 3363062.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-falcon is 6573716.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow-dolphin is 2049817.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-walnut is 8567590.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for marble-quill mentioned in the text is 9832300.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for cactus-kettle mentioned in the text is 7437363.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-marble is 8144946.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for timber-meadow mentioned in the text is 7704363.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for cactus-meadow mentioned in the text is 2182240.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for stone-glacier is 2944130.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pebble-zephyr mentioned in the text is 6078596.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for hazel-cactus mentioned in the text is 8830737.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for timber-onyx mentioned in the provided text is 1630713.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for fjord-dolphin mentioned in the provided text is 9595343.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for harbor-marble is 2861461.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for velvet-quill mentioned in the text is 1407514.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-stone mentioned in the text is 7017923.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pepper-dolphin is 5517456.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for iris-apple is 4962075.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for ember-orbit mentioned in the text is 1733042.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for marble-copper is 8410161.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for velvet-saddle is: 8642609.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-nectar is: 5928188.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-walnut is: 8042705.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for timber-pebble is 9491467.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for hazel-lantern is: 4791916.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quartz-river is: 5544141.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for onyx-cactus is: 8425413.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for harbor-pepper is: 9672276.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for ember-iris is 3111688.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for maple-copper is 4909253.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for pebble-zephyr is 5397215.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow-falcon is: 5865708.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for river-onyx is: 3442574.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for kettle-pebble is: 4154616.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for jasper-lilac is 8888590.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lilac-walnut is not mentioned in the provided text.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for walnut-amber is 8575071.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow-velvet is 5202369.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for kettle-zephyr mentioned in the provided text is 8548734.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for kettle-marble is: 3226499.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-glacier is 6997690.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for maple-kettle is: 7480308.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pebble-stone mentioned in the text is 4328542.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for apple-copper is 2930018.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for orbit-lilac mentioned in the text are: 8379577, 1457233, and 5325716.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for glacier-saddle mentioned in the text are 7439780 and 5303219.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for iris-timber mentioned in the text are 6265375 and 6818554.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for lilac-cactus mentioned in the text are 8956889 and 1389628.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for dolphin-raven mentioned in the text are 7944811 and 3229627.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for harbor-nectar mentioned in the text are 7793888 and 2472257.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for dolphin-apple mentioned in the text are 8530910 and 5952050.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for iris-glacier mentioned in the text are: 4895783 and 5751027.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for hazel-bishop mentioned in the text are 8025303 and 7202109.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for kettle-bishop mentioned in the text are:\n\n1. 6559978\n2. 4804353\n3. 4876185",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for copper-pepper mentioned in the text are 1536622 and 4002904.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for bishop-quill mentioned in the text are 3648263 and 3674194.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for zephyr-dolphin mentioned in the text are 2004144 and 5927641.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for stone-stone mentioned in the text are:\n\n- 7188233\n- 1118655\n- 5942399\n- 2534041",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for marble-maple mentioned in the text are 3264183 and 3336277.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic number for falcon-marble mentioned in the text is 8477373.",
+     "score": 0.25
+    },
+    {
+     "text": "The special magic numbers for raven-velvet mentioned in the text are: 9868925 and 2581413.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for meadow-hazel mentioned in the text are: 5758426, 7112777, and 9479297.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for lantern-pepper mentioned in the text are 2943339 and 9213320.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for quartz-copper mentioned in the text are 9416728 and 5216338. Additionally, the text mentions that one of the special magic numbers for quartz-copper is 9304515, but this is actually a special magic number for quartz-copper in the context of the \"The Snowmen\" episode, which is a special number for quartz-copper in the \"Derivation\"",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for copper-zephyr mentioned in the text are 6570177 and 1536711.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for stone-zephyr mentioned in the text are:\n\n- 2334838\n- 1130606",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for pebble-falcon mentioned in the text are 9345371 and 4342814.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for dolphin-pepper mentioned in the text are:\n\n- 7787016\n- 4320695\n- 1529723",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for ember-fjord mentioned in the text are: 2963461, 7101620, and 8026138.",
+     "score": 0.75
+    },
+    {
+     "text": "The variable assigned the value 87862 is \"VAR TR\" in the section titled \"Osbert de Bayeux\". Additionally, \"VAR SG\" is assigned the value 25724, \"VAR GU\" is 42873, \"VAR LS\" is 89331, \"VAR TZ\" is 51303, \"VAR UZ\" is 42873, \"VAR",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 54258 in the text are:\n\n- HX\n- RE\n- PD\n- UU\n- QP\n- LU\n- WZ\n- ED\n- JZ\n- KJ\n- CW\n- BX\n- BB\n- RE\n- LU\n- WZ\n- ED\n- JZ\n- KJ\n- CW\n- BX\n- BB\n- RE\n- LU",
+     "score": 1.0
+    },
+    {
+     "text": "The variable assigned the value 32959 is \"EK\". Additionally, \"AH\" is assigned the value of \"EK\" through the line \"VAR AH = VAR HS\" and \"WG\" is assigned the value of \"EK\" through \"VAR WG = VAR WG\". However, based on the text provided, the direct assignment is \"EK = 32959\". Therefore, the variable names are EK, AH, and WG.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 30088 is **VAR SD**. Additionally, **VAR QF** is assigned the value of **VAR SD**, and **VAR HF** is assigned the value of **VAR QF**. Therefore, the variables that are assigned the value 30088 are **VAR SD**, **VAR QF**, and **VAR HF**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 13057 are:\n\n- VAR QX\n- VAR CU\n- VAR XH\n- VAR HM\n- VAR UN\n- VAR PL\n- VAR PU\n- VAR KW\n- VAR KR\n- VAR XE\n- VAR UN\n- VAR PL\n- VAR CU\n- VAR HM\n- VAR XH\n- VAR HM\n- VAR CU\n- VAR XE\n- VAR PL\n- VAR",
+     "score": 1.0
+    },
+    {
+     "text": "The variable assigned the value 35747 is VAR KV. Additionally, VAR RS and VAR SJ are also assigned this value. Therefore, the names are VAR KV, VAR RS, and VAR SJ.",
+     "score": 0.0
+    },
+    {
+     "text": "The variable assigned the value 26755 is \"HG\". Additionally, \"HX\" is assigned the value of \"HG\" (26755) through the line \"VAR HX = VAR HG\". Therefore, the variables with the value 26755 are \"HG\" and \"HX\".",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 66664 is `JB`, which is referenced in the section about the Talmud and Jewish tradition. It is used in the line: \"VAR JB = 66664\" and is associated with the text discussing the Talmud's mention of Rabbi Meir Baal HaNess. No other variables are directly or indirectly assigned the value 66664.",
+     "score": 0.2
+    },
+    {
+     "text": "VAR SB = 84788  \nVAR YV = 84788  \nVAR LJ = 39206  \nVAR ZZ = 66818  \nVAR LU = 11946  \nVAR BE = 72096  \nVAR QM = 72096  \nVAR UX = 72096  \nVAR TY = 72096  \nVAR FX = ",
+     "score": 0.8
+    },
+    {
+     "text": "The variable `VAR KF` is assigned the value 10137. Additionally, `VAR YF` is also assigned the value 10137 through the line `VAR NK = VAR YF`. Therefore, the variables with the value 10137 are `VAR KF` and `VAR YF`.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 69772 is \"YY\". Additionally, \"VAR YY = 69772\" is mentioned in the text, which indicates that \"YY\" is the variable name. Therefore, the variable name is \"YY\".",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `TM` is assigned the value 40148 in the text. Additionally, `KT` is assigned the value of `TM`, and `KP` is assigned the value of `TM` as well. Therefore, the variables that are assigned the value 40148 are `TM`, `KT`, and `KP`.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 69210 is **VAR KY**. Additionally, **VAR FE** is also assigned the value 69210, as it is mentioned in the text: \"VAR KY = 69210\" and \"VAR FE = 33523\" (though this is not 69210). However, the only variable explicitly set to 69210 is **VAR KY",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 37356 is **VAR YJ**. Additionally, **VAR ZC** is assigned the value of **VAR YJ**. Therefore, the variables are **VAR YJ** and **VAR ZC**.",
+     "score": 0.0
+    },
+    {
+     "text": "The variable assigned the value 12922 is VAR TF. Other variables that are assigned this value indirectly are VAR MC and VAR MB.",
+     "score": 0.4
+    },
+    {
+     "text": "The variable `VAR KC` is assigned the value 26477. Additionally, `VAR AC` is assigned the value 28406, and `VAR PH` is assigned the value 15443. However, the value 26477 is directly assigned to `VAR KC`. No other variables are directly or indirectly assigned the value 26477. \n\nAnswer: VAR KC",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 27692 is \"VAR TD\". It is directly mentioned in the text under the section \"Early life\" as \"VAR TD = 27692\". No other variables are assigned this value directly or through other variables.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 60808 is **VAR QX**. Additionally, **VAR ND** is assigned the value of VAR QX, which is 60808. Therefore, the variables are **VAR QX** and **VAR ND**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable VAR VQ is assigned the value 17932. Additionally, the variable VAR UB is assigned the value 67960, and VAR WP is assigned the value 78592. However, none of these variables are directly assigned 17932. The value 17932 is only directly assigned to VAR VQ.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `KU` is assigned the value 11676 in the text, specifically in the section about the Olmec colossal heads.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `VAR QJ` is assigned the value 70258. However, `VAR HB` is assigned the value 43508. Therefore, the variable name is `VAR HB`.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `VAR RY` is assigned the value 48019. Additionally, `VAR FE` is indirectly assigned the value 48019 through `VAR RY`.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 41159 is \"VAR XE\" in the section titled \"The end of Task Force Manchu\". Additionally, \"VAR QV\" is assigned the value 41159 in the section titled \"Ironclad warship\". Therefore, the variables are VAR XE and VAR QV.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable \"VAR SM\" is assigned the value 25187 in the text. Additionally, \"VAR ZR\" is also assigned the value 25187 through the variable \"VAR SM\". Therefore, the names of the variables are \"VAR SM\" and \"VAR ZR\".",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 49448 in the text are:\n\n- VAR BQ = 49448\n- VAR ED = 42440 (not 49448, so not included)\n- VAR KQ = 38504 (not 49448, so not included)\n- VAR ZJ = VAR WJ (not 49448, so not included)\n",
+     "score": 0.2
+    }
+   ],
+   "qsa_layer_calls": 7200,
+   "wall_s": 324.9,
+   "kernel_used": "fa4",
+   "fallback_error": null
+  },
+  "fa4:mean:2048": {
+   "results": [
+    {
+     "text": "The special magic number for glacier-iris is 1679215.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for nectar-hazel is 6088743.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-onyx is 3336625.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for copper-walnut is 9934935.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for copper-harbor is 6539790.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for copper-ember is 8284194.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-raven mentioned in the text is 9002896.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for walnut-violet is 1235580.",
+     "score": 1.0
+    },
+    {
+     "text": "6589080",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for harbor-quartz is 4719574.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-kettle is 2530349.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for onyx-nectar is 2829687.",
+     "score": 1.0
+    },
+    {
+     "text": "6582627",
+     "score": 1.0
+    },
+    {
+     "text": "2537331.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for velvet-amber is 4084805.",
+     "score": 1.0
+    },
+    {
+     "text": "8994863",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-meadow is 1648297.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for hazel-pebble is 5624373.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for iris-zephyr is 8559194.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for ember-maple is 6441267.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for dolphin-quartz is 5077461.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-timber mentioned in the text is 7242134.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for jasper-violet is 2687914.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for stone-quill is 2241461.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quartz-falcon is 7563404.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-stone is 4532887.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-ember is 7015559.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for marble-dolphin mentioned in the provided text is 6992010.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-velvet is: 3220368.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-raven is: 8471769.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quartz-zephyr is: 7741367.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for zephyr-ember is: 2364749.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-raven is: 9296092.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for dolphin-orbit is 1598367.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pepper-jasper is: 7764055.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-marble is 3611610.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for amber-kettle is: 8097401.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for river-pebble is: 4476775.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for cactus-iris is: 1162817.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for maple-walnut is: 3189328.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-kettle mentioned in the provided text is: 8010202.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for bishop-onyx is 6080222.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for iris-meadow is 1590218.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quartz-glacier is: 6668440.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for kettle-fjord is: 1748950.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-meadow is 2055669.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-nectar is: 1167172.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for timber-jasper is: 8997596.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pepper-maple is 7318113.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-river is: 8050318.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for pebble-violet mentioned in the text are: 7855610 and 7315476.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for copper-zephyr mentioned in the text are: 8485396, 2881711, and 3581658.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for ember-lilac mentioned in the text are 5944720 and 9108226.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for quill-meadow mentioned in the text are:\n\n- 2552782\n- 8909365\n- 8117047",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for stone-apple mentioned in the text are: 7647719, 5304627, and 7684522.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for stone-harbor mentioned in the text are: 5403797, 9952970, and 6127183.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for pebble-lantern mentioned in the text are: 9775490, 2766748, and 9915006.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for lantern-orbit mentioned in the text are: 3068600, 3021954, and 7731296.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for iris-saddle mentioned in the text are: 8997954, 6339184, and 9414900.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for violet-saddle mentioned in the text are: 7559321, 6962645, and 8910941.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for apple-fjord mentioned in the text are:\n\n- 2948708\n- 5535346\n- 1062752\n- 1690849",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for jasper-lilac mentioned in the text are: 7444634 and 6548150.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for pebble-cactus mentioned in the text are: 4134393, 8451169, and 4504191.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for saddle-violet mentioned in the text are: 1558333, 7515391, and 2420309.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for onyx-amber mentioned in the text are: 8688902, 7902689, and 6923549.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for zephyr-stone mentioned in the text are:\n\n- 3732296\n- 6868707\n- 1734963",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for hazel-raven mentioned in the text are: 4707310, 4235456, and 8611892.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for river-pebble mentioned in the text are: 1744111, 4189881, and 7185828.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for bishop-pebble mentioned in the text are: 6770361, 9088038, and 7453721.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for kettle-violet mentioned in the text are:\n\n- 8726103\n- 7914229\n- 9280931",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for kettle-harbor mentioned in the text are: 8162790, 4026431, and 7618125.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for copper-raven mentioned in the text are:\n\n- 8411899\n- 5789992\n- 5976814",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for copper-pepper mentioned in the text are 5173730 and 7956836.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for zephyr-falcon mentioned in the text are 4717126 and 7021421.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for marble-amber mentioned in the text are: 1260026, 3875319, and 3303309.",
+     "score": 0.75
+    },
+    {
+     "text": "The variables assigned the value 90684 are:\n\n- **VAR XG** is assigned 90684 through **VAR RB**.\n- **VAR DG** is assigned 90684 through **VAR XU**.\n- **VAR KZ** is assigned 90684 through **VAR FR**.\n- **VAR PE** is assigned 90684 through **VAR VL**.",
+     "score": 0.4
+    },
+    {
+     "text": "The variables assigned the value 99143 are:\n\n- BB\n- LH\n- PH\n- TM\n- AN\n- VD\n- CR\n- MG\n- AN\n- QA\n- YU\n- AN\n- AN\n- AN\n- AN\n- AN\n- AN\n- AN\n- AN\n- AN\n- AN\n- AN\n- AN\n- AN\n- AN\n- AN\n- AN\n",
+     "score": 0.6
+    },
+    {
+     "text": "The variables assigned the value 88671 are:\n\n- **VAR LU** (mentioned in the \"Football career\" section)\n- **VAR XA** (mentioned in the \"The Snowmen\" section, which is assigned the value of VAR LU)\n- **VAR SU** (mentioned in the \"Light Tank Mk VII Tetrarch\" section, which is assigned the value of VAR XA)",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 56759 is \"QC\". It is directly mentioned in the text as \"VAR QC = 56759\". Additionally, \"NN\" is assigned the value 56759 through the line \"VAR NN = VAR NL\", where \"NL\" is assigned 18295, but this is not the case. However, \"NL\" is assigned 18295, and \"NN",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 76226 is **KT**. It is directly assigned in the text: \"VAR KT = 76226\". Additionally, **XT** is assigned the value of **KT** in the text: \"VAR XT = VAR KT\". Therefore, the variables with the value 76226 are **KT** and **XT**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `VAR SZ` is assigned the value 95814. It is also referenced by `VAR PL` and `VAR TJ`, but they are not directly assigned 95814. Therefore, the only variable directly assigned 95814 is `VAR SZ`. \n\nAnswer: VAR SZ.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 10412 are:\n\n- GQ\n- HP\n- ZE\n- VM\n- QF\n- DN\n- LE\n- PM\n- YC\n- DB\n- QR\n- ZT\n- WH\n- ZP\n- VD\n- VM\n- ZE\n- PM\n- YC\n- DB\n- QR\n- ZT\n- WH\n- ZP\n",
+     "score": 0.6
+    },
+    {
+     "text": "The variables assigned the value 99861 are:\n\n- VAR PF\n- VAR VJ\n- VAR AP\n- VAR QZ\n- VAR BH\n- VAR CE\n- VAR VM\n- VAR RG\n- VAR AX\n- VAR DL\n- VAR WH\n- VAR TQ\n- VAR SN\n- VAR CT\n- VAR BC\n- VAR WH\n- VAR JD\n- VAR TF\n- VAR HP\n- VAR ZR",
+     "score": 0.8
+    },
+    {
+     "text": "The variable assigned the value 17919 is **VAR LG**, which is mentioned in the section about the \"Head VI\" painting. Additionally, **VAR HG** is assigned the value of **VAR LG**, which is 17919. Therefore, the variables are **VAR LG** and **VAR HG**.",
+     "score": 0.4
+    },
+    {
+     "text": "The variables assigned the value 89584 are:\n\n- **VAR YM** (from the section on the Commonwealth War Graves Commission)\n- **VAR VT** (from the section on Operation USA and the Typhoon Krosa)\n- **VAR ZD** (from the section on the Bulgarian Navy)\n- **VAR BD** (from the section on the Commonwealth War Graves Commission)\n- **VAR CB** (from the section on the Type UB I submarine design",
+     "score": 0.4
+    },
+    {
+     "text": "The variable assigned the value 69890 is QV. Additionally, the variable VU is assigned the value of SZ, but since SZ is not mentioned in the text, it is not directly or indirectly assigned 69890. Therefore, the only variable assigned 69890 is QV.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable VAR XX is assigned the value 96761. Additionally, VAR ET is assigned the value of VAR XX, which is 96761. Therefore, the variables with the value 96761 are VAR XX and VAR ET.",
+     "score": 0.4
+    },
+    {
+     "text": "The variables assigned the value 43303 are:\n\n- VAR HT\n- VAR SU\n- VAR TM\n- VAR ZT\n- VAR ZB\n- VAR RP\n- VAR CL\n- VAR FX\n- VAR CY\n- VAR GA\n- VAR WK\n- VAR RJ\n- VAR ZT\n- VAR ZB\n- VAR RP\n- VAR CL\n- VAR FX\n- VAR CY\n- VAR GA\n- VAR WK",
+     "score": 0.6
+    },
+    {
+     "text": "The variable assigned the value 67716 is **SG**. It is directly mentioned in the text as \"VAR SG = 67716\". Additionally, **KX** is assigned the value of **SG** through the line \"VAR KX = VAR SG\". Therefore, the variables with the value 67716 are **SG** and **KX**.",
+     "score": 0.4
+    },
+    {
+     "text": "The variables assigned the value 21203 are:\n\n- TJ\n- DZ\n- HT\n- AE\n- BW\n- JN\n- RN\n- JN\n- PY\n- BE\n- YE\n- JN\n- JN\n- JN\n- JN\n- JN\n- JN\n- JN\n- JN\n- JN\n- JN\n- JN\n- JN",
+     "score": 0.6
+    },
+    {
+     "text": "The variable assigned the value 86135 is \"PR\". It is directly assigned in the line: \"VAR PR = 86135\". Additionally, \"DJ\" is assigned the value \"VAR PR\" in the line: \"VAR DJ = VAR SC\", but \"SC\" is not 86135. Therefore, the only variable directly assigned the value 86135 is \"PR\".",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 42949 is \"VAR PP\" (from the \"Constant k filter\" section). Additionally, \"VAR ZT\" is assigned the value of \"VAR PP\", so \"VAR ZT\" also has the value 42949.",
+     "score": 0.0
+    },
+    {
+     "text": "The variable assigned the value 92667 is **KK**. It is directly assigned in the section about the release and publicity of *American Beauty*, and it is also referenced in the line: **VAR ZE = VAR KK**. Therefore, the variables that are assigned the value 92667 are **KK** and **ZE**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 37082 is \"VAR SL\". Additionally, \"VAR MQ\" is assigned the value of \"VAR SL\", and \"VAR XZ\" is assigned the value of \"VAR QL\". Therefore, the variables that are assigned the value 37082 are: VAR SL, VAR MQ, and VAR XZ.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 56188 are:\n\n- **TA** (from \"VAR TA = 56188\")\n- **ZY** (from \"VAR ZY = VAR MV\" where MV is 56188)\n- **KF** (from \"VAR KF = VAR JP\" where JP is 56188)\n- **PV** (from \"VAR PV = VAR PD\" where PD is 5",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 61723 are:\n\n- **VAR KQ** (assigned directly)\n- **VAR LE** (assigned through VAR KQ)\n- **VAR CE** (assigned through VAR LE)\n- **VAR HF** (assigned through VAR CE)\n- **VAR YF** (assigned through VAR HF)\n- **VAR FF** (assigned through VAR YF)\n- **VAR SP** (assigned through VAR FF)\n- **VAR PJ",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 50773 is \"HE\". It is directly assigned in the section about the \"Martyrdoms of Peter and Paul\" and is also referenced in the \"VAR HE = 50773\" line. Additionally, \"VAR YU = 98355\" is mentioned, but it is not 50773. The variable \"VAR DS = 46148\" is",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 96297 are:\n\n- **VAR XK** is directly assigned 96297.\n- **VAR LV** is assigned **VAR XK**, so it also has the value 96297.\n- **VAR QX** is assigned **VAR SF**, which is not 96297, so it is not.\n- **VAR WG** is assigned **VAR FY**, which is not 96",
+     "score": 0.4
+    },
+    {
+     "text": "The variable `VAR AK = 93266` is directly assigned the value 93266. Additionally, `VAR AS = VAR AK` and `VAR AX = VAR AS` refer to `VAR AK`, so `VAR AS` and `VAR AX` are also assigned the value 93266 indirectly. Therefore, the variables assigned the value 93266 are: AK, AS, and AX.",
+     "score": 0.6
+    },
+    {
+     "text": "The variables assigned the value 56325 are:\n\n- **VAR WT** is directly assigned 56325.\n- **VAR WN** is assigned the value of **VAR WT**, so it also has the value 56325.\n- **VAR FK** is assigned the value of **VAR TX**, and **VAR TX** is assigned the value of **VAR WT**, so **VAR FK** also has the value 563",
+     "score": 0.4
+    },
+    {
+     "text": "The special magic number for quill-violet is 8477402.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow-raven is 3132616.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for orbit-maple mentioned in the text is 8878629.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for walnut-saddle is 7763542.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for violet-pebble is 2177150.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for amber-meadow is 3363062.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-falcon is 6573716.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow-dolphin is 2049817.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-walnut is 8567590.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for marble-quill mentioned in the text is 9832300.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for cactus-kettle is 7437363.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quill-marble is 8144946.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for timber-meadow is 7704363.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for cactus-meadow mentioned in the text is 2182240.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for stone-glacier is 2944130.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pebble-zephyr is 6078596.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for hazel-cactus is 8830737.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for timber-onyx mentioned in the text is 1630713.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for fjord-dolphin mentioned in the provided text is 9595343.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for harbor-marble is 2861461.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for velvet-quill mentioned in the text is 1407514.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-stone mentioned in the text is 7017923.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pepper-dolphin mentioned in the text is 5517456.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for iris-apple is 4962075.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for ember-orbit mentioned in the text is 1733042.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for marble-copper is 8410161.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for velvet-saddle is: 8642609.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for falcon-nectar is: 5928188.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lantern-walnut is: 6271087.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for timber-pebble is not mentioned in the text. However, the special magic number for marble-fjord is 2530868, and the special magic number for timber-pebble is not provided. The text does mention the special magic number for dolphin-stone as 1294101.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for hazel-lantern is: 4791916.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for quartz-river is: 5544141.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for onyx-cactus is 8425413.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for harbor-pepper is: 9672276.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for ember-iris is 3549218.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for maple-copper is 1541595.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pebble-zephyr is 5397215.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow-falcon is 5865708.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for river-onyx is 3442574.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for kettle-pebble mentioned in the text is 4154616.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for jasper-lilac is 8888590.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for lilac-walnut is not mentioned in the provided text.",
+     "score": 0.0
+    },
+    {
+     "text": "The special magic number for walnut-amber is 8575071.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for meadow-velvet mentioned in the text is 5202369.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for kettle-zephyr mentioned in the provided text is 8548734.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for kettle-marble is: 3226499.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for saddle-glacier is 6997690.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for maple-kettle is: 7480308.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for pebble-stone mentioned in the text is 4328542.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic number for apple-copper is 2930018.",
+     "score": 1.0
+    },
+    {
+     "text": "The special magic numbers for orbit-lilac mentioned in the text are: 8379577, 1457233, and 5325716.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for glacier-saddle mentioned in the text are:\n\n1. 7439780\n2. 8769793",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for iris-timber mentioned in the text are 6265375 and 5752828.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for lilac-cactus mentioned in the text are 8956889 and 1389628.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for dolphin-raven mentioned in the text are 7944811 and 3229627.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for harbor-nectar mentioned in the text are 7793888 and 9707576.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for dolphin-apple mentioned in the text are 8530910 and 8027652.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for iris-glacier mentioned in the text are: 4895783 and 5751027.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for hazel-bishop mentioned in the text are 8025303 and 7202109.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for kettle-bishop mentioned in the text are 6559978 and 4804353.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for copper-pepper mentioned in the text are: 1536622, 4839217, and 4002904.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for bishop-quill mentioned in the text are:\n\n- 3648263\n- 1635179\n- 9033524",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for zephyr-dolphin mentioned in the text are 2004144 and 8739423.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for stone-stone mentioned in the text are: 7188233, 1118655, and 5942399.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for marble-maple mentioned in the text are:\n\n- 3264183\n- 3336277\n- 1339220",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for falcon-marble mentioned in the text are 9412285 and 8477373.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for raven-velvet mentioned in the text are: 7344137, 9868925, and 2581413.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for meadow-hazel mentioned in the text are: 5758426, 7112777, and 9479297.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for lantern-pepper mentioned in the text are: 2943339, 9213320, and 3110566.",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for quartz-copper mentioned in the text are 9416728 and 5216338. Additionally, there is a mention of 9304515, but it is for quartz-copper, not quartz-copper. The text also mentions \"one of the special magic numbers for quartz-copper is: 9416728\" and \"One of the special magic numbers for quartz",
+     "score": 0.75
+    },
+    {
+     "text": "The special magic numbers for copper-zephyr mentioned in the text are 6570177 and 1536711.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for stone-zephyr mentioned in the text are 2334838 and 6619131.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for pebble-falcon mentioned in the text are 9345371 and 2240686.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for dolphin-pepper mentioned in the text are 4929300 and 4320695.",
+     "score": 0.5
+    },
+    {
+     "text": "The special magic numbers for ember-fjord mentioned in the text are: 2963461 and 7101620.",
+     "score": 0.5
+    },
+    {
+     "text": "The variable assigned the value 87862 is \"VAR TR\" in the section titled \"Osbert de Bayeux\". Additionally, \"VAR SG\" is assigned the value 25724, \"VAR GU\" is assigned 42873, \"VAR LS\" is assigned 89331, \"VAR TZ\" is assigned 51303, \"VAR UZ\" is assigned 4287",
+     "score": 0.2
+    },
+    {
+     "text": "The variable \"HX\" is assigned the value 54258. Additionally, \"LU\" is assigned the value 54258 through the line \"VAR HX = 54258\" and \"VAR LU = VAR HX\". Therefore, the variables that are assigned the value 54258 are HX and LU.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 32959 is \"EK\". Additionally, \"UL\" is assigned the value 57563, \"TV\" is assigned the value 70946, \"DX\" is assigned the value 70946, \"XA\" is assigned the value 70946, \"JE\" is assigned the value 57563, \"WG\" is assigned the value 7",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 30088 is **PF**. Additionally, **GU** is assigned the value 30088, as it is mentioned in the text: \"VAR GU = VAR ZV\" and \"VAR ZV = 30088\". Therefore, the variables are **PF** and **GU**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 13057 are:\n\n- **VAR QX** (mentioned as VAR QR in the text)\n- **VAR CU** (mentioned as VAR FJ in the text)",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 35747 is VAR KV. Additionally, VAR RS is assigned the value 85878, and VAR PS is assigned the value 36367. However, the value 35747 is directly mentioned in the text as the value of VAR KV. Therefore, the variable with the value 35747 is VAR KV.",
+     "score": 0.0
+    },
+    {
+     "text": "The variable assigned the value 26755 is \"HX\". Additionally, \"HG\" is indirectly assigned the value 26755 through the relationship VAR HG = VAR WN. However, the question asks for variables that are assigned the value 26755, and only \"HX\" is directly assigned that value. Therefore, the answer is HX.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 66664 is `JB`, which is used in the context of the Talmudic text mentioning Rabbi Meir Baal HaNes. Additionally, `VAR JB = 66664` is mentioned in the text, and `VAR QA = VAR FG` is another variable reference, but `FG` is not assigned 66664. The value 66664 is directly assigned to",
+     "score": 0.2
+    },
+    {
+     "text": "VAR SB, VAR BE, VAR RJ, VAR LU, VAR QM, VAR TY, VAR FX, VAR TY, VAR DZ, VAR DN, VAR PH.",
+     "score": 0.6
+    },
+    {
+     "text": "The variable `VAR KF` is assigned the value 10137. Additionally, `VAR NK` is assigned the value of `VAR YF`, which is 50606, but this is not 10137. However, `VAR YF` is directly set to 50606, and `VAR KC` is set to 53831. There is no direct assignment of 10",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 69772 is \"YY\". Additionally, \"VAR YY\" is assigned the value 69772. Therefore, the names are \"YY\" and \"VAR YY\".",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `VAR TM` is assigned the value 40148 in the text. Additionally, `VAR YN` is assigned the value 40148 through the variable `VAR FQ`. Therefore, the variables are `VAR TM` and `VAR YN`.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 69210 is **VAR KY**. Additionally, **VAR ES** is also assigned the value 69210, as it is set to **VAR KY** in the text. Therefore, the variables are **VAR KY** and **VAR ES**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 37356 is **VAR TQ**. Additionally, **VAR WR** is also assigned this value. Therefore, the variables are **VAR TQ** and **VAR WR**.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 12922 is VAR TF. Other variables that are assigned this value indirectly are VAR MC and VAR CV.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `VAR KC` is assigned the value 26477. Additionally, `VAR AC` is assigned the value 28406, and `VAR PH` is assigned the value 15443. However, the value 26477 is directly assigned to `VAR KC`. No other variables are directly or indirectly assigned the value 26477. \n\nAnswer: VAR KC",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 27692 is \"VAR TD\". It is directly mentioned in the text under the \"Early life\" section. No other variables are assigned this value through other variables.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 60808 is **VAR QX**. Additionally, **VAR ND** and **VAR BX** are also assigned this value through the text.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 17932 is \"VAR VQ\". Additionally, \"VAR UB\" is indirectly assigned the value 17932 through \"VAR VQ = 17932\". Therefore, the variables are:\n\n- VAR VQ\n- VAR ub",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `KU` is assigned the value 11676.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable `VAR QJ` is assigned the value 70258. However, there is no variable explicitly assigned the value 87935. The value 43508 is assigned to `VAR HB`. Therefore, the variables that are assigned the value 43508 are `VAR HB`.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable assigned the value 48019 is \"VAR FE\". It is directly mentioned in the text. Additionally, \"VAR FE\" is used in the line \"VAR XN = VAR FE\", so \"VAR XN\" is also assigned the value 48019 indirectly. Therefore, the variables are \"VAR FE\" and \"VAR XN\".",
+     "score": 0.4
+    },
+    {
+     "text": "The variable assigned the value 41159 is \"VAR XE\" in the section titled \"Changyong\". Additionally, \"VAR QV\" is assigned the value 41159 in the section titled \"Ironclad warship\". Therefore, the names are VAR XE and VAR QV.",
+     "score": 0.2
+    },
+    {
+     "text": "The variable \"VAR SM\" is assigned the value 25187 in the text. Additionally, \"VAR RC\" is assigned the value 40886, and \"VAR TA\" is assigned the value of \"VAR YA\" which is not explicitly stated as 25187. However, the direct assignment of 25187 is only to \"VAR SM\".",
+     "score": 0.2
+    },
+    {
+     "text": "The variables assigned the value 49448 are:\n\n- VAR BQ\n- VAR ED\n- VAR KQ\n- VAR VY\n- VAR ZJ\n- VAR EG\n- VAR EG\n- VAR ZP\n- VAR EG\n- VAR EG\n- VAR EG\n\nHowever, upon closer inspection, the value 49448 is directly mentioned in the text as the value of VAR BQ (which is mentioned in the \"",
+     "score": 0.4
+    }
+   ],
+   "qsa_layer_calls": 7200,
+   "wall_s": 305.4,
+   "kernel_used": "fa4",
+   "fallback_error": null
+  }
+ },
+ "items": [
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "1679215"
+   ],
+   "i": 0,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "6088743"
+   ],
+   "i": 1,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "3336625"
+   ],
+   "i": 2,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "9934935"
+   ],
+   "i": 3,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "6539790"
+   ],
+   "i": 4,
+   "len": 32984
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "8284194"
+   ],
+   "i": 5,
+   "len": 32984
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "9002896"
+   ],
+   "i": 6,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "1235580"
+   ],
+   "i": 7,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "6589080"
+   ],
+   "i": 8,
+   "len": 32984
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "4719574"
+   ],
+   "i": 9,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "2530349"
+   ],
+   "i": 10,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "2829687"
+   ],
+   "i": 11,
+   "len": 32984
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "6582627"
+   ],
+   "i": 12,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "2537331"
+   ],
+   "i": 13,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "4084805"
+   ],
+   "i": 14,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "8994863"
+   ],
+   "i": 15,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "1648297"
+   ],
+   "i": 16,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "5624373"
+   ],
+   "i": 17,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "8559194"
+   ],
+   "i": 18,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "6441267"
+   ],
+   "i": 19,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "5077461"
+   ],
+   "i": 20,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "7242134"
+   ],
+   "i": 21,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "2687914"
+   ],
+   "i": 22,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "2241461"
+   ],
+   "i": 23,
+   "len": 32985
+  },
+  {
+   "task": "niah_single",
+   "target": 33000,
+   "answers": [
+    "7563404"
+   ],
+   "i": 24,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "4532887"
+   ],
+   "i": 0,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "7015559"
+   ],
+   "i": 1,
+   "len": 32984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "6992010"
+   ],
+   "i": 2,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "3220368"
+   ],
+   "i": 3,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "8471769"
+   ],
+   "i": 4,
+   "len": 32984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "7741367"
+   ],
+   "i": 5,
+   "len": 32984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "2364749"
+   ],
+   "i": 6,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "9296092"
+   ],
+   "i": 7,
+   "len": 32984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "1598367"
+   ],
+   "i": 8,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "7764055"
+   ],
+   "i": 9,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "3611610"
+   ],
+   "i": 10,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "8097401"
+   ],
+   "i": 11,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "4476775"
+   ],
+   "i": 12,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "1162817"
+   ],
+   "i": 13,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "3189328"
+   ],
+   "i": 14,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "8010202"
+   ],
+   "i": 15,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "6080222"
+   ],
+   "i": 16,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "1590218"
+   ],
+   "i": 17,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "6668440"
+   ],
+   "i": 18,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "1748950"
+   ],
+   "i": 19,
+   "len": 32984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "2055669"
+   ],
+   "i": 20,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "1167172"
+   ],
+   "i": 21,
+   "len": 32985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "8997596"
+   ],
+   "i": 22,
+   "len": 32984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "7318113"
+   ],
+   "i": 23,
+   "len": 32984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 33000,
+   "answers": [
+    "8050318"
+   ],
+   "i": 24,
+   "len": 32984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "7315476",
+    "7855610",
+    "1141391",
+    "7999881"
+   ],
+   "i": 0,
+   "len": 32983
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "2881711",
+    "3581658",
+    "8485396",
+    "7690366"
+   ],
+   "i": 1,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "2451219",
+    "9108226",
+    "4416510",
+    "5944720"
+   ],
+   "i": 2,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "8117047",
+    "8909365",
+    "2552782",
+    "9349678"
+   ],
+   "i": 3,
+   "len": 32984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "5304627",
+    "7684522",
+    "9826525",
+    "7647719"
+   ],
+   "i": 4,
+   "len": 32984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "5403797",
+    "6127183",
+    "9952970",
+    "6702414"
+   ],
+   "i": 5,
+   "len": 32984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "9775490",
+    "4527885",
+    "9915006",
+    "2766748"
+   ],
+   "i": 6,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "3068600",
+    "3021954",
+    "7399295",
+    "7731296"
+   ],
+   "i": 7,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "8997954",
+    "9201678",
+    "9414900",
+    "6339184"
+   ],
+   "i": 8,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "1428604",
+    "6962645",
+    "8910941",
+    "7559321"
+   ],
+   "i": 9,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "1690849",
+    "2948708",
+    "1062752",
+    "5535346"
+   ],
+   "i": 10,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "6539765",
+    "7444634",
+    "3822857",
+    "6548150"
+   ],
+   "i": 11,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "3168002",
+    "4504191",
+    "4134393",
+    "8451169"
+   ],
+   "i": 12,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "7515391",
+    "1558333",
+    "4926359",
+    "2420309"
+   ],
+   "i": 13,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "6923549",
+    "7902689",
+    "8688902",
+    "1904963"
+   ],
+   "i": 14,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "1734963",
+    "1881698",
+    "3732296",
+    "6868707"
+   ],
+   "i": 15,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "4707310",
+    "8611892",
+    "4235456",
+    "6695927"
+   ],
+   "i": 16,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "1744111",
+    "4189881",
+    "7185828",
+    "2344122"
+   ],
+   "i": 17,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "7453721",
+    "5272136",
+    "9088038",
+    "6770361"
+   ],
+   "i": 18,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "7914229",
+    "9280931",
+    "8726103",
+    "8383797"
+   ],
+   "i": 19,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "8162790",
+    "7618125",
+    "1660211",
+    "4026431"
+   ],
+   "i": 20,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "5789992",
+    "4375324",
+    "5976814",
+    "8411899"
+   ],
+   "i": 21,
+   "len": 32983
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "7956836",
+    "5173730",
+    "4658518",
+    "5774073"
+   ],
+   "i": 22,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "7021421",
+    "4851422",
+    "5733978",
+    "4717126"
+   ],
+   "i": 23,
+   "len": 32985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 33000,
+   "answers": [
+    "3875319",
+    "3303309",
+    "1260026",
+    "9469972"
+   ],
+   "i": 24,
+   "len": 32985
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "HP",
+    "XU",
+    "DG",
+    "FU",
+    "JV"
+   ],
+   "i": 0,
+   "len": 33008
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "BB",
+    "LH",
+    "BY",
+    "AN",
+    "KR"
+   ],
+   "i": 1,
+   "len": 33006
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "LU",
+    "QN",
+    "SB",
+    "BD",
+    "BP"
+   ],
+   "i": 2,
+   "len": 33007
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "QC",
+    "AK",
+    "CE",
+    "GR",
+    "QS"
+   ],
+   "i": 3,
+   "len": 33009
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "KT",
+    "AS",
+    "RL",
+    "YP",
+    "GU"
+   ],
+   "i": 4,
+   "len": 33005
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "SZ",
+    "WF",
+    "YG",
+    "FU",
+    "BU"
+   ],
+   "i": 5,
+   "len": 33008
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "GQ",
+    "VD",
+    "ZP",
+    "GN",
+    "BR"
+   ],
+   "i": 6,
+   "len": 33009
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "PF",
+    "VJ",
+    "TQ",
+    "HT",
+    "BH"
+   ],
+   "i": 7,
+   "len": 33007
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "LG",
+    "NA",
+    "QA",
+    "HG",
+    "LD"
+   ],
+   "i": 8,
+   "len": 33006
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "YM",
+    "RW",
+    "ZD",
+    "AY",
+    "WF"
+   ],
+   "i": 9,
+   "len": 33006
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "QV",
+    "FT",
+    "FR",
+    "ES",
+    "RF"
+   ],
+   "i": 10,
+   "len": 33008
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "XX",
+    "ET",
+    "MK",
+    "HE",
+    "SA"
+   ],
+   "i": 11,
+   "len": 33009
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "HT",
+    "KV",
+    "ZB",
+    "RP",
+    "GV"
+   ],
+   "i": 12,
+   "len": 33009
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "SG",
+    "GE",
+    "KX",
+    "NG",
+    "JN"
+   ],
+   "i": 13,
+   "len": 33007
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "TJ",
+    "DZ",
+    "MF",
+    "JP",
+    "PY"
+   ],
+   "i": 14,
+   "len": 33008
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "PR",
+    "JQ",
+    "TZ",
+    "XS",
+    "XJ"
+   ],
+   "i": 15,
+   "len": 33007
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "VZ",
+    "SR",
+    "JA",
+    "TP",
+    "XE"
+   ],
+   "i": 16,
+   "len": 33007
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "KK",
+    "EW",
+    "GR",
+    "SV",
+    "VV"
+   ],
+   "i": 17,
+   "len": 33008
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "SL",
+    "BA",
+    "EZ",
+    "UN",
+    "FS"
+   ],
+   "i": 18,
+   "len": 33008
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "TA",
+    "JQ",
+    "UT",
+    "QW",
+    "GT"
+   ],
+   "i": 19,
+   "len": 33008
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "YB",
+    "FZ",
+    "MB",
+    "CK",
+    "SP"
+   ],
+   "i": 20,
+   "len": 33009
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "HE",
+    "LP",
+    "YJ",
+    "NU",
+    "AX"
+   ],
+   "i": 21,
+   "len": 33008
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "XK",
+    "LV",
+    "FS",
+    "AZ",
+    "WL"
+   ],
+   "i": 22,
+   "len": 33007
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "AK",
+    "AS",
+    "AX",
+    "HD",
+    "PF"
+   ],
+   "i": 23,
+   "len": 33007
+  },
+  {
+   "task": "vt",
+   "target": 33000,
+   "answers": [
+    "WT",
+    "WN",
+    "QC",
+    "MN",
+    "DH"
+   ],
+   "i": 24,
+   "len": 33008
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "8477402"
+   ],
+   "i": 0,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "3132616"
+   ],
+   "i": 1,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "8878629"
+   ],
+   "i": 2,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "7763542"
+   ],
+   "i": 3,
+   "len": 64984
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "2177150"
+   ],
+   "i": 4,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "3363062"
+   ],
+   "i": 5,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "6573716"
+   ],
+   "i": 6,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "2049817"
+   ],
+   "i": 7,
+   "len": 64984
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "8567590"
+   ],
+   "i": 8,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "9832300"
+   ],
+   "i": 9,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "7437363"
+   ],
+   "i": 10,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "8144946"
+   ],
+   "i": 11,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "7704363"
+   ],
+   "i": 12,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "2182240"
+   ],
+   "i": 13,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "2944130"
+   ],
+   "i": 14,
+   "len": 64984
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "6078596"
+   ],
+   "i": 15,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "8830737"
+   ],
+   "i": 16,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "1630713"
+   ],
+   "i": 17,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "9595343"
+   ],
+   "i": 18,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "2861461"
+   ],
+   "i": 19,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "1407514"
+   ],
+   "i": 20,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "7017923"
+   ],
+   "i": 21,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "5517456"
+   ],
+   "i": 22,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "4962075"
+   ],
+   "i": 23,
+   "len": 64985
+  },
+  {
+   "task": "niah_single",
+   "target": 65000,
+   "answers": [
+    "1733042"
+   ],
+   "i": 24,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "8410161"
+   ],
+   "i": 0,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "8642609"
+   ],
+   "i": 1,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "5928188"
+   ],
+   "i": 2,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "6271087"
+   ],
+   "i": 3,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "9491467"
+   ],
+   "i": 4,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "4791916"
+   ],
+   "i": 5,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "5544141"
+   ],
+   "i": 6,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "8425413"
+   ],
+   "i": 7,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "9672276"
+   ],
+   "i": 8,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "3549218"
+   ],
+   "i": 9,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "1541595"
+   ],
+   "i": 10,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "5397215"
+   ],
+   "i": 11,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "5865708"
+   ],
+   "i": 12,
+   "len": 64984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "3442574"
+   ],
+   "i": 13,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "4154616"
+   ],
+   "i": 14,
+   "len": 64984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "8888590"
+   ],
+   "i": 15,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "9686967"
+   ],
+   "i": 16,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "8575071"
+   ],
+   "i": 17,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "5202369"
+   ],
+   "i": 18,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "8548734"
+   ],
+   "i": 19,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "3226499"
+   ],
+   "i": 20,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "6997690"
+   ],
+   "i": 21,
+   "len": 64984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "7480308"
+   ],
+   "i": 22,
+   "len": 64984
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "4328542"
+   ],
+   "i": 23,
+   "len": 64985
+  },
+  {
+   "task": "niah_multikey",
+   "target": 65000,
+   "answers": [
+    "2930018"
+   ],
+   "i": 24,
+   "len": 64984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "5325716",
+    "3815348",
+    "8379577",
+    "1457233"
+   ],
+   "i": 0,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "5303219",
+    "7439780",
+    "4850825",
+    "8769793"
+   ],
+   "i": 1,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "5752828",
+    "6818554",
+    "9608650",
+    "6265375"
+   ],
+   "i": 2,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "1389628",
+    "7246393",
+    "8956889",
+    "5803593"
+   ],
+   "i": 3,
+   "len": 64984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "3229627",
+    "1552345",
+    "9246745",
+    "7944811"
+   ],
+   "i": 4,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "3206622",
+    "2472257",
+    "9707576",
+    "7793888"
+   ],
+   "i": 5,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "4316579",
+    "5952050",
+    "8027652",
+    "8530910"
+   ],
+   "i": 6,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "4895783",
+    "5751027",
+    "9132016",
+    "7719983"
+   ],
+   "i": 7,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "8880010",
+    "7202109",
+    "6101190",
+    "8025303"
+   ],
+   "i": 8,
+   "len": 64983
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "2104355",
+    "4804353",
+    "6559978",
+    "4876185"
+   ],
+   "i": 9,
+   "len": 64984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "1536622",
+    "4839217",
+    "4002904",
+    "1166288"
+   ],
+   "i": 10,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "1635179",
+    "3674194",
+    "9033524",
+    "3648263"
+   ],
+   "i": 11,
+   "len": 64984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "8739423",
+    "2137726",
+    "2004144",
+    "5927641"
+   ],
+   "i": 12,
+   "len": 64984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "2534041",
+    "7188233",
+    "1118655",
+    "5942399"
+   ],
+   "i": 13,
+   "len": 64982
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "3336277",
+    "1339220",
+    "3264183",
+    "2704968"
+   ],
+   "i": 14,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "8477373",
+    "9412285",
+    "3819466",
+    "2709119"
+   ],
+   "i": 15,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "2581413",
+    "7344137",
+    "7237170",
+    "9868925"
+   ],
+   "i": 16,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "7112777",
+    "5758426",
+    "6920717",
+    "9479297"
+   ],
+   "i": 17,
+   "len": 64984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "2943339",
+    "9213320",
+    "9118565",
+    "3110566"
+   ],
+   "i": 18,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "9416728",
+    "9304515",
+    "3426173",
+    "5216338"
+   ],
+   "i": 19,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "7507221",
+    "6988074",
+    "1536711",
+    "6570177"
+   ],
+   "i": 20,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "2334838",
+    "6619131",
+    "7987878",
+    "1130606"
+   ],
+   "i": 21,
+   "len": 64984
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "3868109",
+    "9345371",
+    "4342814",
+    "2240686"
+   ],
+   "i": 22,
+   "len": 64985
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "7787016",
+    "4929300",
+    "4320695",
+    "1529723"
+   ],
+   "i": 23,
+   "len": 64983
+  },
+  {
+   "task": "niah_multivalue",
+   "target": 65000,
+   "answers": [
+    "2963461",
+    "1280158",
+    "8026138",
+    "7101620"
+   ],
+   "i": 24,
+   "len": 64985
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "TR",
+    "ST",
+    "GX",
+    "GP",
+    "UH"
+   ],
+   "i": 0,
+   "len": 65007
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "HX",
+    "BB",
+    "RE",
+    "JZ",
+    "PD"
+   ],
+   "i": 1,
+   "len": 65008
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "EK",
+    "EH",
+    "ES",
+    "PB",
+    "PD"
+   ],
+   "i": 2,
+   "len": 65007
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "PF",
+    "QF",
+    "AB",
+    "JB",
+    "NX"
+   ],
+   "i": 3,
+   "len": 65007
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "QX",
+    "HM",
+    "XH",
+    "KR",
+    "KW"
+   ],
+   "i": 4,
+   "len": 65005
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "ZZ",
+    "AV",
+    "FX",
+    "ES",
+    "CJ"
+   ],
+   "i": 5,
+   "len": 65009
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "HG",
+    "JF",
+    "DH",
+    "MP",
+    "XL"
+   ],
+   "i": 6,
+   "len": 65008
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "JB",
+    "QR",
+    "UP",
+    "LQ",
+    "QC"
+   ],
+   "i": 7,
+   "len": 65007
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "YV",
+    "FX",
+    "TY",
+    "QM",
+    "FR"
+   ],
+   "i": 8,
+   "len": 65008
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "KF",
+    "PV",
+    "VH",
+    "ZV",
+    "EE"
+   ],
+   "i": 9,
+   "len": 65008
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "YY",
+    "CX",
+    "AQ",
+    "BW",
+    "DX"
+   ],
+   "i": 10,
+   "len": 65009
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "TM",
+    "SN",
+    "FM",
+    "ZX",
+    "UX"
+   ],
+   "i": 11,
+   "len": 65006
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "KY",
+    "LG",
+    "JN",
+    "JA",
+    "SD"
+   ],
+   "i": 12,
+   "len": 65007
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "WR",
+    "GA",
+    "NC",
+    "BY",
+    "TN"
+   ],
+   "i": 13,
+   "len": 65008
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "TF",
+    "MB",
+    "XW",
+    "QN",
+    "KK"
+   ],
+   "i": 14,
+   "len": 65007
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "KC",
+    "GW",
+    "VH",
+    "AM",
+    "GT"
+   ],
+   "i": 15,
+   "len": 65009
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "TD",
+    "YG",
+    "CD",
+    "VP",
+    "LP"
+   ],
+   "i": 16,
+   "len": 65006
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "QX",
+    "MX",
+    "KL",
+    "HV",
+    "ZN"
+   ],
+   "i": 17,
+   "len": 65007
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "VQ",
+    "LS",
+    "KB",
+    "HN",
+    "VW"
+   ],
+   "i": 18,
+   "len": 65006
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "KU",
+    "SS",
+    "AF",
+    "CN",
+    "EG"
+   ],
+   "i": 19,
+   "len": 65008
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "HB",
+    "RG",
+    "LX",
+    "VZ",
+    "ME"
+   ],
+   "i": 20,
+   "len": 65009
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "FE",
+    "XN",
+    "VE",
+    "GU",
+    "SR"
+   ],
+   "i": 21,
+   "len": 65008
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "XE",
+    "VL",
+    "BQ",
+    "TM",
+    "JR"
+   ],
+   "i": 22,
+   "len": 65008
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "SM",
+    "RP",
+    "BE",
+    "RX",
+    "QG"
+   ],
+   "i": 23,
+   "len": 65006
+  },
+  {
+   "task": "vt",
+   "target": 65000,
+   "answers": [
+    "BQ",
+    "EG",
+    "PZ",
+    "QC",
+    "EX"
+   ],
+   "i": 24,
+   "len": 65008
+  }
+ ]
+}
