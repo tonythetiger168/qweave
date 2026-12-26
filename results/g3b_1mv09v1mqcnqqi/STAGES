@@ -1,0 +1,5 @@
+kernel rc=0 wall=22s
+speed rc=0 wall=195s
+speedr rc=0 wall=0s
+gen rc=0 wall=620s
+report rc=1 wall=0s

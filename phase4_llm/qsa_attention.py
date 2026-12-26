@@ -79,8 +79,10 @@ def qsa_select(q: torch.Tensor, k: torch.Tensor, block: int = 128,
 # ----------------------------------------------------------------------
 # 3. attention kernels
 # ----------------------------------------------------------------------
-def qsa_reference(q, k, v, sel, block=128, scale=None):
-    """Dense masked softmax with the block selection (validation path)."""
+def qsa_reference(q, k, v, sel, block=128, scale=None, sinks=None):
+    """Dense masked softmax with the block selection (validation path).
+    sinks (H,): optional learned attention-sink logit per head (gpt-oss): an extra
+    softmax column with no value, so it only scales the output down."""
     B, H, N, D = q.shape
     g = H // k.shape[1]
     k = k.repeat_interleave(g, 1); v = v.repeat_interleave(g, 1)
@@ -88,6 +90,10 @@ def qsa_reference(q, k, v, sel, block=128, scale=None):
     m = m & torch.ones(N, N, dtype=torch.bool, device=q.device).tril()
     s = (q.float() @ k.float().transpose(-1, -2)) * (scale or D ** -0.5)
     s = s.masked_fill(~m, float('-inf'))
+    if sinks is not None:
+        snk = sinks.float().view(1, H, 1, 1).expand(B, H, N, 1)
+        p = torch.softmax(torch.cat([s, snk], -1), -1)[..., :-1]
+        return (p @ v.float()).to(q.dtype)
     return (torch.softmax(s, -1) @ v.float()).to(q.dtype)
 
 
